@@ -118,6 +118,16 @@ was built to provide.
    no parameter selection, no threshold tuning happened in A+B.
 5. "before" numbers on the old pipeline are diagnostic context; the old
    pipeline's non-determinism means its numbers carry that uncertainty.
+6. Visual QA of the crop sheet (independent review of
+   `frozen_test_crop_sheet.png`): 10–12/12 crops show genuine carpet
+   structure (background/field boundaries, border bands, periodic motif
+   lattices, a medallion) — no pure-noise cells. Two flags recorded for a
+   future phase: (a) red appears only as isolated specks — possible
+   red→brown palette merging to verify; (b) pervasive teal-green mottling
+   on brown fields may be a quantization artifact (mixed brown/blue pixels
+   snapping to teal) or real faded green dye — verify against originals.
+   Two low-information crops (one near-uniform dark, one mostly photo
+   background) are expected artifacts of stride-cropping whole photos.
 
 ## Files
 
