@@ -231,10 +231,14 @@ def main():
               "scope": "existing traditional + modern weaving-map samples",
               "samples": {}, "issues": []}
     for name, (png, csvs) in sorted(samples.items()):
-        report["samples"][name] = validate(name, png, csvs)
-        report["issues"].extend(report["samples"][name]["issues"])
+        res = validate(name, png, csvs)
+        res["role"] = ("after (v2 — deduped)" if "_v2" in name
+                       else "before (preserved artifact)")
+        report["samples"][name] = res
+        report["issues"].extend(res["issues"])
 
-    all_status = [s["status"] for s in report["samples"].values()]
+    all_status = [s["status"] for s in report["samples"].values()
+                  if s.get("role", "").startswith("after")]
     report["overall"] = ("PASS" if all_status and set(all_status) == {"PASS"}
                          else "FAIL")
     report["issue_summary"] = {
