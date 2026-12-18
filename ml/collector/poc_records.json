@@ -1,0 +1,232 @@
+{
+ "records": [
+  {
+   "record_id": "cleveland:1950.8",
+   "source": "cleveland",
+   "object_id": "1950.8",
+   "title": "Louis XV Savonnerie Carpet with Royal Arms",
+   "source_url": "https://clevelandart.org/art/1950.8",
+   "image_url": "https://openaccess-cdn.clevelandart.org/1950.8/1950.8_web.jpg",
+   "institution": "The Cleveland Museum of Art",
+   "license": "CC0",
+   "license_basis": "field share_license_status/license; fallback program: CMA Open Access (CC0)",
+   "author": "Royal Savonnerie Manufactory, Chaillot Workshops (French, est. 1627); Pierre Josse Perrot (French)",
+   "date_created": "c. 1740–50",
+   "materials": "Savonnerie knotted pile (symmetrical ruf knot), wool, hemp; ",
+   "culture_verbatim": "France",
+   "region_claim": "unknown",
+   "region_basis": "no explicit ethnonym in culture/title/technique fields — left unknown by policy",
+   "provenance_confidence": "none",
+   "categories_verbatim": [
+    "Carpet",
+    "Textiles"
+   ],
+   "access_date": "2026-12-18",
+   "extra": {
+    "department": "Textiles",
+    "description": "This spectacular carpet, one of three with this royal pattern, was originally designed for Louis XV’s dining room at chateau La Muette by the prominent Savonnerie artist Pierre-Josse Perrot in 1735. T"
+   }
+  },
+  {
+   "record_id": "cleveland:1926.533",
+   "source": "cleveland",
+   "object_id": "1926.533",
+   "title": "Royal Carpet with Silk and Metal Thread",
+   "source_url": "https://clevelandart.org/art/1926.533",
+   "image_url": "https://openaccess-cdn.clevelandart.org/1926.533/1926.533_web.jpg",
+   "institution": "The Cleveland Museum of Art",
+   "license": "CC0",
+   "license_basis": "field share_license_status/license; fallback program: CMA Open Access (CC0)",
+   "author": "",
+   "date_created": "1600–1625",
+   "materials": "Cotton: warp; cotton and silk: wefts; silk: pile, asymmetrical knot; gilt- and silver-metal thread: brocaded; ",
+   "culture_verbatim": "Iran, Isfahan, Safavid period (1501-1722)",
+   "region_claim": "persia",
+   "region_basis": "explicit ethnonym in culture/title/technique fields",
+   "provenance_confidence": "high",
+   "categories_verbatim": [
+    "Carpet",
+    "T - Islamic"
+   ],
+   "access_date": "2026-12-18",
+   "extra": {
+    "department": "Textiles",
+    "description": "The Safavid dynasty was the greatest dynasty from Iran in the Islamic period. Similarly, woven textiles and carpets from this period are some of the best produced in the region. Royal workshops produc"
+   }
+  },
+  {
+   "record_id": "cleveland:1962.263",
+   "source": "cleveland",
+   "object_id": "1962.263",
+   "title": "Carpet",
+   "source_url": "https://clevelandart.org/art/1962.263",
+   "image_url": "https://openaccess-cdn.clevelandart.org/1962.263/1962.263_web.jpg",
+   "institution": "The Cleveland Museum of Art",
+   "license": "CC0",
+   "license_basis": "field share_license_status/license; fallback program: CMA Open Access (CC0)",
+   "author": "",
+   "date_created": "1500s",
+   "materials": "wool and cotton: Senna knot; ",
+   "culture_verbatim": "Iran, Herat",
+   "region_claim": "herat",
+   "region_basis": "explicit ethnonym in culture/title/technique fields",
+   "provenance_confidence": "high",
+   "categories_verbatim": [
+    "Carpet",
+    "T - Islamic"
+   ],
+   "access_date": "2026-12-18",
+   "extra": {
+    "department": "Textiles",
+    "description": "The Mughals, with their nomadic Central Asian roots, were constantly on the move. They were adept at transporting the trappings of their residences and bases of operation from place to place. Fine car"
+   }
+  },
+  {
+   "record_id": "cleveland:1936.17",
+   "source": "cleveland",
+   "object_id": "1936.17",
+   "title": "Woolen carpet with millefleurs decoration",
+   "source_url": "https://clevelandart.org/art/1936.17",
+   "image_url": "https://openaccess-cdn.clevelandart.org/1936.17/1936.17_web.jpg",
+   "institution": "The Cleveland Museum of Art",
+   "license": "CC0",
+   "license_basis": "field share_license_status/license; fallback program: CMA Open Access (CC0)",
+   "author": "",
+   "date_created": "early 1600s",
+   "materials": "Pashmina (wool): asymmetrical knot; ",
+   "culture_verbatim": "India, Kashmir",
+   "region_claim": "unknown",
+   "region_basis": "no explicit ethnonym in culture/title/technique fields — left unknown by policy",
+   "provenance_confidence": "none",
+   "categories_verbatim": [
+    "Carpet",
+    "Textiles"
+   ],
+   "access_date": "2026-12-18",
+   "extra": {
+    "department": "Textiles",
+    "description": "Pashmina, a very fine fiber made from the fleece of Himalayan goats, was a material highly valued at the Mughal courts. Luxury rugs functioned in several ways, including as insulators for palatial and"
+   }
+  },
+  {
+   "record_id": "met:447503",
+   "source": "met",
+   "object_id": "447503",
+   "title": "Yamut Main Carpet",
+   "source_url": "https://www.metmuseum.org/art/collection/search/447503",
+   "image_url": "https://images.metmuseum.org/CRDImages/is/web-large/RT111.jpg",
+   "institution": "The Metropolitan Museum of Art",
+   "license": "cc0",
+   "license_basis": "program: Met Open Access — isPublicDomain=true (CC0)",
+   "author": "",
+   "date_created": "late 18th–early 19th century",
+   "materials": "Wool (warp, weft, and pile); symmetrically knotted pile",
+   "culture_verbatim": "",
+   "region_claim": "turkmen-yomut",
+   "region_basis": "explicit ethnonym in culture/geography/title fields",
+   "provenance_confidence": "high",
+   "categories_verbatim": [
+    "Islamic Art",
+    "Textiles-Rugs"
+   ],
+   "access_date": "2026-12-18",
+   "extra": {
+    "period": "",
+    "geography_verbatim": "Central Asia"
+   }
+  },
+  {
+   "record_id": "met:447504",
+   "source": "met",
+   "object_id": "447504",
+   "title": "Tekke Main Carpet",
+   "source_url": "https://www.metmuseum.org/art/collection/search/447504",
+   "image_url": "https://images.metmuseum.org/CRDImages/is/web-large/DP328949.jpg",
+   "institution": "The Metropolitan Museum of Art",
+   "license": "cc0",
+   "license_basis": "program: Met Open Access — isPublicDomain=true (CC0)",
+   "author": "",
+   "date_created": "early 19th century",
+   "materials": "Wool (warp), wool (weft and pile); asymmetrically knotted pile",
+   "culture_verbatim": "",
+   "region_claim": "turkmen-tekke",
+   "region_basis": "explicit ethnonym in culture/geography/title fields",
+   "provenance_confidence": "high",
+   "categories_verbatim": [
+    "Islamic Art",
+    "Textiles-Rugs"
+   ],
+   "access_date": "2026-12-18",
+   "extra": {
+    "period": "",
+    "geography_verbatim": "Central Asia"
+   }
+  },
+  {
+   "record_id": "met:452598",
+   "source": "met",
+   "object_id": "452598",
+   "title": "Salor Main Carpet",
+   "source_url": "https://www.metmuseum.org/art/collection/search/452598",
+   "image_url": "https://images.metmuseum.org/CRDImages/is/web-large/DP331125.jpg",
+   "institution": "The Metropolitan Museum of Art",
+   "license": "cc0",
+   "license_basis": "program: Met Open Access — isPublicDomain=true (CC0)",
+   "author": "",
+   "date_created": "late 18th–early 19th century",
+   "materials": "Wool (warp, weft, and pile), silk; asymmetrically knotted pile",
+   "culture_verbatim": "",
+   "region_claim": "turkmen-salor",
+   "region_basis": "explicit ethnonym in culture/geography/title fields",
+   "provenance_confidence": "high",
+   "categories_verbatim": [
+    "Islamic Art",
+    "Textiles-Rugs"
+   ],
+   "access_date": "2026-12-18",
+   "extra": {
+    "period": "",
+    "geography_verbatim": "Central Asia"
+   }
+  },
+  {
+   "record_id": "met:447491",
+   "source": "met",
+   "object_id": "447491",
+   "title": "Tribal Carpet with Medallion Design",
+   "source_url": "https://www.metmuseum.org/art/collection/search/447491",
+   "image_url": "https://images.metmuseum.org/CRDImages/is/web-large/wb-22.100.25.JPG",
+   "institution": "The Metropolitan Museum of Art",
+   "license": "cc0",
+   "license_basis": "program: Met Open Access — isPublicDomain=true (CC0)",
+   "author": "",
+   "date_created": "18th century",
+   "materials": "Wool (warp, weft and pile); symmetrically knotted pile",
+   "culture_verbatim": "",
+   "region_claim": "unknown",
+   "region_basis": "no explicit ethnonym in culture/geography/title fields — left unknown by policy",
+   "provenance_confidence": "none",
+   "categories_verbatim": [
+    "Islamic Art",
+    "Textiles-Rugs"
+   ],
+   "access_date": "2026-12-18",
+   "extra": {
+    "period": "",
+    "geography_verbatim": "probably Konya"
+   }
+  }
+ ],
+ "report": [
+  "M3 manifest loaded: 90 known titles for cross-dataset dedupe",
+  "OK cleveland: Louis XV Savonnerie Carpet with Royal Arms | region=unknown (none)",
+  "OK cleveland: Royal Carpet with Silk and Metal Thread | region=persia (high)",
+  "OK cleveland: Carpet | region=herat (high)",
+  "OK cleveland: Woolen carpet with millefleurs decoration | region=unknown (none)",
+  "OK met: Yamut Main Carpet | region=turkmen-yomut (high)",
+  "OK met: Tekke Main Carpet | region=turkmen-tekke (high)",
+  "OK met: Salor Main Carpet | region=turkmen-salor (high)",
+  "OK met: Tribal Carpet with Medallion Design | region=unknown (none)",
+  "Commons: 40 candidates, 7 not already in M3"
+ ]
+}

@@ -1,0 +1,164 @@
+[
+ {
+  "record_id": null,
+  "source": "cleveland",
+  "object_id": "2010.190",
+  "title": "Turkmen Main Carpet",
+  "source_url": "https://clevelandart.org/art/2010.190",
+  "image_url": "https://openaccess-cdn.clevelandart.org/2010.190/2010.190_web.jpg",
+  "institution": "The Cleveland Museum of Art",
+  "license": "CC0",
+  "license_basis": "field share_license_status/license; fallback program: CMA Open Access (CC0)",
+  "author": "",
+  "date_created": "mid-1850s",
+  "materials": "Wool, knotted pile, 128-136 symmetrical knots per square inch; ",
+  "culture_verbatim": "Turkmenistan, Yomud tribe, 19th century",
+  "region_claim": "turkmen",
+  "region_basis": "explicit ethnonym in culture/title/technique fields",
+  "provenance_confidence": "high",
+  "categories_verbatim": [
+   "Carpet",
+   "Textiles"
+  ],
+  "access_date": "2026-12-18",
+  "extra": {
+   "department": "Textiles",
+   "description": "In the Islamic world, carpets symbolize status and wealth. A carpet’s origin can be identified by its design, color, and technique. Shades of red and lobed motifs, or guls, are hallmarks of Turkmen ca"
+  }
+ },
+ {
+  "record_id": null,
+  "source": "met",
+  "object_id": "447503",
+  "title": "Yamut Main Carpet",
+  "source_url": "https://www.metmuseum.org/art/collection/search/447503",
+  "image_url": "https://images.metmuseum.org/CRDImages/is/web-large/RT111.jpg",
+  "institution": "The Metropolitan Museum of Art",
+  "license": "cc0",
+  "license_basis": "program: Met Open Access — isPublicDomain=true (CC0)",
+  "author": "",
+  "date_created": "late 18th–early 19th century",
+  "materials": "Wool (warp, weft, and pile); symmetrically knotted pile",
+  "culture_verbatim": "",
+  "region_claim": "unknown",
+  "region_basis": "no explicit ethnonym in culture/geography/title fields — left unknown by policy",
+  "provenance_confidence": "none",
+  "categories_verbatim": [
+   "Islamic Art",
+   "Textiles-Rugs"
+  ],
+  "access_date": "2026-12-18",
+  "extra": {
+   "period": "",
+   "geography_verbatim": "Central Asia"
+  }
+ },
+ {
+  "record_id": null,
+  "source": "met",
+  "object_id": "447504",
+  "title": "Tekke Main Carpet",
+  "source_url": "https://www.metmuseum.org/art/collection/search/447504",
+  "image_url": "https://images.metmuseum.org/CRDImages/is/web-large/DP328949.jpg",
+  "institution": "The Metropolitan Museum of Art",
+  "license": "cc0",
+  "license_basis": "program: Met Open Access — isPublicDomain=true (CC0)",
+  "author": "",
+  "date_created": "early 19th century",
+  "materials": "Wool (warp), wool (weft and pile); asymmetrically knotted pile",
+  "culture_verbatim": "",
+  "region_claim": "turkmen-tekke",
+  "region_basis": "explicit ethnonym in culture/geography/title fields",
+  "provenance_confidence": "high",
+  "categories_verbatim": [
+   "Islamic Art",
+   "Textiles-Rugs"
+  ],
+  "access_date": "2026-12-18",
+  "extra": {
+   "period": "",
+   "geography_verbatim": "Central Asia"
+  }
+ },
+ {
+  "record_id": null,
+  "source": "met",
+  "object_id": "452598",
+  "title": "Salor Main Carpet",
+  "source_url": "https://www.metmuseum.org/art/collection/search/452598",
+  "image_url": "https://images.metmuseum.org/CRDImages/is/web-large/DP331125.jpg",
+  "institution": "The Metropolitan Museum of Art",
+  "license": "cc0",
+  "license_basis": "program: Met Open Access — isPublicDomain=true (CC0)",
+  "author": "",
+  "date_created": "late 18th–early 19th century",
+  "materials": "Wool (warp, weft, and pile), silk; asymmetrically knotted pile",
+  "culture_verbatim": "",
+  "region_claim": "turkmen-salor",
+  "region_basis": "explicit ethnonym in culture/geography/title fields",
+  "provenance_confidence": "high",
+  "categories_verbatim": [
+   "Islamic Art",
+   "Textiles-Rugs"
+  ],
+  "access_date": "2026-12-18",
+  "extra": {
+   "period": "",
+   "geography_verbatim": "Central Asia"
+  }
+ },
+ {
+  "record_id": null,
+  "source": "met",
+  "object_id": "447491",
+  "title": "Tribal Carpet with Medallion Design",
+  "source_url": "https://www.metmuseum.org/art/collection/search/447491",
+  "image_url": "https://images.metmuseum.org/CRDImages/is/web-large/wb-22.100.25.JPG",
+  "institution": "The Metropolitan Museum of Art",
+  "license": "cc0",
+  "license_basis": "program: Met Open Access — isPublicDomain=true (CC0)",
+  "author": "",
+  "date_created": "18th century",
+  "materials": "Wool (warp, weft and pile); symmetrically knotted pile",
+  "culture_verbatim": "",
+  "region_claim": "unknown",
+  "region_basis": "no explicit ethnonym in culture/geography/title fields — left unknown by policy",
+  "provenance_confidence": "none",
+  "categories_verbatim": [
+   "Islamic Art",
+   "Textiles-Rugs"
+  ],
+  "access_date": "2026-12-18",
+  "extra": {
+   "period": "",
+   "geography_verbatim": "probably Konya"
+  }
+ },
+ {
+  "record_id": null,
+  "source": "met",
+  "object_id": "452596",
+  "title": "Yomut Main Carpet",
+  "source_url": "https://www.metmuseum.org/art/collection/search/452596",
+  "image_url": "https://images.metmuseum.org/CRDImages/is/web-large/DP282000.jpg",
+  "institution": "The Metropolitan Museum of Art",
+  "license": "cc0",
+  "license_basis": "program: Met Open Access — isPublicDomain=true (CC0)",
+  "author": "",
+  "date_created": "probably late 18th century",
+  "materials": "Wool pile on wool and cotton foundation",
+  "culture_verbatim": "",
+  "region_claim": "turkmen-yomut",
+  "region_basis": "explicit ethnonym in culture/geography/title fields",
+  "provenance_confidence": "high",
+  "categories_verbatim": [
+   "Islamic Art",
+   "Textiles-Rugs"
+  ],
+  "access_date": "2026-12-18",
+  "extra": {
+   "period": "",
+   "geography_verbatim": "Central Asia"
+  }
+ }
+]
