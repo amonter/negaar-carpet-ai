@@ -1,0 +1,24 @@
+{
+ "met": {
+  "candidates": 426,
+  "regions": {
+   "unknown": 28,
+   "turkmen-yomut": 1,
+   "turkmen-tekke": 1,
+   "caucasus": 2
+  },
+  "sampled": 80
+ },
+ "cma": {
+  "candidates": 31,
+  "regions": {
+   "unknown": 14,
+   "persia": 9,
+   "herat": 2,
+   "caucasus-kazak": 1,
+   "turkmen": 3,
+   "baluch": 1,
+   "caucasus": 1
+  }
+ }
+}

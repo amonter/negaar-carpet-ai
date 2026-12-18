@@ -18,17 +18,19 @@ def search(query, limit=10):
 def object_record(oid):
     o = base.fetch(f"{OBJECT}/{oid}")
     if not o.get("isPublicDomain"):
-        return None
+        return base.reject(oid, "not public domain (isPublicDomain=false)", "met",
+                           o.get("title") or "")
     img = o.get("primaryImageSmall") or o.get("primaryImage")
     if not img:
-        return None
+        return base.reject(oid, "no image URL in record", "met", o.get("title") or "")
     name = (o.get("objectName") or "").lower()
     title = (o.get("title") or "").lower()
     if not any(w in name + " " + title for w in ("carpet", " rug", "rug,", "rug ")):
-        return None
+        return base.reject(oid, "not a carpet/rug per title/objectName", "met",
+                           o.get("title") or "")
     ok_scope, why = base.scope_check(o.get("title") or "", name)
     if not ok_scope:
-        return None
+        return base.reject(oid, why, "met", o.get("title") or "")
     culture = o.get("culture") or ""
     geo = (o.get("geography") or "") + " " + (o.get("city") or "") + " " + (o.get("region") or "")
     # preserve whatever the source states, verbatim (culture, else region)
@@ -38,7 +40,7 @@ def object_record(oid):
         culture + " " + title + " " + geo, "culture/geography/title fields")
     ok, lic = base.license_check("cc0", "program: Met Open Access")
     if not ok:
-        return None
+        return base.reject(oid, "license check failed", "met", o.get("title") or "")
     return base.make_record(
         "met", object_id=str(oid), title=o.get("title") or "",
         source_url=o.get("objectURL") or "", image_url=img,

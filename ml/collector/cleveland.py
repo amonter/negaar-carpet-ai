@@ -18,24 +18,28 @@ def search(query, limit=10):
 def object_record(a):
     typ = (a.get("type") or "").lower()
     title = (a.get("title") or "").lower()
+    oid = str(a.get("accession_number") or a.get("id") or "")
     if not any(w in typ + " " + title for w in ("carpet", " rug")):
-        return None
+        return base.reject(oid, "not a carpet/rug per title/type", "cleveland",
+                           a.get("title") or "")
     ok_scope, why = base.scope_check(a.get("title") or "", typ)
     if not ok_scope:
-        return None
+        return base.reject(oid, why, "cleveland", a.get("title") or "")
     img = ((a.get("images") or {}).get("web") or {}).get("url")
     if not img:
-        return None
+        return base.reject(oid, "no image URL in record", "cleveland",
+                           a.get("title") or "")
     culture = "; ".join(a.get("culture") or [])
     lic_field = a.get("share_license_status") or a.get("license") or ""
     ok, lic = base.license_check(lic_field if lic_field else "cc0", "program: CMA Open Access")
     if not ok:
-        return None
+        return base.reject(oid, f"license check failed ({lic_field or 'no license field'})",
+                           "cleveland", a.get("title") or "")
     claim, basis, conf = base.classify_region(
         culture + " " + title + " " + (a.get("technique") or ""), "culture/title/technique fields")
     return base.make_record(
         "cleveland",
-        object_id=str(a.get("accession_number") or a.get("id") or ""),
+        object_id=oid,
         title=a.get("title") or "",
         source_url=a.get("url") or f"https://www.clevelandart.org/art/{a.get('accession_number','')}",
         image_url=img,

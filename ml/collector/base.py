@@ -50,6 +50,15 @@ SCENE_RE = re.compile(
 LICENSE_OK = re.compile(r"cc0|cc by(?!-nc)|cc-by(?!-nc)|public domain|no restrictions|open access", re.I)
 LICENSE_BAD = re.compile(r"nc|nd|fair use|non-free|rights reserved|©", re.I)
 
+REJECT_LOG = []
+
+
+def reject(object_id, reason, source="", title=""):
+    """Record a rejection and return None — drop-in replacement for `return None`."""
+    REJECT_LOG.append({"source": source, "object_id": str(object_id),
+                       "title": title or "", "reason": reason})
+    return None
+
 
 def fetch(url, timeout=40, tries=3, binary=False):
     last = None

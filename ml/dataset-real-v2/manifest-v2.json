@@ -1,0 +1,3525 @@
+{
+ "records": [
+  {
+   "record_id": "cleveland:1950.8",
+   "source": "cleveland",
+   "object_id": "1950.8",
+   "title": "Louis XV Savonnerie Carpet with Royal Arms",
+   "source_url": "https://clevelandart.org/art/1950.8",
+   "image_url": "https://openaccess-cdn.clevelandart.org/1950.8/1950.8_web.jpg",
+   "institution": "The Cleveland Museum of Art",
+   "license": "CC0",
+   "license_basis": "field share_license_status/license; fallback program: CMA Open Access (CC0)",
+   "author": "Royal Savonnerie Manufactory, Chaillot Workshops (French, est. 1627); Pierre Josse Perrot (French)",
+   "date_created": "c. 1740–50",
+   "materials": "Savonnerie knotted pile (symmetrical ruf knot), wool, hemp; ",
+   "culture_verbatim": "France",
+   "region_claim": "unknown",
+   "region_basis": "no explicit ethnonym in culture/title/technique fields — left unknown by policy",
+   "provenance_confidence": "none",
+   "categories_verbatim": [
+    "Carpet",
+    "Textiles"
+   ],
+   "access_date": "2026-12-18",
+   "extra": {
+    "department": "Textiles",
+    "description": "This spectacular carpet, one of three with this royal pattern, was originally designed for Louis XV’s dining room at chateau La Muette by the prominent Savonnerie artist Pierre-Josse Perrot in 1735. T",
+    "file": "cleveland_1950.8.jpg",
+    "qc": {
+     "w": 1212,
+     "h": 893,
+     "yavg": 110.6,
+     "satavg": 25.1
+    },
+    "qc_note": "textile fragment/tapestry-like or heavily faded per visual review — decide: pile-carpet class or exclude"
+   }
+  },
+  {
+   "record_id": "cleveland:1926.533",
+   "source": "cleveland",
+   "object_id": "1926.533",
+   "title": "Royal Carpet with Silk and Metal Thread",
+   "source_url": "https://clevelandart.org/art/1926.533",
+   "image_url": "https://openaccess-cdn.clevelandart.org/1926.533/1926.533_web.jpg",
+   "institution": "The Cleveland Museum of Art",
+   "license": "CC0",
+   "license_basis": "field share_license_status/license; fallback program: CMA Open Access (CC0)",
+   "author": "(not provided by source)",
+   "date_created": "1600–1625",
+   "materials": "Cotton: warp; cotton and silk: wefts; silk: pile, asymmetrical knot; gilt- and silver-metal thread: brocaded; ",
+   "culture_verbatim": "Iran, Isfahan, Safavid period (1501-1722)",
+   "region_claim": "persia",
+   "region_basis": "explicit ethnonym in culture/title/technique fields",
+   "provenance_confidence": "high",
+   "categories_verbatim": [
+    "Carpet",
+    "T - Islamic"
+   ],
+   "access_date": "2026-12-18",
+   "extra": {
+    "department": "Textiles",
+    "description": "The Safavid dynasty was the greatest dynasty from Iran in the Islamic period. Similarly, woven textiles and carpets from this period are some of the best produced in the region. Royal workshops produc",
+    "file": "cleveland_1926.533.jpg",
+    "qc": {
+     "w": 588,
+     "h": 893,
+     "yavg": 119.0,
+     "satavg": 33.1
+    }
+   }
+  },
+  {
+   "record_id": "cleveland:1962.263",
+   "source": "cleveland",
+   "object_id": "1962.263",
+   "title": "Carpet",
+   "source_url": "https://clevelandart.org/art/1962.263",
+   "image_url": "https://openaccess-cdn.clevelandart.org/1962.263/1962.263_web.jpg",
+   "institution": "The Cleveland Museum of Art",
+   "license": "CC0",
+   "license_basis": "field share_license_status/license; fallback program: CMA Open Access (CC0)",
+   "author": "(not provided by source)",
+   "date_created": "1500s",
+   "materials": "wool and cotton: Senna knot; ",
+   "culture_verbatim": "Iran, Herat",
+   "region_claim": "herat",
+   "region_basis": "explicit ethnonym in culture/title/technique fields",
+   "provenance_confidence": "high",
+   "categories_verbatim": [
+    "Carpet",
+    "T - Islamic"
+   ],
+   "access_date": "2026-12-18",
+   "extra": {
+    "department": "Textiles",
+    "description": "The Mughals, with their nomadic Central Asian roots, were constantly on the move. They were adept at transporting the trappings of their residences and bases of operation from place to place. Fine car",
+    "file": "cleveland_1962.263.jpg",
+    "qc": {
+     "w": 1263,
+     "h": 529,
+     "yavg": 93.8,
+     "satavg": 21.0
+    }
+   }
+  },
+  {
+   "record_id": "cleveland:1936.17",
+   "source": "cleveland",
+   "object_id": "1936.17",
+   "title": "Woolen carpet with millefleurs decoration",
+   "source_url": "https://clevelandart.org/art/1936.17",
+   "image_url": "https://openaccess-cdn.clevelandart.org/1936.17/1936.17_web.jpg",
+   "institution": "The Cleveland Museum of Art",
+   "license": "CC0",
+   "license_basis": "field share_license_status/license; fallback program: CMA Open Access (CC0)",
+   "author": "(not provided by source)",
+   "date_created": "early 1600s",
+   "materials": "Pashmina (wool): asymmetrical knot; ",
+   "culture_verbatim": "India, Kashmir",
+   "region_claim": "unknown",
+   "region_basis": "no explicit ethnonym in culture/title/technique fields — left unknown by policy",
+   "provenance_confidence": "none",
+   "categories_verbatim": [
+    "Carpet",
+    "Textiles"
+   ],
+   "access_date": "2026-12-18",
+   "extra": {
+    "department": "Textiles",
+    "description": "Pashmina, a very fine fiber made from the fleece of Himalayan goats, was a material highly valued at the Mughal courts. Luxury rugs functioned in several ways, including as insulators for palatial and",
+    "file": "cleveland_1936.17.jpg",
+    "qc": {
+     "w": 780,
+     "h": 900,
+     "yavg": 76.4,
+     "satavg": 19.9
+    }
+   }
+  },
+  {
+   "record_id": "cleveland:1989.473",
+   "source": "cleveland",
+   "object_id": "1989.473",
+   "title": "Carpet",
+   "source_url": "https://clevelandart.org/art/1989.473",
+   "image_url": "https://openaccess-cdn.clevelandart.org/1989.473/1989.473_web.jpg",
+   "institution": "The Cleveland Museum of Art",
+   "license": "CC0",
+   "license_basis": "field share_license_status/license; fallback program: CMA Open Access (CC0)",
+   "author": "(not provided by source)",
+   "date_created": "1800–1850",
+   "materials": "Undyed wool: ground warp; dark brown wool: ground weft; dyed wool (polychrome): Ghiordes knotted pile; ",
+   "culture_verbatim": "The Caucasus, Kazakh region",
+   "region_claim": "caucasus-kazak",
+   "region_basis": "explicit ethnonym in culture/title/technique fields",
+   "provenance_confidence": "high",
+   "categories_verbatim": [
+    "Carpet",
+    "Textiles"
+   ],
+   "access_date": "2026-12-18",
+   "extra": {
+    "department": "Textiles",
+    "description": "Nomadic groups, who moved across the grasslands and steppes between the Caucasus regions near the Caspian Sea to Central Asia and China, perfected the making of textiles, carpets, and other movable wo",
+    "file": "cleveland_1989.473.jpg",
+    "qc": {
+     "w": 614,
+     "h": 900,
+     "yavg": 96.7,
+     "satavg": 21.6
+    }
+   }
+  },
+  {
+   "record_id": "cleveland:1952.511",
+   "source": "cleveland",
+   "object_id": "1952.511",
+   "title": "Spanish Carpet with a Turkish Pattern",
+   "source_url": "https://clevelandart.org/art/1952.511",
+   "image_url": "https://openaccess-cdn.clevelandart.org/1952.511/1952.511_web.jpg",
+   "institution": "The Cleveland Museum of Art",
+   "license": "CC0",
+   "license_basis": "field share_license_status/license; fallback program: CMA Open Access (CC0)",
+   "author": "(not provided by source)",
+   "date_created": "c. 1450–1500",
+   "materials": "wool, knotted pile: Spanish knot; ",
+   "culture_verbatim": "Spain, Alcaraz?, Mudejar, 15th century",
+   "region_claim": "unknown",
+   "region_basis": "no explicit ethnonym in culture/title/technique fields — left unknown by policy",
+   "provenance_confidence": "none",
+   "categories_verbatim": [
+    "Carpet",
+    "Textiles"
+   ],
+   "access_date": "2026-12-18",
+   "extra": {
+    "department": "Textiles",
+    "description": "Muslim weavers in Spain manufactured colorful woolen carpets with patterns derived from native Iberian designs, luxury silks, and imported Turkish carpets, such as this rare example. It is the only kn",
+    "file": "cleveland_1952.511.jpg",
+    "qc": {
+     "w": 1263,
+     "h": 705,
+     "yavg": 112.0,
+     "satavg": 22.3
+    }
+   }
+  },
+  {
+   "record_id": "cleveland:2015.61",
+   "source": "cleveland",
+   "object_id": "2015.61",
+   "title": "Classical Turkish Carpet with the Lotto Pattern",
+   "source_url": "https://clevelandart.org/art/2015.61",
+   "image_url": "https://openaccess-cdn.clevelandart.org/2015.61/2015.61_web.jpg",
+   "institution": "The Cleveland Museum of Art",
+   "license": "CC0",
+   "license_basis": "field share_license_status/license; fallback program: CMA Open Access (CC0)",
+   "author": "(not provided by source)",
+   "date_created": "1600–1650",
+   "materials": "wool: symmetrical rug knot; ",
+   "culture_verbatim": "Turkey, Ushak, Ottoman period",
+   "region_claim": "unknown",
+   "region_basis": "no explicit ethnonym in culture/title/technique fields — left unknown by policy",
+   "provenance_confidence": "none",
+   "categories_verbatim": [
+    "Textile",
+    "T - Islamic"
+   ],
+   "access_date": "2026-12-18",
+   "extra": {
+    "department": "Textiles",
+    "description": "Lotto carpets have consistent color combinations and striking designs traceable to sources in Central Asia. In the central field, stylized yellow leaf patterns stand out against a red ground. The bord",
+    "file": "cleveland_2015.61.jpg",
+    "qc": {
+     "w": 565,
+     "h": 900,
+     "yavg": 77.3,
+     "satavg": 29.4
+    }
+   }
+  },
+  {
+   "record_id": "cleveland:2010.190",
+   "source": "cleveland",
+   "object_id": "2010.190",
+   "title": "Turkmen Main Carpet",
+   "source_url": "https://clevelandart.org/art/2010.190",
+   "image_url": "https://openaccess-cdn.clevelandart.org/2010.190/2010.190_web.jpg",
+   "institution": "The Cleveland Museum of Art",
+   "license": "CC0",
+   "license_basis": "field share_license_status/license; fallback program: CMA Open Access (CC0)",
+   "author": "(not provided by source)",
+   "date_created": "mid-1850s",
+   "materials": "Wool, knotted pile, 128-136 symmetrical knots per square inch; ",
+   "culture_verbatim": "Turkmenistan, Yomud tribe, 19th century",
+   "region_claim": "turkmen",
+   "region_basis": "explicit ethnonym in culture/title/technique fields",
+   "provenance_confidence": "high",
+   "categories_verbatim": [
+    "Carpet",
+    "Textiles"
+   ],
+   "access_date": "2026-12-18",
+   "extra": {
+    "department": "Textiles",
+    "description": "In the Islamic world, carpets symbolize status and wealth. A carpet’s origin can be identified by its design, color, and technique. Shades of red and lobed motifs, or guls, are hallmarks of Turkmen ca",
+    "file": "cleveland_2010.190.jpg",
+    "qc": {
+     "w": 900,
+     "h": 497,
+     "yavg": 88.1,
+     "satavg": 18.2
+    }
+   }
+  },
+  {
+   "record_id": "cleveland:1988.243",
+   "source": "cleveland",
+   "object_id": "1988.243",
+   "title": "Carpet Fragment",
+   "source_url": "https://clevelandart.org/art/1988.243",
+   "image_url": "https://openaccess-cdn.clevelandart.org/1988.243/1988.243_web.jpg",
+   "institution": "The Cleveland Museum of Art",
+   "license": "CC0",
+   "license_basis": "field share_license_status/license; fallback program: CMA Open Access (CC0)",
+   "author": "(not provided by source)",
+   "date_created": "late 1800s–early 1900s",
+   "materials": "Silk: knotted pile; ",
+   "culture_verbatim": "Iran, Rayy",
+   "region_claim": "persia",
+   "region_basis": "explicit ethnonym in culture/title/technique fields",
+   "provenance_confidence": "high",
+   "categories_verbatim": [
+    "Carpet",
+    "T - Islamic"
+   ],
+   "access_date": "2026-12-18",
+   "extra": {
+    "department": "Textiles",
+    "description": "This rectangular fragment has large spade-shaped palmettes filling each corner. The palmettes bear dark blue and red animals and birds on a cream/ivory background. The central dark blue medallion encl",
+    "file": "cleveland_1988.243.jpg",
+    "qc": {
+     "w": 586,
+     "h": 893,
+     "yavg": 118.2,
+     "satavg": 22.9
+    }
+   }
+  },
+  {
+   "record_id": "cleveland:1928.205",
+   "source": "cleveland",
+   "object_id": "1928.205",
+   "title": "Fragments of a Carpet",
+   "source_url": "https://clevelandart.org/art/1928.205",
+   "image_url": "https://openaccess-cdn.clevelandart.org/1928.205/1928.205_web.jpg",
+   "institution": "The Cleveland Museum of Art",
+   "license": "CC0",
+   "license_basis": "field share_license_status/license; fallback program: CMA Open Access (CC0)",
+   "author": "Imperial Manufactory (Indian)",
+   "date_created": "1600–1650",
+   "materials": "silk and wool; ",
+   "culture_verbatim": "India",
+   "region_claim": "unknown",
+   "region_basis": "no explicit ethnonym in culture/title/technique fields — left unknown by policy",
+   "provenance_confidence": "none",
+   "categories_verbatim": [
+    "Carpet",
+    "Textiles"
+   ],
+   "access_date": "2026-12-18",
+   "extra": {
+    "department": "Textiles",
+    "description": "",
+    "file": "cleveland_1928.205.jpg",
+    "qc": {
+     "w": 900,
+     "h": 518,
+     "yavg": 71.0,
+     "satavg": 13.2
+    },
+    "qc_note": "textile fragment/tapestry-like or heavily faded per visual review — decide: pile-carpet class or exclude"
+   }
+  },
+  {
+   "record_id": "cleveland:1922.349",
+   "source": "cleveland",
+   "object_id": "1922.349",
+   "title": "Carpet",
+   "source_url": "https://clevelandart.org/art/1922.349",
+   "image_url": "https://openaccess-cdn.clevelandart.org/1922.349/1922.349_web.jpg",
+   "institution": "The Cleveland Museum of Art",
+   "license": "CC0",
+   "license_basis": "field share_license_status/license; fallback program: CMA Open Access (CC0)",
+   "author": "(not provided by source)",
+   "date_created": "17th century",
+   "materials": "senna knot: wool and cotton; ",
+   "culture_verbatim": "Iran, Kerman, 17th century (probably)",
+   "region_claim": "persia",
+   "region_basis": "explicit ethnonym in culture/title/technique fields",
+   "provenance_confidence": "high",
+   "categories_verbatim": [
+    "Carpet",
+    "T - Islamic"
+   ],
+   "access_date": "2026-12-18",
+   "extra": {
+    "department": "Textiles",
+    "description": "",
+    "file": "cleveland_1922.349.jpg",
+    "qc": {
+     "w": 645,
+     "h": 900,
+     "yavg": 96.7,
+     "satavg": 12.6
+    }
+   }
+  },
+  {
+   "record_id": "cleveland:1961.383",
+   "source": "cleveland",
+   "object_id": "1961.383",
+   "title": "Carpet",
+   "source_url": "https://clevelandart.org/art/1961.383",
+   "image_url": "https://openaccess-cdn.clevelandart.org/1961.383/1961.383_web.jpg",
+   "institution": "The Cleveland Museum of Art",
+   "license": "CC0",
+   "license_basis": "field share_license_status/license; fallback program: CMA Open Access (CC0)",
+   "author": "(not provided by source)",
+   "date_created": "1890",
+   "materials": "wool and cotton: Ghiordez knot; ",
+   "culture_verbatim": "Azerbaijan",
+   "region_claim": "unknown",
+   "region_basis": "no explicit ethnonym in culture/title/technique fields — left unknown by policy",
+   "provenance_confidence": "none",
+   "categories_verbatim": [
+    "Carpet",
+    "T - Islamic"
+   ],
+   "access_date": "2026-12-18",
+   "extra": {
+    "department": "Textiles",
+    "description": "",
+    "file": "cleveland_1961.383.jpg",
+    "qc": {
+     "w": 717,
+     "h": 900,
+     "yavg": 106.4,
+     "satavg": 18.3
+    }
+   }
+  },
+  {
+   "record_id": "cleveland:1961.385",
+   "source": "cleveland",
+   "object_id": "1961.385",
+   "title": "Carpet",
+   "source_url": "https://clevelandart.org/art/1961.385",
+   "image_url": "https://openaccess-cdn.clevelandart.org/1961.385/1961.385_web.jpg",
+   "institution": "The Cleveland Museum of Art",
+   "license": "CC0",
+   "license_basis": "field share_license_status/license; fallback program: CMA Open Access (CC0)",
+   "author": "(not provided by source)",
+   "date_created": "1900s",
+   "materials": "senna knot: wool, cotton, and camel hair; ",
+   "culture_verbatim": "Iran, Vicinity of Mashhad (Baluchistan), 20th century",
+   "region_claim": "baluch",
+   "region_basis": "explicit ethnonym in culture/title/technique fields",
+   "provenance_confidence": "high",
+   "categories_verbatim": [
+    "Carpet",
+    "T - Islamic"
+   ],
+   "access_date": "2026-12-18",
+   "extra": {
+    "department": "Textiles",
+    "description": "",
+    "file": "cleveland_1961.385.jpg",
+    "qc": {
+     "w": 573,
+     "h": 900,
+     "yavg": 99.4,
+     "satavg": 18.5
+    }
+   }
+  },
+  {
+   "record_id": "cleveland:1961.390",
+   "source": "cleveland",
+   "object_id": "1961.390",
+   "title": "Carpet",
+   "source_url": "https://clevelandart.org/art/1961.390",
+   "image_url": "https://openaccess-cdn.clevelandart.org/1961.390/1961.390_web.jpg",
+   "institution": "The Cleveland Museum of Art",
+   "license": "CC0",
+   "license_basis": "field share_license_status/license; fallback program: CMA Open Access (CC0)",
+   "author": "(not provided by source)",
+   "date_created": "1800s–1960",
+   "materials": "Wool: Ghiordez knot; ",
+   "culture_verbatim": "Iran, Shirvan",
+   "region_claim": "persia",
+   "region_basis": "explicit ethnonym in culture/title/technique fields",
+   "provenance_confidence": "high",
+   "categories_verbatim": [
+    "Carpet",
+    "Textiles"
+   ],
+   "access_date": "2026-12-18",
+   "extra": {
+    "department": "Textiles",
+    "description": "",
+    "file": "cleveland_1961.390.jpg",
+    "qc": {
+     "w": 672,
+     "h": 900,
+     "yavg": 126.2,
+     "satavg": 20.9
+    }
+   }
+  },
+  {
+   "record_id": "cleveland:1961.392",
+   "source": "cleveland",
+   "object_id": "1961.392",
+   "title": "Carpet",
+   "source_url": "https://clevelandart.org/art/1961.392",
+   "image_url": "https://openaccess-cdn.clevelandart.org/1961.392/1961.392_web.jpg",
+   "institution": "The Cleveland Museum of Art",
+   "license": "CC0",
+   "license_basis": "field share_license_status/license; fallback program: CMA Open Access (CC0)",
+   "author": "(not provided by source)",
+   "date_created": "1800s–1960",
+   "materials": "Wool and cotton: Ghiordez knot; ",
+   "culture_verbatim": "Iran, Shirvan",
+   "region_claim": "persia",
+   "region_basis": "explicit ethnonym in culture/title/technique fields",
+   "provenance_confidence": "high",
+   "categories_verbatim": [
+    "Carpet",
+    "Textiles"
+   ],
+   "access_date": "2026-12-18",
+   "extra": {
+    "department": "Textiles",
+    "description": "",
+    "file": "cleveland_1961.392.jpg",
+    "qc": {
+     "w": 575,
+     "h": 900,
+     "yavg": 107.5,
+     "satavg": 15.7
+    }
+   }
+  },
+  {
+   "record_id": "cleveland:1953.128",
+   "source": "cleveland",
+   "object_id": "1953.128",
+   "title": "Portion of a Carpet",
+   "source_url": "https://clevelandart.org/art/1953.128",
+   "image_url": "https://openaccess-cdn.clevelandart.org/1953.128/1953.128_web.jpg",
+   "institution": "The Cleveland Museum of Art",
+   "license": "CC0",
+   "license_basis": "field share_license_status/license; fallback program: CMA Open Access (CC0)",
+   "author": "(not provided by source)",
+   "date_created": "1600s",
+   "materials": "knotted pile: jufti knot; wool and cotton; ",
+   "culture_verbatim": "Iran, Northwestern, 17th century",
+   "region_claim": "persia",
+   "region_basis": "explicit ethnonym in culture/title/technique fields",
+   "provenance_confidence": "high",
+   "categories_verbatim": [
+    "Carpet",
+    "T - Islamic"
+   ],
+   "access_date": "2026-12-18",
+   "extra": {
+    "department": "Textiles",
+    "description": "",
+    "file": "cleveland_1953.128.jpg",
+    "qc": {
+     "w": 900,
+     "h": 465,
+     "yavg": 89.0,
+     "satavg": 14.9
+    }
+   }
+  },
+  {
+   "record_id": "cleveland:1961.388",
+   "source": "cleveland",
+   "object_id": "1961.388",
+   "title": "Carpet (Kilim)",
+   "source_url": "https://clevelandart.org/art/1961.388",
+   "image_url": "https://openaccess-cdn.clevelandart.org/1961.388/1961.388_web.jpg",
+   "institution": "The Cleveland Museum of Art",
+   "license": "CC0",
+   "license_basis": "field share_license_status/license; fallback program: CMA Open Access (CC0)",
+   "author": "(not provided by source)",
+   "date_created": "late 19th-early 20th century",
+   "materials": "tapestry weave: wool and cotton; ",
+   "culture_verbatim": "Turkey, Anatolia",
+   "region_claim": "unknown",
+   "region_basis": "no explicit ethnonym in culture/title/technique fields — left unknown by policy",
+   "provenance_confidence": "none",
+   "categories_verbatim": [
+    "Carpet",
+    "T - Islamic"
+   ],
+   "access_date": "2026-12-18",
+   "extra": {
+    "department": "Textiles",
+    "description": "",
+    "file": "cleveland_1961.388.jpg",
+    "qc": {
+     "w": 641,
+     "h": 900,
+     "yavg": 80.3,
+     "satavg": 24.7
+    }
+   }
+  },
+  {
+   "record_id": "cleveland:1961.393",
+   "source": "cleveland",
+   "object_id": "1961.393",
+   "title": "Carpet",
+   "source_url": "https://clevelandart.org/art/1961.393",
+   "image_url": "https://openaccess-cdn.clevelandart.org/1961.393/1961.393_web.jpg",
+   "institution": "The Cleveland Museum of Art",
+   "license": "CC0",
+   "license_basis": "field share_license_status/license; fallback program: CMA Open Access (CC0)",
+   "author": "(not provided by source)",
+   "date_created": "19th-20th century",
+   "materials": "Ghiordez knot; wool and cotton; ",
+   "culture_verbatim": "Dagestan, 19th-20th century",
+   "region_claim": "unknown",
+   "region_basis": "no explicit ethnonym in culture/title/technique fields — left unknown by policy",
+   "provenance_confidence": "none",
+   "categories_verbatim": [
+    "Carpet",
+    "T - Islamic"
+   ],
+   "access_date": "2026-12-18",
+   "extra": {
+    "department": "Textiles",
+    "description": "",
+    "file": "cleveland_1961.393.jpg",
+    "qc": {
+     "w": 665,
+     "h": 900,
+     "yavg": 108.5,
+     "satavg": 17.5
+    }
+   }
+  },
+  {
+   "record_id": "cleveland:1929.847",
+   "source": "cleveland",
+   "object_id": "1929.847",
+   "title": "Fragment of a Carpet Border",
+   "source_url": "https://clevelandart.org/art/1929.847",
+   "image_url": "https://openaccess-cdn.clevelandart.org/1929.847/1929.847_web.jpg",
+   "institution": "The Cleveland Museum of Art",
+   "license": "CC0",
+   "license_basis": "field share_license_status/license; fallback program: CMA Open Access (CC0)",
+   "author": "(not provided by source)",
+   "date_created": "1500s",
+   "materials": "velvet (pile weave) with silk and metal thread; ",
+   "culture_verbatim": "India, 16th century",
+   "region_claim": "unknown",
+   "region_basis": "no explicit ethnonym in culture/title/technique fields — left unknown by policy",
+   "provenance_confidence": "none",
+   "categories_verbatim": [
+    "Carpet",
+    "Textiles"
+   ],
+   "access_date": "2026-12-18",
+   "extra": {
+    "department": "Textiles",
+    "description": "",
+    "file": "cleveland_1929.847.jpg",
+    "qc": {
+     "w": 1263,
+     "h": 679,
+     "yavg": 135.3,
+     "satavg": 17.0
+    },
+    "qc_note": "textile fragment/tapestry-like or heavily faded per visual review — decide: pile-carpet class or exclude"
+   }
+  },
+  {
+   "record_id": "cleveland:1927.374",
+   "source": "cleveland",
+   "object_id": "1927.374",
+   "title": "Fragment of a Carpet",
+   "source_url": "https://clevelandart.org/art/1927.374",
+   "image_url": "https://openaccess-cdn.clevelandart.org/1927.374/1927.374_web.jpg",
+   "institution": "The Cleveland Museum of Art",
+   "license": "CC0",
+   "license_basis": "field share_license_status/license; fallback program: CMA Open Access (CC0)",
+   "author": "(not provided by source)",
+   "date_created": "16th century (?)",
+   "materials": "silk; ",
+   "culture_verbatim": "India ? Iran ? Herat ?, 16th century (?)",
+   "region_claim": "herat",
+   "region_basis": "explicit ethnonym in culture/title/technique fields",
+   "provenance_confidence": "high",
+   "categories_verbatim": [
+    "Carpet",
+    "T - Islamic"
+   ],
+   "access_date": "2026-12-18",
+   "extra": {
+    "department": "Textiles",
+    "description": "",
+    "file": "cleveland_1927.374.jpg",
+    "qc": {
+     "w": 900,
+     "h": 437,
+     "yavg": 125.0,
+     "satavg": 15.6
+    },
+    "qc_note": "textile fragment/tapestry-like or heavily faded per visual review — decide: pile-carpet class or exclude"
+   }
+  },
+  {
+   "record_id": "cleveland:1916.1259",
+   "source": "cleveland",
+   "object_id": "1916.1259",
+   "title": "Summer Carpet",
+   "source_url": "https://clevelandart.org/art/1916.1259",
+   "image_url": "https://openaccess-cdn.clevelandart.org/1916.1259/1916.1259_web.jpg",
+   "institution": "The Cleveland Museum of Art",
+   "license": "CC0",
+   "license_basis": "field share_license_status/license; fallback program: CMA Open Access (CC0)",
+   "author": "(not provided by source)",
+   "date_created": "19th century?",
+   "materials": "brocaded satin; ",
+   "culture_verbatim": "India or Persia, 19th century ?",
+   "region_claim": "persia",
+   "region_basis": "explicit ethnonym in culture/title/technique fields",
+   "provenance_confidence": "high",
+   "categories_verbatim": [
+    "Textile",
+    "Textiles"
+   ],
+   "access_date": "2026-12-18",
+   "extra": {
+    "department": "Textiles",
+    "description": "",
+    "file": "cleveland_1916.1259.jpg",
+    "qc": {
+     "w": 626,
+     "h": 893,
+     "yavg": 119.4,
+     "satavg": 30.1
+    }
+   }
+  },
+  {
+   "record_id": "cleveland:1945.166",
+   "source": "cleveland",
+   "object_id": "1945.166",
+   "title": "Prayer Rug",
+   "source_url": "https://clevelandart.org/art/1945.166",
+   "image_url": "https://openaccess-cdn.clevelandart.org/1945.166/1945.166_web.jpg",
+   "institution": "The Cleveland Museum of Art",
+   "license": "CC0",
+   "license_basis": "field share_license_status/license; fallback program: CMA Open Access (CC0)",
+   "author": "(not provided by source)",
+   "date_created": "c. 1800s",
+   "materials": "wool and linen; ghiordes knot, extended tabby, fringe; ",
+   "culture_verbatim": "Caucasus, Daghestan, 19th century",
+   "region_claim": "caucasus",
+   "region_basis": "explicit ethnonym in culture/title/technique fields",
+   "provenance_confidence": "high",
+   "categories_verbatim": [
+    "Carpet",
+    "Textiles"
+   ],
+   "access_date": "2026-12-18",
+   "extra": {
+    "department": "Textiles",
+    "description": "",
+    "file": "cleveland_1945.166.jpg",
+    "qc": {
+     "w": 737,
+     "h": 900,
+     "yavg": 103.6,
+     "satavg": 16.0
+    }
+   }
+  },
+  {
+   "record_id": "cleveland:2010.191",
+   "source": "cleveland",
+   "object_id": "2010.191",
+   "title": "Door Rug (Ensi)",
+   "source_url": "https://clevelandart.org/art/2010.191",
+   "image_url": "https://openaccess-cdn.clevelandart.org/2010.191/2010.191_web.jpg",
+   "institution": "The Cleveland Museum of Art",
+   "license": "CC0",
+   "license_basis": "field share_license_status/license; fallback program: CMA Open Access (CC0)",
+   "author": "(not provided by source)",
+   "date_created": "c. 1900",
+   "materials": "knotted pile, asymmetrical knot, 117 knots psi; wool; ",
+   "culture_verbatim": "Turkmenistan, Yomud, 19th century",
+   "region_claim": "turkmen",
+   "region_basis": "explicit ethnonym in culture/title/technique fields",
+   "provenance_confidence": "high",
+   "categories_verbatim": [
+    "Carpet",
+    "Textiles"
+   ],
+   "access_date": "2026-12-18",
+   "extra": {
+    "department": "Textiles",
+    "description": "",
+    "file": "cleveland_2010.191.jpg",
+    "qc": {
+     "w": 900,
+     "h": 715,
+     "yavg": 78.8,
+     "satavg": 15.8
+    }
+   }
+  },
+  {
+   "record_id": "cleveland:1937.903",
+   "source": "cleveland",
+   "object_id": "1937.903",
+   "title": "Fourth-Phase Chief Blanket Style Rug",
+   "source_url": "https://clevelandart.org/art/1937.903",
+   "image_url": "https://openaccess-cdn.clevelandart.org/1937.903/1937.903_web.jpg",
+   "institution": "The Cleveland Museum of Art",
+   "license": "CC0",
+   "license_basis": "field share_license_status/license; fallback program: CMA Open Access (CC0)",
+   "author": "(not provided by source)",
+   "date_created": "c. 1900",
+   "materials": "wool (handspun, Germantown, and bayeta): tapestry weave; ",
+   "culture_verbatim": "Native North American, Southwest, Navajo (Diné)",
+   "region_claim": "unknown",
+   "region_basis": "no explicit ethnonym in culture/title/technique fields — left unknown by policy",
+   "provenance_confidence": "none",
+   "categories_verbatim": [
+    "Textile",
+    "T - Native North American"
+   ],
+   "access_date": "2026-12-18",
+   "extra": {
+    "department": "Textiles",
+    "description": "This rug is modeled on a coveted Diné (Navajo) garment type—a waterproof blanket worn around the shoulders. By the late 1700s, other Natives traded avidly for such blankets, which are classified accor",
+    "file": "cleveland_1937.903.jpg",
+    "qc": {
+     "w": 750,
+     "h": 642,
+     "yavg": 108.2,
+     "satavg": 12.1
+    },
+    "scope_note": "North American (Navajo) tradition per title — outside Afghan-regional priority; kept pending user review"
+   }
+  },
+  {
+   "record_id": "cleveland:1917.62",
+   "source": "cleveland",
+   "object_id": "1917.62",
+   "title": "Hubbell Revival-Style Rug with Moki (Moqui) Stripes",
+   "source_url": "https://clevelandart.org/art/1917.62",
+   "image_url": "https://openaccess-cdn.clevelandart.org/1917.62/1917.62_web.jpg",
+   "institution": "The Cleveland Museum of Art",
+   "license": "CC0",
+   "license_basis": "field share_license_status/license; fallback program: CMA Open Access (CC0)",
+   "author": "(not provided by source)",
+   "date_created": "c. 1890–1910",
+   "materials": "Wool (Germantown): tapestry weave; ",
+   "culture_verbatim": "America, Native North American, Southwest, Navajo (Dine), female artist",
+   "region_claim": "unknown",
+   "region_basis": "no explicit ethnonym in culture/title/technique fields — left unknown by policy",
+   "provenance_confidence": "none",
+   "categories_verbatim": [
+    "Textile",
+    "T - Native North American"
+   ],
+   "access_date": "2026-12-18",
+   "extra": {
+    "department": "Textiles",
+    "description": "Navajo blankets are splendid microcosms of the Southwest’s cultural richness. This example has two old Navajo designs: the terraced diamond and the striped moki pattern. Moki’s origin is unclear. It m",
+    "file": "cleveland_1917.62.jpg",
+    "qc": {
+     "w": 1198,
+     "h": 893,
+     "yavg": 110.6,
+     "satavg": 14.2
+    },
+    "scope_note": "North American (Navajo) tradition per title — outside Afghan-regional priority; kept pending user review"
+   }
+  },
+  {
+   "record_id": "cleveland:1937.900",
+   "source": "cleveland",
+   "object_id": "1937.900",
+   "title": "Banded Eyedazzler Style Rug",
+   "source_url": "https://clevelandart.org/art/1937.900",
+   "image_url": "https://openaccess-cdn.clevelandart.org/1937.900/1937.900_web.jpg",
+   "institution": "The Cleveland Museum of Art",
+   "license": "CC0",
+   "license_basis": "field share_license_status/license; fallback program: CMA Open Access (CC0)",
+   "author": "(not provided by source)",
+   "date_created": "c. 1890–1900",
+   "materials": "wool (handspun): tapestry weave; ",
+   "culture_verbatim": "Native North American, Southwest, Navajo (Diné)",
+   "region_claim": "unknown",
+   "region_basis": "no explicit ethnonym in culture/title/technique fields — left unknown by policy",
+   "provenance_confidence": "none",
+   "categories_verbatim": [
+    "Textile",
+    "T - Native North American"
+   ],
+   "access_date": "2026-12-18",
+   "extra": {
+    "department": "Textiles",
+    "description": "",
+    "file": "cleveland_1937.900.jpg",
+    "qc": {
+     "w": 900,
+     "h": 628,
+     "yavg": 113.6,
+     "satavg": 40.0
+    },
+    "scope_note": "North American (Navajo) tradition per title — outside Afghan-regional priority; kept pending user review"
+   }
+  },
+  {
+   "record_id": "cleveland:1921.565",
+   "source": "cleveland",
+   "object_id": "1921.565",
+   "title": "Rug (Third-phase Chief Blanket Style, Germantown Weaving)",
+   "source_url": "https://clevelandart.org/art/1921.565",
+   "image_url": "https://openaccess-cdn.clevelandart.org/1921.565/1921.565_web.jpg",
+   "institution": "The Cleveland Museum of Art",
+   "license": "CC0",
+   "license_basis": "field share_license_status/license; fallback program: CMA Open Access (CC0)",
+   "author": "(not provided by source)",
+   "date_created": "c. 1890–1910",
+   "materials": "cotton and wool: tapestry weave (Germantown); ",
+   "culture_verbatim": "Native North American, Southwest, Navajo (Diné)",
+   "region_claim": "unknown",
+   "region_basis": "no explicit ethnonym in culture/title/technique fields — left unknown by policy",
+   "provenance_confidence": "none",
+   "categories_verbatim": [
+    "Textile",
+    "T - Native North American"
+   ],
+   "access_date": "2026-12-18",
+   "extra": {
+    "department": "Textiles",
+    "description": "",
+    "file": "cleveland_1921.565.jpg",
+    "qc": {
+     "w": 900,
+     "h": 664,
+     "yavg": 108.6,
+     "satavg": 29.9
+    },
+    "scope_note": "North American (Navajo) tradition per title — outside Afghan-regional priority; kept pending user review"
+   }
+  },
+  {
+   "record_id": "cleveland:1921.563",
+   "source": "cleveland",
+   "object_id": "1921.563",
+   "title": "Rug",
+   "source_url": "https://clevelandart.org/art/1921.563",
+   "image_url": "https://openaccess-cdn.clevelandart.org/1921.563/1921.563_web.jpg",
+   "institution": "The Cleveland Museum of Art",
+   "license": "CC0",
+   "license_basis": "field share_license_status/license; fallback program: CMA Open Access (CC0)",
+   "author": "(not provided by source)",
+   "date_created": "c. 1890–1900",
+   "materials": "wool (handspun): tapestry weave; ",
+   "culture_verbatim": "Native North American, Southwest, Navajo (Diné)",
+   "region_claim": "unknown",
+   "region_basis": "no explicit ethnonym in culture/title/technique fields — left unknown by policy",
+   "provenance_confidence": "none",
+   "categories_verbatim": [
+    "Textile",
+    "T - Native North American"
+   ],
+   "access_date": "2026-12-18",
+   "extra": {
+    "department": "Textiles",
+    "description": "",
+    "file": "cleveland_1921.563.jpg",
+    "qc": {
+     "w": 1263,
+     "h": 879,
+     "yavg": 117.3,
+     "satavg": 34.2
+    },
+    "scope_note": "Navajo/Southwestern US tradition per visual review + style-title evidence (Chief Blanket/Eyedazzler/Moki/Hubbell vocabulary) — outside Afghan-regional priority; exclusion pending user review"
+   }
+  },
+  {
+   "record_id": "cleveland:1937.857",
+   "source": "cleveland",
+   "object_id": "1937.857",
+   "title": "Diamond Network Style Rug",
+   "source_url": "https://clevelandart.org/art/1937.857",
+   "image_url": "https://openaccess-cdn.clevelandart.org/1937.857/1937.857_web.jpg",
+   "institution": "The Cleveland Museum of Art",
+   "license": "CC0",
+   "license_basis": "field share_license_status/license; fallback program: CMA Open Access (CC0)",
+   "author": "(not provided by source)",
+   "date_created": "c. 1890–1900",
+   "materials": "wool (handspun): tapestry weave; ",
+   "culture_verbatim": "Native North American, Southwest, Navajo (Diné)",
+   "region_claim": "unknown",
+   "region_basis": "no explicit ethnonym in culture/title/technique fields — left unknown by policy",
+   "provenance_confidence": "none",
+   "categories_verbatim": [
+    "Textile",
+    "T - Native North American"
+   ],
+   "access_date": "2026-12-18",
+   "extra": {
+    "department": "Textiles",
+    "description": "",
+    "file": "cleveland_1937.857.jpg",
+    "qc": {
+     "w": 677,
+     "h": 893,
+     "yavg": 109.2,
+     "satavg": 15.0
+    },
+    "scope_note": "Navajo/Southwestern US tradition per visual review + style-title evidence (Chief Blanket/Eyedazzler/Moki/Hubbell vocabulary) — outside Afghan-regional priority; exclusion pending user review"
+   }
+  },
+  {
+   "record_id": "cleveland:1937.761",
+   "source": "cleveland",
+   "object_id": "1937.761",
+   "title": "Rug Banded with \"Diamond Stripes\"",
+   "source_url": "https://clevelandart.org/art/1937.761",
+   "image_url": "https://openaccess-cdn.clevelandart.org/1937.761/1937.761_web.jpg",
+   "institution": "The Cleveland Museum of Art",
+   "license": "CC0",
+   "license_basis": "field share_license_status/license; fallback program: CMA Open Access (CC0)",
+   "author": "(not provided by source)",
+   "date_created": "c. 1890–1900",
+   "materials": "wool (handspun): tapestry weave; ",
+   "culture_verbatim": "Native North American, Southwest, Navajo (Diné)",
+   "region_claim": "unknown",
+   "region_basis": "no explicit ethnonym in culture/title/technique fields — left unknown by policy",
+   "provenance_confidence": "none",
+   "categories_verbatim": [
+    "Textile",
+    "T - Native North American"
+   ],
+   "access_date": "2026-12-18",
+   "extra": {
+    "department": "Textiles",
+    "description": "",
+    "file": "cleveland_1937.761.jpg",
+    "qc": {
+     "w": 589,
+     "h": 893,
+     "yavg": 104.8,
+     "satavg": 18.0
+    },
+    "scope_note": "Navajo/Southwestern US tradition per visual review + style-title evidence (Chief Blanket/Eyedazzler/Moki/Hubbell vocabulary) — outside Afghan-regional priority; exclusion pending user review"
+   }
+  },
+  {
+   "record_id": "cleveland:1937.855",
+   "source": "cleveland",
+   "object_id": "1937.855",
+   "title": "Eyedazzler Style Rug",
+   "source_url": "https://clevelandart.org/art/1937.855",
+   "image_url": "https://openaccess-cdn.clevelandart.org/1937.855/1937.855_web.jpg",
+   "institution": "The Cleveland Museum of Art",
+   "license": "CC0",
+   "license_basis": "field share_license_status/license; fallback program: CMA Open Access (CC0)",
+   "author": "(not provided by source)",
+   "date_created": "c. 1890–1900",
+   "materials": "wool (handspun): tapestry weave; ",
+   "culture_verbatim": "Native North American, Southwest, Navajo (Diné)",
+   "region_claim": "unknown",
+   "region_basis": "no explicit ethnonym in culture/title/technique fields — left unknown by policy",
+   "provenance_confidence": "none",
+   "categories_verbatim": [
+    "Textile",
+    "T - Native North American"
+   ],
+   "access_date": "2026-12-18",
+   "extra": {
+    "department": "Textiles",
+    "description": "",
+    "file": "cleveland_1937.855.jpg",
+    "qc": {
+     "w": 643,
+     "h": 893,
+     "yavg": 118.7,
+     "satavg": 24.9
+    },
+    "scope_note": "North American (Navajo) tradition per title — outside Afghan-regional priority; kept pending user review"
+   }
+  },
+  {
+   "record_id": "cleveland:1937.901",
+   "source": "cleveland",
+   "object_id": "1937.901",
+   "title": "Banded Rug",
+   "source_url": "https://clevelandart.org/art/1937.901",
+   "image_url": "https://openaccess-cdn.clevelandart.org/1937.901/1937.901_web.jpg",
+   "institution": "The Cleveland Museum of Art",
+   "license": "CC0",
+   "license_basis": "field share_license_status/license; fallback program: CMA Open Access (CC0)",
+   "author": "(not provided by source)",
+   "date_created": "c. 1890–1900",
+   "materials": "cotton and wool (handspun and Germantown): tapestry weave; ",
+   "culture_verbatim": "Native North American, Southwest, Navajo (Diné)",
+   "region_claim": "unknown",
+   "region_basis": "no explicit ethnonym in culture/title/technique fields — left unknown by policy",
+   "provenance_confidence": "none",
+   "categories_verbatim": [
+    "Textile",
+    "T - Native North American"
+   ],
+   "access_date": "2026-12-18",
+   "extra": {
+    "department": "Textiles",
+    "description": "",
+    "file": "cleveland_1937.901.jpg",
+    "qc": {
+     "w": 726,
+     "h": 893,
+     "yavg": 119.8,
+     "satavg": 17.0
+    },
+    "scope_note": "Navajo/Southwestern US tradition per visual review + style-title evidence (Chief Blanket/Eyedazzler/Moki/Hubbell vocabulary) — outside Afghan-regional priority; exclusion pending user review"
+   }
+  },
+  {
+   "record_id": "cleveland:1921.561",
+   "source": "cleveland",
+   "object_id": "1921.561",
+   "title": "Rug (banded pound blanket style)",
+   "source_url": "https://clevelandart.org/art/1921.561",
+   "image_url": "https://openaccess-cdn.clevelandart.org/1921.561/1921.561_web.jpg",
+   "institution": "The Cleveland Museum of Art",
+   "license": "CC0",
+   "license_basis": "field share_license_status/license; fallback program: CMA Open Access (CC0)",
+   "author": "(not provided by source)",
+   "date_created": "c. 1895–1910",
+   "materials": "wool: tapestry weave; ",
+   "culture_verbatim": "Native North American, Southwest, Navajo (Diné)",
+   "region_claim": "unknown",
+   "region_basis": "no explicit ethnonym in culture/title/technique fields — left unknown by policy",
+   "provenance_confidence": "none",
+   "categories_verbatim": [
+    "Textile",
+    "T - Native North American"
+   ],
+   "access_date": "2026-12-18",
+   "extra": {
+    "department": "Textiles",
+    "description": "",
+    "file": "cleveland_1921.561.jpg",
+    "qc": {
+     "w": 1254,
+     "h": 893,
+     "yavg": 163.7,
+     "satavg": 24.5
+    },
+    "scope_note": "Navajo/Southwestern US tradition per visual review + style-title evidence (Chief Blanket/Eyedazzler/Moki/Hubbell vocabulary) — outside Afghan-regional priority; exclusion pending user review"
+   }
+  },
+  {
+   "record_id": "met:445994",
+   "source": "met",
+   "object_id": "445994",
+   "title": "Carpet",
+   "source_url": "https://www.metmuseum.org/art/collection/search/445994",
+   "image_url": "https://images.metmuseum.org/CRDImages/is/web-large/SC40567.jpg",
+   "institution": "The Metropolitan Museum of Art",
+   "license": "cc0",
+   "license_basis": "program: Met Open Access — isPublicDomain=true (CC0)",
+   "author": "(not provided by source)",
+   "date_created": "17th century",
+   "materials": "Silk (warp) cotton (weft), wool (weft and pile); asymmetrically knotted pile",
+   "culture_verbatim": "(none stated by source)",
+   "region_claim": "herat",
+   "region_basis": "explicit ethnonym in culture/geography/title fields",
+   "provenance_confidence": "high",
+   "categories_verbatim": [
+    "Islamic Art",
+    "Textiles-Rugs"
+   ],
+   "access_date": "2026-12-18",
+   "extra": {
+    "period": "",
+    "geography_verbatim": "probably Herat",
+    "file": "met_445994.jpg",
+    "qc": {
+     "w": 416,
+     "h": 624,
+     "yavg": 108.8,
+     "satavg": 28.1
+    }
+   }
+  },
+  {
+   "record_id": "met:447503",
+   "source": "met",
+   "object_id": "447503",
+   "title": "Yamut Main Carpet",
+   "source_url": "https://www.metmuseum.org/art/collection/search/447503",
+   "image_url": "https://images.metmuseum.org/CRDImages/is/web-large/RT111.jpg",
+   "institution": "The Metropolitan Museum of Art",
+   "license": "cc0",
+   "license_basis": "program: Met Open Access — isPublicDomain=true (CC0)",
+   "author": "(not provided by source)",
+   "date_created": "late 18th–early 19th century",
+   "materials": "Wool (warp, weft, and pile); symmetrically knotted pile",
+   "culture_verbatim": "Central Asia",
+   "region_claim": "turkmen-yomut",
+   "region_basis": "explicit ethnonym in culture/geography/title fields",
+   "provenance_confidence": "high",
+   "categories_verbatim": [
+    "Islamic Art",
+    "Textiles-Rugs"
+   ],
+   "access_date": "2026-12-18",
+   "extra": {
+    "period": "",
+    "geography_verbatim": "Central Asia",
+    "file": "met_447503.jpg",
+    "qc": {
+     "w": 600,
+     "h": 400,
+     "yavg": 98.6,
+     "satavg": 21.2
+    }
+   }
+  },
+  {
+   "record_id": "met:447504",
+   "source": "met",
+   "object_id": "447504",
+   "title": "Tekke Main Carpet",
+   "source_url": "https://www.metmuseum.org/art/collection/search/447504",
+   "image_url": "https://images.metmuseum.org/CRDImages/is/web-large/DP328949.jpg",
+   "institution": "The Metropolitan Museum of Art",
+   "license": "cc0",
+   "license_basis": "program: Met Open Access — isPublicDomain=true (CC0)",
+   "author": "(not provided by source)",
+   "date_created": "early 19th century",
+   "materials": "Wool (warp), wool (weft and pile); asymmetrically knotted pile",
+   "culture_verbatim": "Central Asia",
+   "region_claim": "turkmen-tekke",
+   "region_basis": "explicit ethnonym in culture/geography/title fields",
+   "provenance_confidence": "high",
+   "categories_verbatim": [
+    "Islamic Art",
+    "Textiles-Rugs"
+   ],
+   "access_date": "2026-12-18",
+   "extra": {
+    "period": "",
+    "geography_verbatim": "Central Asia",
+    "file": "met_447504.jpg",
+    "qc": {
+     "w": 430,
+     "h": 624,
+     "yavg": 63.2,
+     "satavg": 21.2
+    }
+   }
+  },
+  {
+   "record_id": "met:452598",
+   "source": "met",
+   "object_id": "452598",
+   "title": "Salor Main Carpet",
+   "source_url": "https://www.metmuseum.org/art/collection/search/452598",
+   "image_url": "https://images.metmuseum.org/CRDImages/is/web-large/DP331125.jpg",
+   "institution": "The Metropolitan Museum of Art",
+   "license": "cc0",
+   "license_basis": "program: Met Open Access — isPublicDomain=true (CC0)",
+   "author": "(not provided by source)",
+   "date_created": "late 18th–early 19th century",
+   "materials": "Wool (warp, weft, and pile), silk; asymmetrically knotted pile",
+   "culture_verbatim": "Central Asia",
+   "region_claim": "turkmen-salor",
+   "region_basis": "explicit ethnonym in culture/geography/title fields",
+   "provenance_confidence": "high",
+   "categories_verbatim": [
+    "Islamic Art",
+    "Textiles-Rugs"
+   ],
+   "access_date": "2026-12-18",
+   "extra": {
+    "period": "",
+    "geography_verbatim": "Central Asia",
+    "file": "met_452598.jpg",
+    "qc": {
+     "w": 483,
+     "h": 625,
+     "yavg": 78.6,
+     "satavg": 19.2
+    }
+   }
+  },
+  {
+   "record_id": "met:452596",
+   "source": "met",
+   "object_id": "452596",
+   "title": "Yomut Main Carpet",
+   "source_url": "https://www.metmuseum.org/art/collection/search/452596",
+   "image_url": "https://images.metmuseum.org/CRDImages/is/web-large/DP282000.jpg",
+   "institution": "The Metropolitan Museum of Art",
+   "license": "cc0",
+   "license_basis": "program: Met Open Access — isPublicDomain=true (CC0)",
+   "author": "(not provided by source)",
+   "date_created": "probably late 18th century",
+   "materials": "Wool pile on wool and cotton foundation",
+   "culture_verbatim": "Central Asia",
+   "region_claim": "turkmen-yomut",
+   "region_basis": "explicit ethnonym in culture/geography/title fields",
+   "provenance_confidence": "high",
+   "categories_verbatim": [
+    "Islamic Art",
+    "Textiles-Rugs"
+   ],
+   "access_date": "2026-12-18",
+   "extra": {
+    "period": "",
+    "geography_verbatim": "Central Asia",
+    "file": "met_452596.jpg",
+    "qc": {
+     "w": 406,
+     "h": 625,
+     "yavg": 61.6,
+     "satavg": 20.2
+    }
+   }
+  },
+  {
+   "record_id": "met:928622",
+   "source": "met",
+   "object_id": "928622",
+   "title": "Carpet",
+   "source_url": "https://www.metmuseum.org/art/collection/search/928622",
+   "image_url": "https://images.metmuseum.org/CRDImages/es/web-large/DP-45246-001.jpg",
+   "institution": "The Metropolitan Museum of Art",
+   "license": "cc0",
+   "license_basis": "program: Met Open Access — isPublicDomain=true (CC0)",
+   "author": "Thomas Whitty",
+   "date_created": "ca. 1765",
+   "materials": "Wool; knotted pile",
+   "culture_verbatim": "(none stated by source)",
+   "region_claim": "unknown",
+   "region_basis": "no explicit ethnonym in culture/geography/title fields — left unknown by policy",
+   "provenance_confidence": "none",
+   "categories_verbatim": [
+    "European Sculpture and Decorative Arts",
+    "Textiles-Rugs"
+   ],
+   "access_date": "2026-12-18",
+   "extra": {
+    "period": "",
+    "geography_verbatim": "",
+    "file": "met_928622.jpg",
+    "qc": {
+     "w": 540,
+     "h": 625,
+     "yavg": 125.5,
+     "satavg": 21.1
+    }
+   }
+  },
+  {
+   "record_id": "met:445995",
+   "source": "met",
+   "object_id": "445995",
+   "title": "Carpet",
+   "source_url": "https://www.metmuseum.org/art/collection/search/445995",
+   "image_url": "https://images.metmuseum.org/CRDImages/is/web-large/SC152659.jpg",
+   "institution": "The Metropolitan Museum of Art",
+   "license": "cc0",
+   "license_basis": "program: Met Open Access — isPublicDomain=true (CC0)",
+   "author": "(not provided by source)",
+   "date_created": "16th century",
+   "materials": "Silk (warp and weft), wool (pile); asymmetrically knotted pile",
+   "culture_verbatim": "(none stated by source)",
+   "region_claim": "unknown",
+   "region_basis": "no explicit ethnonym in culture/geography/title fields — left unknown by policy",
+   "provenance_confidence": "none",
+   "categories_verbatim": [
+    "Islamic Art",
+    "Textiles-Rugs"
+   ],
+   "access_date": "2026-12-18",
+   "extra": {
+    "period": "",
+    "geography_verbatim": "",
+    "file": "met_445995.jpg",
+    "qc": {
+     "w": 416,
+     "h": 624,
+     "yavg": 89.9,
+     "satavg": 22.5
+    }
+   }
+  },
+  {
+   "record_id": "met:452309",
+   "source": "met",
+   "object_id": "452309",
+   "title": "Carpet",
+   "source_url": "https://www.metmuseum.org/art/collection/search/452309",
+   "image_url": "https://images.metmuseum.org/CRDImages/is/web-large/DT5456.jpg",
+   "institution": "The Metropolitan Museum of Art",
+   "license": "cc0",
+   "license_basis": "program: Met Open Access — isPublicDomain=true (CC0)",
+   "author": "(not provided by source)",
+   "date_created": "ca. 1550",
+   "materials": "Wool (warp, weft, and pile); asymmetrically knotted pile",
+   "culture_verbatim": "(none stated by source)",
+   "region_claim": "unknown",
+   "region_basis": "no explicit ethnonym in culture/geography/title fields — left unknown by policy",
+   "provenance_confidence": "none",
+   "categories_verbatim": [
+    "Islamic Art",
+    "Textiles-Rugs"
+   ],
+   "access_date": "2026-12-18",
+   "extra": {
+    "period": "",
+    "geography_verbatim": "Cairo",
+    "file": "met_452309.jpg",
+    "qc": {
+     "w": 417,
+     "h": 624,
+     "yavg": 96.6,
+     "satavg": 27.1
+    }
+   }
+  },
+  {
+   "record_id": "met:452581",
+   "source": "met",
+   "object_id": "452581",
+   "title": "Carpet",
+   "source_url": "https://www.metmuseum.org/art/collection/search/452581",
+   "image_url": "https://images.metmuseum.org/CRDImages/is/web-large/DT5467.jpg",
+   "institution": "The Metropolitan Museum of Art",
+   "license": "cc0",
+   "license_basis": "program: Met Open Access — isPublicDomain=true (CC0)",
+   "author": "(not provided by source)",
+   "date_created": "probably late 18th–early 19th century",
+   "materials": "Wool (warp, weft, and pile); symmetrically knotted pile",
+   "culture_verbatim": "(none stated by source)",
+   "region_claim": "unknown",
+   "region_basis": "no explicit ethnonym in culture/geography/title fields — left unknown by policy",
+   "provenance_confidence": "none",
+   "categories_verbatim": [
+    "Islamic Art",
+    "Textiles-Rugs"
+   ],
+   "access_date": "2026-12-18",
+   "extra": {
+    "period": "",
+    "geography_verbatim": "",
+    "file": "met_452581.jpg",
+    "qc": {
+     "w": 492,
+     "h": 624,
+     "yavg": 102.3,
+     "satavg": 24.3
+    }
+   }
+  },
+  {
+   "record_id": "met:453581",
+   "source": "met",
+   "object_id": "453581",
+   "title": "Carpet",
+   "source_url": "https://www.metmuseum.org/art/collection/search/453581",
+   "image_url": "https://images.metmuseum.org/CRDImages/is/web-large/wb-59.148.JPG",
+   "institution": "The Metropolitan Museum of Art",
+   "license": "cc0",
+   "license_basis": "program: Met Open Access — isPublicDomain=true (CC0)",
+   "author": "(not provided by source)",
+   "date_created": "probably late 18th–early 19th century",
+   "materials": "Wool (warp, weft, and pile); symmetrically knotted pile",
+   "culture_verbatim": "(none stated by source)",
+   "region_claim": "unknown",
+   "region_basis": "no explicit ethnonym in culture/geography/title fields — left unknown by policy",
+   "provenance_confidence": "none",
+   "categories_verbatim": [
+    "Islamic Art",
+    "Textiles-Rugs"
+   ],
+   "access_date": "2026-12-18",
+   "extra": {
+    "period": "",
+    "geography_verbatim": "Ezine",
+    "file": "met_453581.jpg",
+    "qc": {
+     "w": 599,
+     "h": 539,
+     "yavg": 134.4,
+     "satavg": 21.2
+    }
+   }
+  },
+  {
+   "record_id": "met:42748",
+   "source": "met",
+   "object_id": "42748",
+   "title": "Carpet",
+   "source_url": "https://www.metmuseum.org/art/collection/search/42748",
+   "image_url": "https://images.metmuseum.org/CRDImages/as/web-large/LC-1991_198-001.jpg",
+   "institution": "The Metropolitan Museum of Art",
+   "license": "cc0",
+   "license_basis": "program: Met Open Access — isPublicDomain=true (CC0)",
+   "author": "(not provided by source)",
+   "date_created": "late 18th–19th century",
+   "materials": "Wool and cotton",
+   "culture_verbatim": "China",
+   "region_claim": "unknown",
+   "region_basis": "no explicit ethnonym in culture/geography/title fields — left unknown by policy",
+   "provenance_confidence": "none",
+   "categories_verbatim": [
+    "Asian Art",
+    "Textiles-Rugs"
+   ],
+   "access_date": "2026-12-18",
+   "extra": {
+    "period": "Qing dynasty (1644–1911)",
+    "geography_verbatim": "",
+    "file": "met_42748.jpg",
+    "qc": {
+     "w": 409,
+     "h": 624,
+     "yavg": 100.1,
+     "satavg": 19.6
+    }
+   }
+  },
+  {
+   "record_id": "met:450467",
+   "source": "met",
+   "object_id": "450467",
+   "title": "Carpet",
+   "source_url": "https://www.metmuseum.org/art/collection/search/450467",
+   "image_url": "https://images.metmuseum.org/CRDImages/is/web-large/DP169039.jpg",
+   "institution": "The Metropolitan Museum of Art",
+   "license": "cc0",
+   "license_basis": "program: Met Open Access — isPublicDomain=true (CC0)",
+   "author": "(not provided by source)",
+   "date_created": "late 15th–early 16th century",
+   "materials": "Wool (warp, weft and pile); asymmetrically knotted pile",
+   "culture_verbatim": "(none stated by source)",
+   "region_claim": "unknown",
+   "region_basis": "no explicit ethnonym in culture/geography/title fields — left unknown by policy",
+   "provenance_confidence": "none",
+   "categories_verbatim": [
+    "Islamic Art",
+    "Textiles-Rugs"
+   ],
+   "access_date": "2026-12-18",
+   "extra": {
+    "period": "",
+    "geography_verbatim": "Cairo",
+    "file": "met_450467.jpg",
+    "qc": {
+     "w": 537,
+     "h": 624,
+     "yavg": 98.4,
+     "satavg": 15.6
+    }
+   }
+  },
+  {
+   "record_id": "met:450506",
+   "source": "met",
+   "object_id": "450506",
+   "title": "Carpet",
+   "source_url": "https://www.metmuseum.org/art/collection/search/450506",
+   "image_url": "https://images.metmuseum.org/CRDImages/is/web-large/DP-14133-001.jpg",
+   "institution": "The Metropolitan Museum of Art",
+   "license": "cc0",
+   "license_basis": "program: Met Open Access — isPublicDomain=true (CC0)",
+   "author": "(not provided by source)",
+   "date_created": "late 16th–early 17th century",
+   "materials": "Silk, metal wrapped thread; tapestry weave",
+   "culture_verbatim": "(none stated by source)",
+   "region_claim": "unknown",
+   "region_basis": "no explicit ethnonym in culture/geography/title fields — left unknown by policy",
+   "provenance_confidence": "none",
+   "categories_verbatim": [
+    "Islamic Art",
+    "Textiles-Rugs"
+   ],
+   "access_date": "2026-12-18",
+   "extra": {
+    "period": "",
+    "geography_verbatim": "probably Kashan",
+    "file": "met_450506.jpg",
+    "qc": {
+     "w": 418,
+     "h": 625,
+     "yavg": 79.2,
+     "satavg": 22.4
+    }
+   }
+  },
+  {
+   "record_id": "met:446954",
+   "source": "met",
+   "object_id": "446954",
+   "title": "Carpet",
+   "source_url": "https://www.metmuseum.org/art/collection/search/446954",
+   "image_url": "https://images.metmuseum.org/CRDImages/is/web-large/DP168782.jpg",
+   "institution": "The Metropolitan Museum of Art",
+   "license": "cc0",
+   "license_basis": "program: Met Open Access — isPublicDomain=true (CC0)",
+   "author": "(not provided by source)",
+   "date_created": "second half 16th century",
+   "materials": "Silk (warp), cotton (weft), wool (pile); asymmetrically knotted pile",
+   "culture_verbatim": "(none stated by source)",
+   "region_claim": "unknown",
+   "region_basis": "no explicit ethnonym in culture/geography/title fields — left unknown by policy",
+   "provenance_confidence": "none",
+   "categories_verbatim": [
+    "Islamic Art",
+    "Textiles-Rugs"
+   ],
+   "access_date": "2026-12-18",
+   "extra": {
+    "period": "",
+    "geography_verbatim": "",
+    "file": "met_446954.jpg",
+    "qc": {
+     "w": 437,
+     "h": 624,
+     "yavg": 90.3,
+     "satavg": 18.6
+    }
+   }
+  },
+  {
+   "record_id": "met:446951",
+   "source": "met",
+   "object_id": "446951",
+   "title": "Carpet",
+   "source_url": "https://www.metmuseum.org/art/collection/search/446951",
+   "image_url": "https://images.metmuseum.org/CRDImages/is/web-large/DP328898.jpg",
+   "institution": "The Metropolitan Museum of Art",
+   "license": "cc0",
+   "license_basis": "program: Met Open Access — isPublicDomain=true (CC0)",
+   "author": "(not provided by source)",
+   "date_created": "16th century",
+   "materials": "Silk (warp and weft), wool (pile), metal wrapped thread; asymmetricaly knotted thread, brocaded",
+   "culture_verbatim": "(none stated by source)",
+   "region_claim": "unknown",
+   "region_basis": "no explicit ethnonym in culture/geography/title fields — left unknown by policy",
+   "provenance_confidence": "none",
+   "categories_verbatim": [
+    "Islamic Art",
+    "Textiles-Rugs"
+   ],
+   "access_date": "2026-12-18",
+   "extra": {
+    "period": "",
+    "geography_verbatim": "",
+    "file": "met_446951.jpg",
+    "qc": {
+     "w": 428,
+     "h": 625,
+     "yavg": 70.8,
+     "satavg": 18.1
+    }
+   }
+  },
+  {
+   "record_id": "met:451690",
+   "source": "met",
+   "object_id": "451690",
+   "title": "Carpet",
+   "source_url": "https://www.metmuseum.org/art/collection/search/451690",
+   "image_url": "https://images.metmuseum.org/CRDImages/is/web-large/DT5451.jpg",
+   "institution": "The Metropolitan Museum of Art",
+   "license": "cc0",
+   "license_basis": "program: Met Open Access — isPublicDomain=true (CC0)",
+   "author": "(not provided by source)",
+   "date_created": "dated 1188 AH/1774 CE",
+   "materials": "Cotton (warp and weft), wool (weft), silk (weft), metal wrapped silk thread; tapestry-woven",
+   "culture_verbatim": "(none stated by source)",
+   "region_claim": "unknown",
+   "region_basis": "no explicit ethnonym in culture/geography/title fields — left unknown by policy",
+   "provenance_confidence": "none",
+   "categories_verbatim": [
+    "Islamic Art",
+    "Textiles-Rugs"
+   ],
+   "access_date": "2026-12-18",
+   "extra": {
+    "period": "",
+    "geography_verbatim": "",
+    "file": "met_451690.jpg",
+    "qc": {
+     "w": 440,
+     "h": 624,
+     "yavg": 109.4,
+     "satavg": 18.5
+    }
+   }
+  },
+  {
+   "record_id": "met:452567",
+   "source": "met",
+   "object_id": "452567",
+   "title": "Carpet",
+   "source_url": "https://www.metmuseum.org/art/collection/search/452567",
+   "image_url": "https://images.metmuseum.org/CRDImages/is/web-large/DP218848.jpg",
+   "institution": "The Metropolitan Museum of Art",
+   "license": "cc0",
+   "license_basis": "program: Met Open Access — isPublicDomain=true (CC0)",
+   "author": "(not provided by source)",
+   "date_created": "18th century",
+   "materials": "Wool (warp, weft and pile); symmetrically knotted pile",
+   "culture_verbatim": "(none stated by source)",
+   "region_claim": "unknown",
+   "region_basis": "no explicit ethnonym in culture/geography/title fields — left unknown by policy",
+   "provenance_confidence": "none",
+   "categories_verbatim": [
+    "Islamic Art",
+    "Textiles-Rugs"
+   ],
+   "access_date": "2026-12-18",
+   "extra": {
+    "period": "",
+    "geography_verbatim": "",
+    "file": "met_452567.jpg",
+    "qc": {
+     "w": 466,
+     "h": 625,
+     "yavg": 93.2,
+     "satavg": 22.3
+    }
+   }
+  },
+  {
+   "record_id": "met:456970",
+   "source": "met",
+   "object_id": "456970",
+   "title": "'Holbein' Carpet",
+   "source_url": "https://www.metmuseum.org/art/collection/search/456970",
+   "image_url": "https://images.metmuseum.org/CRDImages/is/web-large/DP329376.jpg",
+   "institution": "The Metropolitan Museum of Art",
+   "license": "cc0",
+   "license_basis": "program: Met Open Access — isPublicDomain=true (CC0)",
+   "author": "(not provided by source)",
+   "date_created": "15th–16th century",
+   "materials": "Wool; symmetrically (?) knotted pile",
+   "culture_verbatim": "(none stated by source)",
+   "region_claim": "unknown",
+   "region_basis": "no explicit ethnonym in culture/geography/title fields — left unknown by policy",
+   "provenance_confidence": "none",
+   "categories_verbatim": [
+    "Islamic Art",
+    "Textiles-Rugs"
+   ],
+   "access_date": "2026-12-18",
+   "extra": {
+    "period": "",
+    "geography_verbatim": "",
+    "file": "met_456970.jpg",
+    "qc": {
+     "w": 452,
+     "h": 624,
+     "yavg": 71.1,
+     "satavg": 16.6
+    },
+    "qc_note": "very dark, pattern barely readable per visual review"
+   }
+  },
+  {
+   "record_id": "met:445297",
+   "source": "met",
+   "object_id": "445297",
+   "title": "'Lotto' Carpet",
+   "source_url": "https://www.metmuseum.org/art/collection/search/445297",
+   "image_url": "https://images.metmuseum.org/CRDImages/is/web-large/wb-08.167.1.JPG",
+   "institution": "The Metropolitan Museum of Art",
+   "license": "cc0",
+   "license_basis": "program: Met Open Access — isPublicDomain=true (CC0)",
+   "author": "(not provided by source)",
+   "date_created": "16th century",
+   "materials": "Wool (warp, weft and pile); symmetrically knotted pile",
+   "culture_verbatim": "(none stated by source)",
+   "region_claim": "unknown",
+   "region_basis": "no explicit ethnonym in culture/geography/title fields — left unknown by policy",
+   "provenance_confidence": "none",
+   "categories_verbatim": [
+    "Islamic Art",
+    "Textiles-Rugs"
+   ],
+   "access_date": "2026-12-18",
+   "extra": {
+    "period": "",
+    "geography_verbatim": "",
+    "file": "met_445297.jpg",
+    "qc": {
+     "w": 402,
+     "h": 624,
+     "yavg": 139.8,
+     "satavg": 30.8
+    }
+   }
+  },
+  {
+   "record_id": "met:446957",
+   "source": "met",
+   "object_id": "446957",
+   "title": "Carpet",
+   "source_url": "https://www.metmuseum.org/art/collection/search/446957",
+   "image_url": "https://images.metmuseum.org/CRDImages/is/web-large/wb-17.120.137.JPG",
+   "institution": "The Metropolitan Museum of Art",
+   "license": "cc0",
+   "license_basis": "program: Met Open Access — isPublicDomain=true (CC0)",
+   "author": "(not provided by source)",
+   "date_created": "17th century",
+   "materials": "Wool (warp, weft and pile); asymmetrically knotted pile",
+   "culture_verbatim": "(none stated by source)",
+   "region_claim": "unknown",
+   "region_basis": "no explicit ethnonym in culture/geography/title fields — left unknown by policy",
+   "provenance_confidence": "none",
+   "categories_verbatim": [
+    "Islamic Art",
+    "Textiles-Rugs"
+   ],
+   "access_date": "2026-12-18",
+   "extra": {
+    "period": "",
+    "geography_verbatim": "Cairo",
+    "file": "met_446957.jpg",
+    "qc": {
+     "w": 466,
+     "h": 625,
+     "yavg": 144.4,
+     "satavg": 25.8
+    }
+   }
+  },
+  {
+   "record_id": "met:447571",
+   "source": "met",
+   "object_id": "447571",
+   "title": "Lotto Carpet",
+   "source_url": "https://www.metmuseum.org/art/collection/search/447571",
+   "image_url": "https://images.metmuseum.org/CRDImages/is/web-large/AD-22.100.113a.JPG",
+   "institution": "The Metropolitan Museum of Art",
+   "license": "cc0",
+   "license_basis": "program: Met Open Access — isPublicDomain=true (CC0)",
+   "author": "(not provided by source)",
+   "date_created": "17th century",
+   "materials": "Wool (warp, weft and pile); symmetrically knotted pile",
+   "culture_verbatim": "(none stated by source)",
+   "region_claim": "unknown",
+   "region_basis": "no explicit ethnonym in culture/geography/title fields — left unknown by policy",
+   "provenance_confidence": "none",
+   "categories_verbatim": [
+    "Islamic Art",
+    "Textiles-Rugs"
+   ],
+   "access_date": "2026-12-18",
+   "extra": {
+    "period": "",
+    "geography_verbatim": "",
+    "file": "met_447571.jpg",
+    "qc": {
+     "w": 600,
+     "h": 450,
+     "yavg": 153.4,
+     "satavg": 42.8
+    }
+   }
+  },
+  {
+   "record_id": "met:451894",
+   "source": "met",
+   "object_id": "451894",
+   "title": "Pictorial Carpet",
+   "source_url": "https://www.metmuseum.org/art/collection/search/451894",
+   "image_url": "https://images.metmuseum.org/CRDImages/is/web-large/DP169947.jpg",
+   "institution": "The Metropolitan Museum of Art",
+   "license": "cc0",
+   "license_basis": "program: Met Open Access — isPublicDomain=true (CC0)",
+   "author": "(not provided by source)",
+   "date_created": "17th century",
+   "materials": "Silk (warp, weft, and pile), metal wrapped thread; asymmetrically knotted pile, brocaded",
+   "culture_verbatim": "(none stated by source)",
+   "region_claim": "unknown",
+   "region_basis": "no explicit ethnonym in culture/geography/title fields — left unknown by policy",
+   "provenance_confidence": "none",
+   "categories_verbatim": [
+    "Islamic Art",
+    "Textiles-Rugs"
+   ],
+   "access_date": "2026-12-18",
+   "extra": {
+    "period": "",
+    "geography_verbatim": "",
+    "file": "met_451894.jpg",
+    "qc": {
+     "w": 469,
+     "h": 624,
+     "yavg": 97.1,
+     "satavg": 17.1
+    }
+   }
+  },
+  {
+   "record_id": "met:456978",
+   "source": "met",
+   "object_id": "456978",
+   "title": "Carpet",
+   "source_url": "https://www.metmuseum.org/art/collection/search/456978",
+   "image_url": "https://images.metmuseum.org/CRDImages/is/web-large/Met_010.JPG",
+   "institution": "The Metropolitan Museum of Art",
+   "license": "cc0",
+   "license_basis": "program: Met Open Access — isPublicDomain=true (CC0)",
+   "author": "(not provided by source)",
+   "date_created": "16th–17th century",
+   "materials": "Wool; asymmetrically knotted pile",
+   "culture_verbatim": "(none stated by source)",
+   "region_claim": "unknown",
+   "region_basis": "no explicit ethnonym in culture/geography/title fields — left unknown by policy",
+   "provenance_confidence": "none",
+   "categories_verbatim": [
+    "Islamic Art",
+    "Textiles-Rugs"
+   ],
+   "access_date": "2026-12-18",
+   "extra": {
+    "period": "",
+    "geography_verbatim": "",
+    "file": "met_456978.jpg",
+    "qc": {
+     "w": 539,
+     "h": 625,
+     "yavg": 140.2,
+     "satavg": 14.5
+    },
+    "qc_note": "in-situ/installation photo, not a clean object shot"
+   }
+  },
+  {
+   "record_id": "met:206501",
+   "source": "met",
+   "object_id": "206501",
+   "title": "Carpet",
+   "source_url": "https://www.metmuseum.org/art/collection/search/206501",
+   "image_url": "https://images.metmuseum.org/CRDImages/es/web-large/DP155131.jpg",
+   "institution": "The Metropolitan Museum of Art",
+   "license": "cc0",
+   "license_basis": "program: Met Open Access — isPublicDomain=true (CC0)",
+   "author": "Savonnerie Manufactory",
+   "date_created": "1729–55",
+   "materials": "Knotted and cut wool pile (Ghiordes knot)",
+   "culture_verbatim": "(none stated by source)",
+   "region_claim": "unknown",
+   "region_basis": "no explicit ethnonym in culture/geography/title fields — left unknown by policy",
+   "provenance_confidence": "none",
+   "categories_verbatim": [
+    "European Sculpture and Decorative Arts",
+    "Textiles-Rugs"
+   ],
+   "access_date": "2026-12-18",
+   "extra": {
+    "period": "",
+    "geography_verbatim": "",
+    "file": "met_206501.jpg",
+    "qc": {
+     "w": 482,
+     "h": 624,
+     "yavg": 99.8,
+     "satavg": 19.1
+    }
+   }
+  },
+  {
+   "record_id": "met:452372",
+   "source": "met",
+   "object_id": "452372",
+   "title": "Carpet",
+   "source_url": "https://www.metmuseum.org/art/collection/search/452372",
+   "image_url": "https://images.metmuseum.org/CRDImages/is/web-large/RT259.jpg",
+   "institution": "The Metropolitan Museum of Art",
+   "license": "cc0",
+   "license_basis": "program: Met Open Access — isPublicDomain=true (CC0)",
+   "author": "(not provided by source)",
+   "date_created": "17th century",
+   "materials": "Wool (warp, weft, and pile); symmetrically knotted pile",
+   "culture_verbatim": "(none stated by source)",
+   "region_claim": "unknown",
+   "region_basis": "no explicit ethnonym in culture/geography/title fields — left unknown by policy",
+   "provenance_confidence": "none",
+   "categories_verbatim": [
+    "Islamic Art",
+    "Textiles-Rugs"
+   ],
+   "access_date": "2026-12-18",
+   "extra": {
+    "period": "",
+    "geography_verbatim": "",
+    "file": "met_452372.jpg",
+    "qc": {
+     "w": 416,
+     "h": 624,
+     "yavg": 92.8,
+     "satavg": 28.6
+    }
+   }
+  },
+  {
+   "record_id": "met:452569",
+   "source": "met",
+   "object_id": "452569",
+   "title": "Carpet",
+   "source_url": "https://www.metmuseum.org/art/collection/search/452569",
+   "image_url": "https://images.metmuseum.org/CRDImages/is/web-large/wb-1974.149.17.JPG",
+   "institution": "The Metropolitan Museum of Art",
+   "license": "cc0",
+   "license_basis": "program: Met Open Access — isPublicDomain=true (CC0)",
+   "author": "(not provided by source)",
+   "date_created": "18th century",
+   "materials": "Wool (warp, weft and pile); symmetrically knotted pile",
+   "culture_verbatim": "(none stated by source)",
+   "region_claim": "unknown",
+   "region_basis": "no explicit ethnonym in culture/geography/title fields — left unknown by policy",
+   "provenance_confidence": "none",
+   "categories_verbatim": [
+    "Islamic Art",
+    "Textiles-Rugs"
+   ],
+   "access_date": "2026-12-18",
+   "extra": {
+    "period": "",
+    "geography_verbatim": "",
+    "file": "met_452569.jpg",
+    "qc": {
+     "w": 421,
+     "h": 624,
+     "yavg": 157.6,
+     "satavg": 20.8
+    }
+   }
+  },
+  {
+   "record_id": "met:230709",
+   "source": "met",
+   "object_id": "230709",
+   "title": "Carpet",
+   "source_url": "https://www.metmuseum.org/art/collection/search/230709",
+   "image_url": "https://images.metmuseum.org/CRDImages/es/web-large/DP361835.jpg",
+   "institution": "The Metropolitan Museum of Art",
+   "license": "cc0",
+   "license_basis": "program: Met Open Access — isPublicDomain=true (CC0)",
+   "author": "(not provided by source)",
+   "date_created": "ca. 1846",
+   "materials": "Wool",
+   "culture_verbatim": "(none stated by source)",
+   "region_claim": "unknown",
+   "region_basis": "no explicit ethnonym in culture/geography/title fields — left unknown by policy",
+   "provenance_confidence": "none",
+   "categories_verbatim": [
+    "European Sculpture and Decorative Arts",
+    "Textiles-Rugs"
+   ],
+   "access_date": "2026-12-18",
+   "extra": {
+    "period": "",
+    "geography_verbatim": "",
+    "file": "met_230709.jpg",
+    "qc": {
+     "w": 535,
+     "h": 624,
+     "yavg": 75.9,
+     "satavg": 15.6
+    }
+   }
+  },
+  {
+   "record_id": "met:447531",
+   "source": "met",
+   "object_id": "447531",
+   "title": "Carpet",
+   "source_url": "https://www.metmuseum.org/art/collection/search/447531",
+   "image_url": "https://images.metmuseum.org/CRDImages/is/web-large/wb-22.100.73.JPG",
+   "institution": "The Metropolitan Museum of Art",
+   "license": "cc0",
+   "license_basis": "program: Met Open Access — isPublicDomain=true (CC0)",
+   "author": "(not provided by source)",
+   "date_created": "17th century",
+   "materials": "Cotton (warp and weft), wool (pile); asymmetrically knotted pile",
+   "culture_verbatim": "(none stated by source)",
+   "region_claim": "unknown",
+   "region_basis": "no explicit ethnonym in culture/geography/title fields — left unknown by policy",
+   "provenance_confidence": "none",
+   "categories_verbatim": [
+    "Islamic Art",
+    "Textiles-Rugs"
+   ],
+   "access_date": "2026-12-18",
+   "extra": {
+    "period": "",
+    "geography_verbatim": "",
+    "file": "met_447531.jpg",
+    "qc": {
+     "w": 496,
+     "h": 624,
+     "yavg": 141.1,
+     "satavg": 19.7
+    }
+   }
+  },
+  {
+   "record_id": "met:447544",
+   "source": "met",
+   "object_id": "447544",
+   "title": "Carpet",
+   "source_url": "https://www.metmuseum.org/art/collection/search/447544",
+   "image_url": "https://images.metmuseum.org/CRDImages/is/web-large/wb-22.100.86.JPG",
+   "institution": "The Metropolitan Museum of Art",
+   "license": "cc0",
+   "license_basis": "program: Met Open Access — isPublicDomain=true (CC0)",
+   "author": "(not provided by source)",
+   "date_created": "17th century",
+   "materials": "Wool (warp, weft and pile); symmetrically knotted pile",
+   "culture_verbatim": "(none stated by source)",
+   "region_claim": "unknown",
+   "region_basis": "no explicit ethnonym in culture/geography/title fields — left unknown by policy",
+   "provenance_confidence": "none",
+   "categories_verbatim": [
+    "Islamic Art",
+    "Textiles-Rugs"
+   ],
+   "access_date": "2026-12-18",
+   "extra": {
+    "period": "",
+    "geography_verbatim": "",
+    "file": "met_447544.jpg",
+    "qc": {
+     "w": 437,
+     "h": 625,
+     "yavg": 143.4,
+     "satavg": 25.6
+    }
+   }
+  },
+  {
+   "record_id": "met:13576",
+   "source": "met",
+   "object_id": "13576",
+   "title": "Embroidered Carpet",
+   "source_url": "https://www.metmuseum.org/art/collection/search/13576",
+   "image_url": "https://images.metmuseum.org/CRDImages/ad/web-large/DT823.jpg",
+   "institution": "The Metropolitan Museum of Art",
+   "license": "cc0",
+   "license_basis": "program: Met Open Access — isPublicDomain=true (CC0)",
+   "author": "Zeruah H. Guernsey Caswell",
+   "date_created": "1832–35",
+   "materials": "Wool, embroidered in chain-stitch",
+   "culture_verbatim": "American; New England",
+   "region_claim": "unknown",
+   "region_basis": "no explicit ethnonym in culture/geography/title fields — left unknown by policy",
+   "provenance_confidence": "none",
+   "categories_verbatim": [
+    "The American Wing",
+    ""
+   ],
+   "access_date": "2026-12-18",
+   "extra": {
+    "period": "",
+    "geography_verbatim": "Castleton New England",
+    "file": "met_13576.jpg",
+    "qc": {
+     "w": 585,
+     "h": 625,
+     "yavg": 97.8,
+     "satavg": 38.5
+    },
+    "qc_note": "textile fragment/tapestry-like or heavily faded per visual review — decide: pile-carpet class or exclude"
+   }
+  },
+  {
+   "record_id": "met:456971",
+   "source": "met",
+   "object_id": "456971",
+   "title": "Carpet",
+   "source_url": "https://www.metmuseum.org/art/collection/search/456971",
+   "image_url": "https://images.metmuseum.org/CRDImages/is/web-large/Met_002.JPG",
+   "institution": "The Metropolitan Museum of Art",
+   "license": "cc0",
+   "license_basis": "program: Met Open Access — isPublicDomain=true (CC0)",
+   "author": "(not provided by source)",
+   "date_created": "15th–16th century",
+   "materials": "Wool; symmetrically knotted pile",
+   "culture_verbatim": "Central Anatolia",
+   "region_claim": "unknown",
+   "region_basis": "no explicit ethnonym in culture/geography/title fields — left unknown by policy",
+   "provenance_confidence": "none",
+   "categories_verbatim": [
+    "Islamic Art",
+    "Textiles-Rugs"
+   ],
+   "access_date": "2026-12-18",
+   "extra": {
+    "period": "",
+    "geography_verbatim": "Central Anatolia",
+    "file": "met_456971.jpg",
+    "qc": {
+     "w": 512,
+     "h": 625,
+     "yavg": 91.2,
+     "satavg": 44.4
+    }
+   }
+  },
+  {
+   "record_id": "met:447513",
+   "source": "met",
+   "object_id": "447513",
+   "title": "Carpet",
+   "source_url": "https://www.metmuseum.org/art/collection/search/447513",
+   "image_url": "https://images.metmuseum.org/CRDImages/is/web-large/DP328975.jpg",
+   "institution": "The Metropolitan Museum of Art",
+   "license": "cc0",
+   "license_basis": "program: Met Open Access — isPublicDomain=true (CC0)",
+   "author": "(not provided by source)",
+   "date_created": "17th century",
+   "materials": "Wool (warp, weft and pile); asymmetrically knotted pile",
+   "culture_verbatim": "(none stated by source)",
+   "region_claim": "unknown",
+   "region_basis": "no explicit ethnonym in culture/geography/title fields — left unknown by policy",
+   "provenance_confidence": "none",
+   "categories_verbatim": [
+    "Islamic Art",
+    "Textiles-Rugs"
+   ],
+   "access_date": "2026-12-18",
+   "extra": {
+    "period": "",
+    "geography_verbatim": "",
+    "file": "met_447513.jpg",
+    "qc": {
+     "w": 513,
+     "h": 624,
+     "yavg": 74.6,
+     "satavg": 18.0
+    }
+   }
+  },
+  {
+   "record_id": "met:456976",
+   "source": "met",
+   "object_id": "456976",
+   "title": "Carpet",
+   "source_url": "https://www.metmuseum.org/art/collection/search/456976",
+   "image_url": "https://images.metmuseum.org/CRDImages/is/web-large/Met_007_008.JPG",
+   "institution": "The Metropolitan Museum of Art",
+   "license": "cc0",
+   "license_basis": "program: Met Open Access — isPublicDomain=true (CC0)",
+   "author": "(not provided by source)",
+   "date_created": "16th century",
+   "materials": "Wool; symmetrically knotted pile",
+   "culture_verbatim": "Western Anatolia",
+   "region_claim": "unknown",
+   "region_basis": "no explicit ethnonym in culture/geography/title fields — left unknown by policy",
+   "provenance_confidence": "none",
+   "categories_verbatim": [
+    "Islamic Art",
+    "Textiles-Rugs"
+   ],
+   "access_date": "2026-12-18",
+   "extra": {
+    "period": "",
+    "geography_verbatim": "Western Anatolia",
+    "file": "met_456976.jpg",
+    "qc": {
+     "w": 599,
+     "h": 518,
+     "yavg": 132.3,
+     "satavg": 32.5
+    },
+    "qc_note": "in-situ/installation photo, not a clean object shot"
+   }
+  },
+  {
+   "record_id": "met:13575",
+   "source": "met",
+   "object_id": "13575",
+   "title": "Carpet",
+   "source_url": "https://www.metmuseum.org/art/collection/search/13575",
+   "image_url": "https://images.metmuseum.org/CRDImages/ad/web-large/DP332451.jpg",
+   "institution": "The Metropolitan Museum of Art",
+   "license": "cc0",
+   "license_basis": "program: Met Open Access — isPublicDomain=true (CC0)",
+   "author": "Ann Moore",
+   "date_created": "1808–12",
+   "materials": "Wool, embroidered in cross-stitch",
+   "culture_verbatim": "American; Mid-Atlantic",
+   "region_claim": "unknown",
+   "region_basis": "no explicit ethnonym in culture/geography/title fields — left unknown by policy",
+   "provenance_confidence": "none",
+   "categories_verbatim": [
+    "The American Wing",
+    ""
+   ],
+   "access_date": "2026-12-18",
+   "extra": {
+    "period": "",
+    "geography_verbatim": "Champlain Mid-Atlantic",
+    "file": "met_13575.jpg",
+    "qc": {
+     "w": 600,
+     "h": 508,
+     "yavg": 105.8,
+     "satavg": 19.1
+    }
+   }
+  },
+  {
+   "record_id": "met:222983",
+   "source": "met",
+   "object_id": "222983",
+   "title": "Carpet",
+   "source_url": "https://www.metmuseum.org/art/collection/search/222983",
+   "image_url": "https://images.metmuseum.org/CRDImages/es/web-large/ERT442.jpg",
+   "institution": "The Metropolitan Museum of Art",
+   "license": "cc0",
+   "license_basis": "program: Met Open Access — isPublicDomain=true (CC0)",
+   "author": "A. L. [Rug maker]",
+   "date_created": "1765",
+   "materials": "Wool",
+   "culture_verbatim": "(none stated by source)",
+   "region_claim": "unknown",
+   "region_basis": "no explicit ethnonym in culture/geography/title fields — left unknown by policy",
+   "provenance_confidence": "none",
+   "categories_verbatim": [
+    "European Sculpture and Decorative Arts",
+    "Textiles-Rugs"
+   ],
+   "access_date": "2026-12-18",
+   "extra": {
+    "period": "",
+    "geography_verbatim": "",
+    "file": "met_222983.jpg",
+    "qc": {
+     "w": 416,
+     "h": 624,
+     "yavg": 76.1,
+     "satavg": 16.9
+    }
+   }
+  }
+ ],
+ "rejected": [
+  {
+   "record_id": "cleveland:1966.132",
+   "title": "Two-faced Carpet Fragment",
+   "reason": "QC rejected: low color content (SATAVG=7) {'w': 426, 'h': 893, 'yavg': 138.9, 'satavg': 6.9}"
+  },
+  {
+   "record_id": "cleveland:2006.201",
+   "title": "Turkmen Main Carpet ",
+   "reason": "duplicate within v2 collection"
+  },
+  {
+   "record_id": "cleveland:1928.205.a",
+   "title": "Fragments of a Carpet",
+   "reason": "duplicate within v2 collection"
+  },
+  {
+   "record_id": "cleveland:1942.25",
+   "title": "Carpet, so-called \"Polonaise\"",
+   "reason": "QC rejected: too small (900x390, min side 400) {'w': 900, 'h': 390}"
+  },
+  {
+   "record_id": "cleveland:1927.375",
+   "title": "Fragment of a Carpet",
+   "reason": "QC rejected: low color content (SATAVG=11) {'w': 844, 'h': 893, 'yavg': 92.6, 'satavg': 11.3}"
+  },
+  {
+   "record_id": "cleveland:1928.205.b",
+   "title": "Fragments of a Carpet",
+   "reason": "duplicate within v2 collection"
+  },
+  {
+   "record_id": "cleveland:1942.999",
+   "title": "Carpet Porters, Pera",
+   "reason": "QC rejected: low color content (SATAVG=4) {'w': 503, 'h': 893, 'yavg': 114.9, 'satavg': 4.1}"
+  },
+  {
+   "record_id": "met:446998",
+   "title": "Carpet",
+   "reason": "QC rejected: too small (244x624, min side 400) {'w': 244, 'h': 624}"
+  },
+  {
+   "record_id": "met:445237",
+   "title": "Carpet",
+   "reason": "QC rejected: low color content (SATAVG=0) {'w': 433, 'h': 625, 'yavg': 112.7, 'satavg': 0.0}"
+  },
+  {
+   "record_id": "met:451059",
+   "title": "Carpet",
+   "reason": "QC rejected: too small (271x624, min side 400) {'w': 271, 'h': 624}"
+  },
+  {
+   "record_id": "met:202600",
+   "title": "",
+   "reason": "error: fetch failed https://collectionapi.metmuseum.org/public/coll"
+  },
+  {
+   "record_id": "met:456982",
+   "title": "Tekke Main Carpet",
+   "reason": "duplicate within v2 collection"
+  },
+  {
+   "record_id": "met:447506",
+   "title": "Yomut Main Carpet",
+   "reason": "duplicate within v2 collection"
+  },
+  {
+   "record_id": "met:452597",
+   "title": "Yomut Main Carpet",
+   "reason": "duplicate within v2 collection"
+  },
+  {
+   "record_id": "met:451062",
+   "title": "Carpet",
+   "reason": "QC rejected: too small (373x624, min side 400) {'w': 373, 'h': 624}"
+  },
+  {
+   "record_id": "met:448586",
+   "title": "Carpet",
+   "reason": "QC rejected: too small (382x625, min side 400) {'w': 382, 'h': 625}"
+  },
+  {
+   "record_id": "met:207391",
+   "title": "Carpet",
+   "reason": "QC rejected: too small (364x625, min side 400) {'w': 364, 'h': 625}"
+  },
+  {
+   "record_id": "met:452828",
+   "title": "Carpet",
+   "reason": "QC rejected: too small (333x624, min side 400) {'w': 333, 'h': 624}"
+  },
+  {
+   "record_id": "met:447494",
+   "title": "Carpet",
+   "reason": "QC rejected: too small (329x624, min side 400) {'w': 329, 'h': 624}"
+  },
+  {
+   "record_id": "met:451494",
+   "title": "Carpet",
+   "reason": "QC rejected: too small (281x624, min side 400) {'w': 281, 'h': 624}"
+  },
+  {
+   "record_id": "met:450510",
+   "title": "Vase Carpet",
+   "reason": "QC rejected: too small (222x623, min side 400) {'w': 222, 'h': 623}"
+  },
+  {
+   "record_id": "met:451026",
+   "title": "'Polonaise' Carpet",
+   "reason": "QC rejected: too small (280x623, min side 400) {'w': 280, 'h': 623}"
+  },
+  {
+   "record_id": "met:451722",
+   "title": "\"Bird\" Carpet",
+   "reason": "QC rejected: too small (354x624, min side 400) {'w': 354, 'h': 624}"
+  },
+  {
+   "record_id": "met:447580",
+   "title": "Dragon Carpet",
+   "reason": "QC rejected: too small (350x624, min side 400) {'w': 350, 'h': 624}"
+  },
+  {
+   "record_id": "met:468454",
+   "title": "Carpet",
+   "reason": "QC rejected: too small (338x625, min side 400) {'w': 338, 'h': 625}"
+  },
+  {
+   "record_id": "met:447526",
+   "title": "Vase Carpet",
+   "reason": "QC rejected: too small (383x625, min side 400) {'w': 383, 'h': 625}"
+  },
+  {
+   "record_id": "met:445361",
+   "title": "Carpet",
+   "reason": "QC rejected: too small (382x624, min side 400) {'w': 382, 'h': 624}"
+  },
+  {
+   "record_id": "met:456988",
+   "title": "Carpet",
+   "reason": "QC rejected: too small (377x625, min side 400) {'w': 377, 'h': 625}"
+  },
+  {
+   "record_id": "met:451024",
+   "title": "Polonaise Carpet",
+   "reason": "QC rejected: too small (283x623, min side 400) {'w': 283, 'h': 623}"
+  },
+  {
+   "record_id": "met:451025",
+   "title": "Polonaise Carpet",
+   "reason": "QC rejected: too small (275x623, min side 400) {'w': 275, 'h': 623}"
+  },
+  {
+   "record_id": "met:447574",
+   "title": "Carpet",
+   "reason": "QC rejected: too small (381x625, min side 400) {'w': 381, 'h': 625}"
+  },
+  {
+   "record_id": "met:447576",
+   "title": "Carpet",
+   "reason": "QC rejected: too small (295x624, min side 400) {'w': 295, 'h': 624}"
+  },
+  {
+   "record_id": "met:68473",
+   "title": "Carpet",
+   "reason": "QC rejected: too small (341x625, min side 400) {'w': 341, 'h': 625}"
+  },
+  {
+   "record_id": "met:452398",
+   "title": "Carpet Fragment",
+   "reason": "duplicate within v2 collection"
+  },
+  {
+   "record_id": "met:221427",
+   "title": "Carpet",
+   "reason": "QC rejected: too small (294x623, min side 400) {'w': 294, 'h': 623}"
+  },
+  {
+   "record_id": "met:447474",
+   "title": "Carpet",
+   "reason": "QC rejected: too small (265x623, min side 400) {'w': 265, 'h': 623}"
+  },
+  {
+   "record_id": "met:447532",
+   "title": "Carpet",
+   "reason": "QC rejected: too small (324x623, min side 400) {'w': 324, 'h': 623}"
+  },
+  {
+   "record_id": "met:447540",
+   "title": "Carpet",
+   "reason": "QC rejected: too small (258x624, min side 400) {'w': 258, 'h': 624}"
+  },
+  {
+   "record_id": "met:450393",
+   "title": "Carpet",
+   "reason": "QC rejected: too small (242x624, min side 400) {'w': 242, 'h': 624}"
+  },
+  {
+   "record_id": "met:455276",
+   "title": "Carpet",
+   "reason": "QC rejected: too small (253x624, min side 400) {'w': 253, 'h': 624}"
+  },
+  {
+   "record_id": "met:452621",
+   "title": "Carpet Fragment",
+   "reason": "duplicate within v2 collection"
+  },
+  {
+   "record_id": "met:447583",
+   "title": "Garden Carpet",
+   "reason": "QC rejected: too small (375x624, min side 400) {'w': 375, 'h': 624}"
+  },
+  {
+   "record_id": "met:445310",
+   "title": "Carpet",
+   "reason": "QC rejected: low color content (SATAVG=0) {'w': 599, 'h': 437, 'yavg': 122.8, 'satavg': 0.0}"
+  },
+  {
+   "record_id": "met:448133",
+   "title": "Carpet Fragment",
+   "reason": "duplicate within v2 collection"
+  },
+  {
+   "record_id": "met:214344",
+   "title": "Carpet",
+   "reason": "QC rejected: too small (600x362, min side 400) {'w': 600, 'h': 362}"
+  },
+  {
+   "record_id": "met:450755",
+   "title": "Carpet",
+   "reason": "QC rejected: low color content (SATAVG=0) {'w': 421, 'h': 625, 'yavg': 103.6, 'satavg': 0.0}"
+  },
+  {
+   "record_id": "met:452808",
+   "title": "Carpet",
+   "reason": "QC rejected: too small (384x625, min side 400) {'w': 384, 'h': 625}"
+  },
+  {
+   "record_id": "met:68297",
+   "title": "Carpet",
+   "reason": "QC rejected: too small (332x625, min side 400) {'w': 332, 'h': 625}"
+  },
+  {
+   "record_id": "met:68475",
+   "title": "Carpet",
+   "reason": "QC rejected: too small (323x625, min side 400) {'w': 323, 'h': 625}"
+  },
+  {
+   "record_id": "met:13733",
+   "title": "Carpet",
+   "reason": "QC rejected: too small (276x625, min side 400) {'w': 276, 'h': 625}"
+  },
+  {
+   "record_id": "met:229127",
+   "title": "Carpet",
+   "reason": "QC rejected: low color content (SATAVG=0) {'w': 599, 'h': 567, 'yavg': 153.0, 'satavg': 0.0}"
+  },
+  {
+   "record_id": "met:445300",
+   "title": "Carpet",
+   "reason": "QC rejected: low color content (SATAVG=0) {'w': 599, 'h': 494, 'yavg': 135.2, 'satavg': 0.0}"
+  },
+  {
+   "record_id": "met:447479",
+   "title": "Carpet",
+   "reason": "QC rejected: low color content (SATAVG=0) {'w': 499, 'h': 624, 'yavg': 128.8, 'satavg': 0.0}"
+  },
+  {
+   "record_id": "met:447575",
+   "title": "Carpet",
+   "reason": "QC rejected: low color content (SATAVG=0) {'w': 450, 'h': 625, 'yavg': 95.8, 'satavg': 0.0}"
+  },
+  {
+   "record_id": "met:450468",
+   "title": "Carpet",
+   "reason": "QC rejected: too small (598x346, min side 400) {'w': 598, 'h': 346}"
+  },
+  {
+   "record_id": "met:451453",
+   "title": "Carpet",
+   "reason": "QC rejected: low color content (SATAVG=0) {'w': 407, 'h': 624, 'yavg': 91.6, 'satavg': 0.0}"
+  },
+  {
+   "record_id": "met:452574",
+   "title": "Carpet",
+   "reason": "QC rejected: low color content (SATAVG=0) {'w': 451, 'h': 624, 'yavg': 135.2, 'satavg': 0.0}"
+  },
+  {
+   "record_id": "cleveland:1954.778",
+   "title": "Bed Rug",
+   "reason": "scene/non-carpet subject matched 'embroidery' in title/type"
+  },
+  {
+   "record_id": "cleveland:1927.490",
+   "title": "Rug or Saddle Blanket",
+   "reason": "scene/non-carpet subject matched 'Saddle' in title/type"
+  },
+  {
+   "record_id": "cleveland:1921.557",
+   "title": "Rug (Woman's Wearing Blanket Style)",
+   "reason": "scene/non-carpet subject matched 'Woman' in title/type"
+  },
+  {
+   "record_id": "cleveland:2024.13",
+   "title": "Lions and Fox in a Rugged Landscape",
+   "reason": "scene/non-carpet subject matched 'painting' in title/type"
+  },
+  {
+   "record_id": "met:455041",
+   "title": "\"Laila and Majnun at School\", Folio from a Khamsa (Quintet) of Nizami of Ganja",
+   "reason": "not a carpet/rug per title/objectName"
+  },
+  {
+   "record_id": "met:446605",
+   "title": "\"Bahram Gur in the Yellow Palace on Sunday\", Folio 213 from a Khamsa (Quintet) of Nizami of Ganja",
+   "reason": "not a carpet/rug per title/objectName"
+  },
+  {
+   "record_id": "met:452671",
+   "title": "\"Interior Reception\", Folio 36r from a Bustan of Sa`di",
+   "reason": "not a carpet/rug per title/objectName"
+  },
+  {
+   "record_id": "met:288834",
+   "title": "[Professor Bledsoe]",
+   "reason": "not public domain (isPublicDomain=false)"
+  },
+  {
+   "record_id": "met:380779",
+   "title": "City Hall, New York",
+   "reason": "not public domain (isPublicDomain=false)"
+  },
+  {
+   "record_id": "met:388196",
+   "title": "Columbia College, New York",
+   "reason": "not public domain (isPublicDomain=false)"
+  },
+  {
+   "record_id": "met:388197",
+   "title": "View of the Bowling Green, Broadway, New York",
+   "reason": "not public domain (isPublicDomain=false)"
+  },
+  {
+   "record_id": "met:388206",
+   "title": "Columbia College, New York",
+   "reason": "not public domain (isPublicDomain=false)"
+  },
+  {
+   "record_id": "met:785198",
+   "title": "Bowl",
+   "reason": "not public domain (isPublicDomain=false)"
+  },
+  {
+   "record_id": "met:785199",
+   "title": "Bowl",
+   "reason": "not public domain (isPublicDomain=false)"
+  },
+  {
+   "record_id": "met:785200",
+   "title": "Bowl",
+   "reason": "not public domain (isPublicDomain=false)"
+  },
+  {
+   "record_id": "met:785201",
+   "title": "Bowl",
+   "reason": "not public domain (isPublicDomain=false)"
+  },
+  {
+   "record_id": "met:785202",
+   "title": "Bowl",
+   "reason": "not public domain (isPublicDomain=false)"
+  },
+  {
+   "record_id": "met:785203",
+   "title": "Bowl",
+   "reason": "not public domain (isPublicDomain=false)"
+  },
+  {
+   "record_id": "met:785204",
+   "title": "Bowl",
+   "reason": "not public domain (isPublicDomain=false)"
+  },
+  {
+   "record_id": "met:785205",
+   "title": "Plate",
+   "reason": "not public domain (isPublicDomain=false)"
+  },
+  {
+   "record_id": "met:785206",
+   "title": "Plate",
+   "reason": "not public domain (isPublicDomain=false)"
+  },
+  {
+   "record_id": "met:785207",
+   "title": "Plate",
+   "reason": "not public domain (isPublicDomain=false)"
+  },
+  {
+   "record_id": "met:785208",
+   "title": "Plate",
+   "reason": "not public domain (isPublicDomain=false)"
+  },
+  {
+   "record_id": "met:785209",
+   "title": "Plate",
+   "reason": "not public domain (isPublicDomain=false)"
+  },
+  {
+   "record_id": "met:785210",
+   "title": "Plate",
+   "reason": "not public domain (isPublicDomain=false)"
+  },
+  {
+   "record_id": "met:785211",
+   "title": "Platter",
+   "reason": "not public domain (isPublicDomain=false)"
+  },
+  {
+   "record_id": "met:785212",
+   "title": "Platter",
+   "reason": "not public domain (isPublicDomain=false)"
+  },
+  {
+   "record_id": "met:785213",
+   "title": "Platter",
+   "reason": "not public domain (isPublicDomain=false)"
+  },
+  {
+   "record_id": "met:785214",
+   "title": "Covered sauce tureen",
+   "reason": "not public domain (isPublicDomain=false)"
+  },
+  {
+   "record_id": "met:785215",
+   "title": "Covered tureen",
+   "reason": "not public domain (isPublicDomain=false)"
+  },
+  {
+   "record_id": "met:785216",
+   "title": "Covered tureen",
+   "reason": "not public domain (isPublicDomain=false)"
+  },
+  {
+   "record_id": "met:785217",
+   "title": "Covered soup tureen",
+   "reason": "not public domain (isPublicDomain=false)"
+  },
+  {
+   "record_id": "met:785218",
+   "title": "Bowl",
+   "reason": "not public domain (isPublicDomain=false)"
+  },
+  {
+   "record_id": "met:785219",
+   "title": "Plate",
+   "reason": "not public domain (isPublicDomain=false)"
+  },
+  {
+   "record_id": "met:785220",
+   "title": "Plate",
+   "reason": "not public domain (isPublicDomain=false)"
+  },
+  {
+   "record_id": "met:156157",
+   "title": "Bonnet",
+   "reason": "not a carpet/rug per title/objectName"
+  },
+  {
+   "record_id": "met:156258",
+   "title": "Dinner toque",
+   "reason": "not public domain (isPublicDomain=false)"
+  },
+  {
+   "record_id": "met:156602",
+   "title": "Dinner toque",
+   "reason": "not public domain (isPublicDomain=false)"
+  },
+  {
+   "record_id": "met:157488",
+   "title": "Accessory set",
+   "reason": "not public domain (isPublicDomain=false)"
+  },
+  {
+   "record_id": "met:168597",
+   "title": "Cap",
+   "reason": "not a carpet/rug per title/objectName"
+  },
+  {
+   "record_id": "met:168731",
+   "title": "Evening top hat",
+   "reason": "not public domain (isPublicDomain=false)"
+  },
+  {
+   "record_id": "met:168763",
+   "title": "Bonnet",
+   "reason": "not a carpet/rug per title/objectName"
+  },
+  {
+   "record_id": "met:168764",
+   "title": "Bonnet",
+   "reason": "not a carpet/rug per title/objectName"
+  },
+  {
+   "record_id": "met:169163",
+   "title": "Dinner cloche",
+   "reason": "not public domain (isPublicDomain=false)"
+  },
+  {
+   "record_id": "met:169472",
+   "title": "Sailor hat",
+   "reason": "not a carpet/rug per title/objectName"
+  },
+  {
+   "record_id": "met:631441",
+   "title": "Mary, Queen of Scots",
+   "reason": "not a carpet/rug per title/objectName"
+  },
+  {
+   "record_id": "met:653057",
+   "title": "Mrs. Anna J. Balch",
+   "reason": "not public domain (isPublicDomain=false)"
+  },
+  {
+   "record_id": "met:660050",
+   "title": "Frösche in Bauch und Rückenlage",
+   "reason": "not public domain (isPublicDomain=false)"
+  },
+  {
+   "record_id": "met:156291",
+   "title": "Evening hat",
+   "reason": "not a carpet/rug per title/objectName"
+  },
+  {
+   "record_id": "met:345076",
+   "title": "Arthur William Heintzelman: Modern American Etchers",
+   "reason": "not public domain (isPublicDomain=false)"
+  },
+  {
+   "record_id": "met:418000",
+   "title": "Clinton Hall, New York",
+   "reason": "not public domain (isPublicDomain=false)"
+  },
+  {
+   "record_id": "met:888998",
+   "title": "Clinton Hotel, Opposite the Park, in Beekman Street, New York",
+   "reason": "not public domain (isPublicDomain=false)"
+  },
+  {
+   "record_id": "met:14093",
+   "title": "Sampler",
+   "reason": "not a carpet/rug per title/objectName"
+  },
+  {
+   "record_id": "met:344540",
+   "title": "Fables of Aesop",
+   "reason": "not public domain (isPublicDomain=false)"
+  },
+  {
+   "record_id": "met:14092",
+   "title": "Sampler",
+   "reason": "not a carpet/rug per title/objectName"
+  },
+  {
+   "record_id": "met:369077",
+   "title": "Appleton's Journal of Literature, Science and Art, Vol. III",
+   "reason": "not public domain (isPublicDomain=false)"
+  },
+  {
+   "record_id": "met:11694",
+   "title": "The Black Fan",
+   "reason": "not public domain (isPublicDomain=false)"
+  },
+  {
+   "record_id": "met:889323",
+   "title": "Roger Shimomura : an American diary",
+   "reason": "not public domain (isPublicDomain=false)"
+  },
+  {
+   "record_id": "met:13744",
+   "title": "Memorial to Metcalf and Samuel Bowler",
+   "reason": "not public domain (isPublicDomain=false)"
+  },
+  {
+   "record_id": "met:7422",
+   "title": "Shelf Clock",
+   "reason": "not a carpet/rug per title/objectName"
+  },
+  {
+   "record_id": "met:625981",
+   "title": "The Prophet Jeremiah, from Prophets and Sibyls",
+   "reason": "not a carpet/rug per title/objectName"
+  },
+  {
+   "record_id": "met:202502",
+   "title": "Pembroke table",
+   "reason": "not a carpet/rug per title/objectName"
+  },
+  {
+   "record_id": "met:202601",
+   "title": "Mirror",
+   "reason": "not a carpet/rug per title/objectName"
+  },
+  {
+   "record_id": "met:202709",
+   "title": "Pair of hanging niches",
+   "reason": "not a carpet/rug per title/objectName"
+  },
+  {
+   "record_id": "met:202711",
+   "title": "Drop-leaf table",
+   "reason": "not a carpet/rug per title/objectName"
+  },
+  {
+   "record_id": "met:436683",
+   "title": "Lady Hester King (died 1873)",
+   "reason": "not a carpet/rug per title/objectName"
+  },
+  {
+   "record_id": "met:436808",
+   "title": "Edward Smith Stanley (1752–1834), Twelfth Earl of Derby, Elizabeth, Countess of Derby (Lady Elizabeth Hamilton, 1753–1797), and Their Son (Edward Smith Stanley, 1775–1851)",
+   "reason": "not a carpet/rug per title/objectName"
+  },
+  {
+   "record_id": "met:437968",
+   "title": "Landscape with Peasants at a Fountain",
+   "reason": "not a carpet/rug per title/objectName"
+  },
+  {
+   "record_id": "met:204546",
+   "title": "Card table",
+   "reason": "not a carpet/rug per title/objectName"
+  },
+  {
+   "record_id": "met:204549",
+   "title": "Pair of tables",
+   "reason": "not a carpet/rug per title/objectName"
+  },
+  {
+   "record_id": "met:204551",
+   "title": "Small writing table",
+   "reason": "not a carpet/rug per title/objectName"
+  },
+  {
+   "record_id": "met:204554",
+   "title": "Longcase clock",
+   "reason": "not a carpet/rug per title/objectName"
+  },
+  {
+   "record_id": "met:204555",
+   "title": "Pair of demi-lune cabinets",
+   "reason": "not a carpet/rug per title/objectName"
+  },
+  {
+   "record_id": "met:204556",
+   "title": "Mantel clock",
+   "reason": "not a carpet/rug per title/objectName"
+  },
+  {
+   "record_id": "met:204557",
+   "title": "Mirror",
+   "reason": "not a carpet/rug per title/objectName"
+  },
+  {
+   "record_id": "met:204558",
+   "title": "Armchair (part of a set)",
+   "reason": "not a carpet/rug per title/objectName"
+  },
+  {
+   "record_id": "met:204559",
+   "title": "Chimneypiece",
+   "reason": "not a carpet/rug per title/objectName"
+  },
+  {
+   "record_id": "met:45951",
+   "title": "Incense burner",
+   "reason": "not a carpet/rug per title/objectName"
+  },
+  {
+   "record_id": "met:47233",
+   "title": "Incense Burner",
+   "reason": "not a carpet/rug per title/objectName"
+  },
+  {
+   "record_id": "met:482398",
+   "title": "\"Grasshopper\" Textile",
+   "reason": "not public domain (isPublicDomain=false)"
+  },
+  {
+   "record_id": "met:48276",
+   "title": "Vase",
+   "reason": "not a carpet/rug per title/objectName"
+  },
+  {
+   "record_id": "met:48552",
+   "title": "Jar with lion-head ornaments",
+   "reason": "not a carpet/rug per title/objectName"
+  },
+  {
+   "record_id": "met:50726",
+   "title": "Bottle vase",
+   "reason": "not a carpet/rug per title/objectName"
+  },
+  {
+   "record_id": "met:61769",
+   "title": "Statuette of Seated Dog",
+   "reason": "not a carpet/rug per title/objectName"
+  },
+  {
+   "record_id": "met:61771",
+   "title": "Statuette of Seated Dog",
+   "reason": "not public domain (isPublicDomain=false)"
+  },
+  {
+   "record_id": "met:62049",
+   "title": "Covered Box",
+   "reason": "not a carpet/rug per title/objectName"
+  },
+  {
+   "record_id": "met:17472",
+   "title": "Needlework Picture",
+   "reason": "not a carpet/rug per title/objectName"
+  },
+  {
+   "record_id": "met:8487",
+   "title": "Terrestrial Globe",
+   "reason": "not a carpet/rug per title/objectName"
+  },
+  {
+   "record_id": "met:488733",
+   "title": "The Cathedrals of Wall Street",
+   "reason": "not public domain (isPublicDomain=false)"
+  },
+  {
+   "record_id": "met:263545",
+   "title": "Untitled - Image #5",
+   "reason": "not public domain (isPublicDomain=false)"
+  },
+  {
+   "record_id": "met:263546",
+   "title": "Untitled - Image #108",
+   "reason": "not public domain (isPublicDomain=false)"
+  },
+  {
+   "record_id": "met:336565",
+   "title": "Closed Door-Jiri",
+   "reason": "not public domain (isPublicDomain=false)"
+  },
+  {
+   "record_id": "met:207768",
+   "title": "Model for a statue of a hero",
+   "reason": "not a carpet/rug per title/objectName"
+  },
+  {
+   "record_id": "met:207778",
+   "title": "Frantz Liszt (1811–1866)",
+   "reason": "not a carpet/rug per title/objectName"
+  },
+  {
+   "record_id": "met:707888",
+   "title": "Botanical plate with fruiting branch",
+   "reason": "not a carpet/rug per title/objectName"
+  },
+  {
+   "record_id": "met:239463",
+   "title": "Wall mirror",
+   "reason": "not a carpet/rug per title/objectName"
+  },
+  {
+   "record_id": "met:207676",
+   "title": "The suicide of Ajax",
+   "reason": "not a carpet/rug per title/objectName"
+  },
+  {
+   "record_id": "met:338363",
+   "title": "Soldier, Son and Wife (Cycle: Illusion and Reality)",
+   "reason": "not public domain (isPublicDomain=false)"
+  },
+  {
+   "record_id": "met:338365",
+   "title": "Belle Epoque? (Fragment IV) (Cycle: Fragments)",
+   "reason": "not public domain (isPublicDomain=false)"
+  },
+  {
+   "record_id": "met:483212",
+   "title": "\"Before\" Wall Hanging",
+   "reason": "not public domain (isPublicDomain=false)"
+  },
+  {
+   "record_id": "met:368484",
+   "title": "Americans in Paris",
+   "reason": "not public domain (isPublicDomain=false)"
+  },
+  {
+   "record_id": "met:207789",
+   "title": "Ring with the Name of Pope Paul II (r. 1464–71)",
+   "reason": "not a carpet/rug per title/objectName"
+  },
+  {
+   "record_id": "met:632104",
+   "title": "Secretary cabinet",
+   "reason": "not a carpet/rug per title/objectName"
+  },
+  {
+   "record_id": "met:209206",
+   "title": "Upholstered armchair, originally from a set of eight, from Burley-on-the-Hill, Rutland (one of a pair)",
+   "reason": "not a carpet/rug per title/objectName"
+  },
+  {
+   "record_id": "met:237869",
+   "title": "Upholstered armchair, originally from a set of eight, from Burley-on-the-Hill, Rutland (one of a pair)",
+   "reason": "not a carpet/rug per title/objectName"
+  },
+  {
+   "record_id": "met:211359",
+   "title": "Charger",
+   "reason": "not public domain (isPublicDomain=false)"
+  },
+  {
+   "record_id": "met:207962",
+   "title": "Side table",
+   "reason": "not a carpet/rug per title/objectName"
+  },
+  {
+   "record_id": "met:786177",
+   "title": "Ewer with scenes depicting the legend of Marcus Curtius",
+   "reason": "not a carpet/rug per title/objectName"
+  },
+  {
+   "record_id": "met:768115",
+   "title": "Shiva as Vanquisher of the Three Cities (Shiva Tripuravijaya)",
+   "reason": "not a carpet/rug per title/objectName"
+  },
+  {
+   "record_id": "met:447498",
+   "title": "Storage Bag (Chuval) Face",
+   "reason": "not a carpet/rug per title/objectName"
+  },
+  {
+   "record_id": "met:447499",
+   "title": "Storage Bag (Chuval) Face",
+   "reason": "not a carpet/rug per title/objectName"
+  },
+  {
+   "record_id": "met:447501",
+   "title": "Tent Door Hanging (Ensi)",
+   "reason": "not a carpet/rug per title/objectName"
+  },
+  {
+   "record_id": "met:447735",
+   "title": "Textile Fragment",
+   "reason": "not public domain (isPublicDomain=false)"
+  },
+  {
+   "record_id": "met:453562",
+   "title": "Coat (Choga)",
+   "reason": "not a carpet/rug per title/objectName"
+  },
+  {
+   "record_id": "met:455517",
+   "title": "Pectoral Ornament",
+   "reason": "not public domain (isPublicDomain=false)"
+  },
+  {
+   "record_id": "met:453840",
+   "title": "Robe (Chyrpy)",
+   "reason": "not a carpet/rug per title/objectName"
+  },
+  {
+   "record_id": "met:90239",
+   "title": "Dorsal Plait Ornament",
+   "reason": "not public domain (isPublicDomain=false)"
+  },
+  {
+   "record_id": "met:455308",
+   "title": "Cordiform Pendant",
+   "reason": "not public domain (isPublicDomain=false)"
+  },
+  {
+   "record_id": "met:455234",
+   "title": "Dorsal Plait Ornament",
+   "reason": "not public domain (isPublicDomain=false)"
+  },
+  {
+   "record_id": "met:455528",
+   "title": "Dorsal Headdress Ornament",
+   "reason": "not public domain (isPublicDomain=false)"
+  },
+  {
+   "record_id": "met:455427",
+   "title": "Boy's Amulet in the Shape of Camels, One of a Pair",
+   "reason": "not public domain (isPublicDomain=false)"
+  },
+  {
+   "record_id": "met:455429",
+   "title": "Boy's Amulet in the Shape of Camels, One of a Pair",
+   "reason": "not public domain (isPublicDomain=false)"
+  },
+  {
+   "record_id": "met:455373",
+   "title": "Boy's Amulet, One of a Pair",
+   "reason": "not public domain (isPublicDomain=false)"
+  },
+  {
+   "record_id": "met:455374",
+   "title": "Boy's Amulet, One of a Pair",
+   "reason": "not public domain (isPublicDomain=false)"
+  },
+  {
+   "record_id": "met:202045",
+   "title": "Carpet",
+   "reason": "not public domain (isPublicDomain=false)"
+  },
+  {
+   "record_id": "met:346073",
+   "title": "Illustrated Catalogue of Carpets and Rugs",
+   "reason": "not public domain (isPublicDomain=false)"
+  },
+  {
+   "record_id": "met:348635",
+   "title": "Designs of seamless Axminster carpets",
+   "reason": "not public domain (isPublicDomain=false)"
+  },
+  {
+   "record_id": "met:351430",
+   "title": "The \"Hartford Saxony\" Rug, for Private Homes or Public Places",
+   "reason": "not public domain (isPublicDomain=false)"
+  },
+  {
+   "record_id": "met:354119",
+   "title": "Mohawk Chenille Minimum Retail Prices Effective Nov. 15, 1938",
+   "reason": "not public domain (isPublicDomain=false)"
+  },
+  {
+   "record_id": "met:489476",
+   "title": "Carpet",
+   "reason": "not public domain (isPublicDomain=false)"
+  },
+  {
+   "record_id": "met:492604",
+   "title": "Carpet",
+   "reason": "not public domain (isPublicDomain=false)"
+  },
+  {
+   "record_id": "met:450571",
+   "title": "Carpet",
+   "reason": "not public domain (isPublicDomain=false)"
+  },
+  {
+   "record_id": "met:486179",
+   "title": "Carpet",
+   "reason": "not public domain (isPublicDomain=false)"
+  },
+  {
+   "record_id": "met:456972",
+   "title": "'Ghirlandaio' Carpet",
+   "reason": "not public domain (isPublicDomain=false)"
+  },
+  {
+   "record_id": "met:452575",
+   "title": "‘Ghirlandaio’ Carpet",
+   "reason": "not public domain (isPublicDomain=false)"
+  },
+  {
+   "record_id": "met:447553",
+   "title": "Carpet",
+   "reason": "not public domain (isPublicDomain=false)"
+  },
+  {
+   "record_id": "met:447556",
+   "title": "Carpet",
+   "reason": "not public domain (isPublicDomain=false)"
+  },
+  {
+   "record_id": "met:448420",
+   "title": "Carpet",
+   "reason": "not public domain (isPublicDomain=false)"
+  },
+  {
+   "record_id": "met:450743",
+   "title": "Carpet",
+   "reason": "not public domain (isPublicDomain=false)"
+  },
+  {
+   "record_id": "met:452191",
+   "title": "Carpet",
+   "reason": "not public domain (isPublicDomain=false)"
+  },
+  {
+   "record_id": "met:452283",
+   "title": "Carpet",
+   "reason": "not public domain (isPublicDomain=false)"
+  },
+  {
+   "record_id": "met:452603",
+   "title": "Carpet",
+   "reason": "not public domain (isPublicDomain=false)"
+  },
+  {
+   "record_id": "met:447539",
+   "title": "Carpet",
+   "reason": "not public domain (isPublicDomain=false)"
+  },
+  {
+   "record_id": "met:448421",
+   "title": "Carpet",
+   "reason": "not public domain (isPublicDomain=false)"
+  },
+  {
+   "record_id": "met:451638",
+   "title": "Carpet",
+   "reason": "not public domain (isPublicDomain=false)"
+  },
+  {
+   "record_id": "met:452194",
+   "title": "Carpet",
+   "reason": "not public domain (isPublicDomain=false)"
+  },
+  {
+   "record_id": "met:452280",
+   "title": "Carpet",
+   "reason": "not public domain (isPublicDomain=false)"
+  },
+  {
+   "record_id": "met:452285",
+   "title": "Carpet",
+   "reason": "not public domain (isPublicDomain=false)"
+  },
+  {
+   "record_id": "met:453646",
+   "title": "Carpet",
+   "reason": "not public domain (isPublicDomain=false)"
+  },
+  {
+   "record_id": "met:447584",
+   "title": "Carpet",
+   "reason": "not public domain (isPublicDomain=false)"
+  },
+  {
+   "record_id": "met:452282",
+   "title": "Carpet",
+   "reason": "not public domain (isPublicDomain=false)"
+  },
+  {
+   "record_id": "met:452571",
+   "title": "Carpet",
+   "reason": "not public domain (isPublicDomain=false)"
+  },
+  {
+   "record_id": "met:452580",
+   "title": "Carpet",
+   "reason": "not public domain (isPublicDomain=false)"
+  },
+  {
+   "record_id": "met:452587",
+   "title": "Carpet",
+   "reason": "not public domain (isPublicDomain=false)"
+  },
+  {
+   "record_id": "met:452564",
+   "title": "Carpet",
+   "reason": "not public domain (isPublicDomain=false)"
+  },
+  {
+   "record_id": "met:452583",
+   "title": "Carpet",
+   "reason": "not public domain (isPublicDomain=false)"
+  },
+  {
+   "record_id": "met:447559",
+   "title": "Carpet",
+   "reason": "not public domain (isPublicDomain=false)"
+  },
+  {
+   "record_id": "met:452370",
+   "title": "Carpet",
+   "reason": "not public domain (isPublicDomain=false)"
+  },
+  {
+   "record_id": "met:453156",
+   "title": "Carpet",
+   "reason": "not public domain (isPublicDomain=false)"
+  },
+  {
+   "record_id": "met:447508",
+   "title": "Carpet",
+   "reason": "not public domain (isPublicDomain=false)"
+  },
+  {
+   "record_id": "met:447551",
+   "title": "Carpet",
+   "reason": "not public domain (isPublicDomain=false)"
+  },
+  {
+   "record_id": "met:452277",
+   "title": "Carpet",
+   "reason": "not public domain (isPublicDomain=false)"
+  },
+  {
+   "record_id": "met:452586",
+   "title": "Carpet",
+   "reason": "not public domain (isPublicDomain=false)"
+  },
+  {
+   "record_id": "met:448416",
+   "title": "Carpet",
+   "reason": "not public domain (isPublicDomain=false)"
+  },
+  {
+   "record_id": "met:450489",
+   "title": "Carpet",
+   "reason": "not public domain (isPublicDomain=false)"
+  },
+  {
+   "record_id": "met:451055",
+   "title": "Carpet",
+   "reason": "not public domain (isPublicDomain=false)"
+  },
+  {
+   "record_id": "met:452286",
+   "title": "Carpet",
+   "reason": "not public domain (isPublicDomain=false)"
+  },
+  {
+   "record_id": "met:452559",
+   "title": "Carpet",
+   "reason": "not public domain (isPublicDomain=false)"
+  },
+  {
+   "record_id": "cleveland:1927.375",
+   "title": "Fragment of a Carpet",
+   "reason": "duplicate within v2 collection"
+  },
+  {
+   "record_id": "met:202502",
+   "title": "",
+   "reason": "error: fetch failed https://collectionapi.metmuseum.org/public/coll"
+  },
+  {
+   "record_id": "met:452581",
+   "title": "",
+   "reason": "error: fetch failed https://collectionapi.metmuseum.org/public/coll"
+  },
+  {
+   "record_id": "met:202600",
+   "title": "Chest of drawers",
+   "reason": "not a carpet/rug per title/objectName"
+  },
+  {
+   "record_id": "cleveland:2022.363",
+   "title": "Untitled (reclining nude on carpet against painted backdrop of waves)",
+   "reason": "modern artwork photo — subject is a person, not a carpet (evidence: object title)"
+  },
+  {
+   "record_id": "met:447491",
+   "title": "Tribal Carpet with Medallion Design",
+   "reason": "photo shows a furnished room interior, not the carpet object (two independent visual reviews)",
+   "full_record": {
+    "record_id": "met:447491",
+    "source": "met",
+    "object_id": "447491",
+    "title": "Tribal Carpet with Medallion Design",
+    "source_url": "https://www.metmuseum.org/art/collection/search/447491",
+    "image_url": "https://images.metmuseum.org/CRDImages/is/web-large/wb-22.100.25.JPG",
+    "institution": "The Metropolitan Museum of Art",
+    "license": "cc0",
+    "license_basis": "program: Met Open Access — isPublicDomain=true (CC0)",
+    "author": "(not provided by source)",
+    "date_created": "18th century",
+    "materials": "Wool (warp, weft and pile); symmetrically knotted pile",
+    "culture_verbatim": "(none stated by source)",
+    "region_claim": "unknown",
+    "region_basis": "no explicit ethnonym in culture/geography/title fields — left unknown by policy",
+    "provenance_confidence": "none",
+    "categories_verbatim": [
+     "Islamic Art",
+     "Textiles-Rugs"
+    ],
+    "access_date": "2026-12-18",
+    "extra": {
+     "period": "",
+     "geography_verbatim": "probably Konya",
+     "file": "met_447491.jpg",
+     "qc": {
+      "w": 464,
+      "h": 624,
+      "yavg": 117.9,
+      "satavg": 26.7
+     }
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,232 @@
+record_id,title,reason
+cleveland:1966.132,Two-faced Carpet Fragment,"QC rejected: low color content (SATAVG=7) {'w': 426, 'h': 893, 'yavg': 138.9, 'satavg': 6.9}"
+cleveland:2006.201,Turkmen Main Carpet ,duplicate within v2 collection
+cleveland:1928.205.a,Fragments of a Carpet,duplicate within v2 collection
+cleveland:1942.25,"Carpet, so-called ""Polonaise""","QC rejected: too small (900x390, min side 400) {'w': 900, 'h': 390}"
+cleveland:1927.375,Fragment of a Carpet,"QC rejected: low color content (SATAVG=11) {'w': 844, 'h': 893, 'yavg': 92.6, 'satavg': 11.3}"
+cleveland:1928.205.b,Fragments of a Carpet,duplicate within v2 collection
+cleveland:1942.999,"Carpet Porters, Pera","QC rejected: low color content (SATAVG=4) {'w': 503, 'h': 893, 'yavg': 114.9, 'satavg': 4.1}"
+met:446998,Carpet,"QC rejected: too small (244x624, min side 400) {'w': 244, 'h': 624}"
+met:445237,Carpet,"QC rejected: low color content (SATAVG=0) {'w': 433, 'h': 625, 'yavg': 112.7, 'satavg': 0.0}"
+met:451059,Carpet,"QC rejected: too small (271x624, min side 400) {'w': 271, 'h': 624}"
+met:202600,,error: fetch failed https://collectionapi.metmuseum.org/public/coll
+met:456982,Tekke Main Carpet,duplicate within v2 collection
+met:447506,Yomut Main Carpet,duplicate within v2 collection
+met:452597,Yomut Main Carpet,duplicate within v2 collection
+met:451062,Carpet,"QC rejected: too small (373x624, min side 400) {'w': 373, 'h': 624}"
+met:448586,Carpet,"QC rejected: too small (382x625, min side 400) {'w': 382, 'h': 625}"
+met:207391,Carpet,"QC rejected: too small (364x625, min side 400) {'w': 364, 'h': 625}"
+met:452828,Carpet,"QC rejected: too small (333x624, min side 400) {'w': 333, 'h': 624}"
+met:447494,Carpet,"QC rejected: too small (329x624, min side 400) {'w': 329, 'h': 624}"
+met:451494,Carpet,"QC rejected: too small (281x624, min side 400) {'w': 281, 'h': 624}"
+met:450510,Vase Carpet,"QC rejected: too small (222x623, min side 400) {'w': 222, 'h': 623}"
+met:451026,'Polonaise' Carpet,"QC rejected: too small (280x623, min side 400) {'w': 280, 'h': 623}"
+met:451722,"""Bird"" Carpet","QC rejected: too small (354x624, min side 400) {'w': 354, 'h': 624}"
+met:447580,Dragon Carpet,"QC rejected: too small (350x624, min side 400) {'w': 350, 'h': 624}"
+met:468454,Carpet,"QC rejected: too small (338x625, min side 400) {'w': 338, 'h': 625}"
+met:447526,Vase Carpet,"QC rejected: too small (383x625, min side 400) {'w': 383, 'h': 625}"
+met:445361,Carpet,"QC rejected: too small (382x624, min side 400) {'w': 382, 'h': 624}"
+met:456988,Carpet,"QC rejected: too small (377x625, min side 400) {'w': 377, 'h': 625}"
+met:451024,Polonaise Carpet,"QC rejected: too small (283x623, min side 400) {'w': 283, 'h': 623}"
+met:451025,Polonaise Carpet,"QC rejected: too small (275x623, min side 400) {'w': 275, 'h': 623}"
+met:447574,Carpet,"QC rejected: too small (381x625, min side 400) {'w': 381, 'h': 625}"
+met:447576,Carpet,"QC rejected: too small (295x624, min side 400) {'w': 295, 'h': 624}"
+met:68473,Carpet,"QC rejected: too small (341x625, min side 400) {'w': 341, 'h': 625}"
+met:452398,Carpet Fragment,duplicate within v2 collection
+met:221427,Carpet,"QC rejected: too small (294x623, min side 400) {'w': 294, 'h': 623}"
+met:447474,Carpet,"QC rejected: too small (265x623, min side 400) {'w': 265, 'h': 623}"
+met:447532,Carpet,"QC rejected: too small (324x623, min side 400) {'w': 324, 'h': 623}"
+met:447540,Carpet,"QC rejected: too small (258x624, min side 400) {'w': 258, 'h': 624}"
+met:450393,Carpet,"QC rejected: too small (242x624, min side 400) {'w': 242, 'h': 624}"
+met:455276,Carpet,"QC rejected: too small (253x624, min side 400) {'w': 253, 'h': 624}"
+met:452621,Carpet Fragment,duplicate within v2 collection
+met:447583,Garden Carpet,"QC rejected: too small (375x624, min side 400) {'w': 375, 'h': 624}"
+met:445310,Carpet,"QC rejected: low color content (SATAVG=0) {'w': 599, 'h': 437, 'yavg': 122.8, 'satavg': 0.0}"
+met:448133,Carpet Fragment,duplicate within v2 collection
+met:214344,Carpet,"QC rejected: too small (600x362, min side 400) {'w': 600, 'h': 362}"
+met:450755,Carpet,"QC rejected: low color content (SATAVG=0) {'w': 421, 'h': 625, 'yavg': 103.6, 'satavg': 0.0}"
+met:452808,Carpet,"QC rejected: too small (384x625, min side 400) {'w': 384, 'h': 625}"
+met:68297,Carpet,"QC rejected: too small (332x625, min side 400) {'w': 332, 'h': 625}"
+met:68475,Carpet,"QC rejected: too small (323x625, min side 400) {'w': 323, 'h': 625}"
+met:13733,Carpet,"QC rejected: too small (276x625, min side 400) {'w': 276, 'h': 625}"
+met:229127,Carpet,"QC rejected: low color content (SATAVG=0) {'w': 599, 'h': 567, 'yavg': 153.0, 'satavg': 0.0}"
+met:445300,Carpet,"QC rejected: low color content (SATAVG=0) {'w': 599, 'h': 494, 'yavg': 135.2, 'satavg': 0.0}"
+met:447479,Carpet,"QC rejected: low color content (SATAVG=0) {'w': 499, 'h': 624, 'yavg': 128.8, 'satavg': 0.0}"
+met:447575,Carpet,"QC rejected: low color content (SATAVG=0) {'w': 450, 'h': 625, 'yavg': 95.8, 'satavg': 0.0}"
+met:450468,Carpet,"QC rejected: too small (598x346, min side 400) {'w': 598, 'h': 346}"
+met:451453,Carpet,"QC rejected: low color content (SATAVG=0) {'w': 407, 'h': 624, 'yavg': 91.6, 'satavg': 0.0}"
+met:452574,Carpet,"QC rejected: low color content (SATAVG=0) {'w': 451, 'h': 624, 'yavg': 135.2, 'satavg': 0.0}"
+cleveland:1954.778,Bed Rug,scene/non-carpet subject matched 'embroidery' in title/type
+cleveland:1927.490,Rug or Saddle Blanket,scene/non-carpet subject matched 'Saddle' in title/type
+cleveland:1921.557,Rug (Woman's Wearing Blanket Style),scene/non-carpet subject matched 'Woman' in title/type
+cleveland:2024.13,Lions and Fox in a Rugged Landscape,scene/non-carpet subject matched 'painting' in title/type
+met:455041,"""Laila and Majnun at School"", Folio from a Khamsa (Quintet) of Nizami of Ganja",not a carpet/rug per title/objectName
+met:446605,"""Bahram Gur in the Yellow Palace on Sunday"", Folio 213 from a Khamsa (Quintet) of Nizami of Ganja",not a carpet/rug per title/objectName
+met:452671,"""Interior Reception"", Folio 36r from a Bustan of Sa`di",not a carpet/rug per title/objectName
+met:288834,[Professor Bledsoe],not public domain (isPublicDomain=false)
+met:380779,"City Hall, New York",not public domain (isPublicDomain=false)
+met:388196,"Columbia College, New York",not public domain (isPublicDomain=false)
+met:388197,"View of the Bowling Green, Broadway, New York",not public domain (isPublicDomain=false)
+met:388206,"Columbia College, New York",not public domain (isPublicDomain=false)
+met:785198,Bowl,not public domain (isPublicDomain=false)
+met:785199,Bowl,not public domain (isPublicDomain=false)
+met:785200,Bowl,not public domain (isPublicDomain=false)
+met:785201,Bowl,not public domain (isPublicDomain=false)
+met:785202,Bowl,not public domain (isPublicDomain=false)
+met:785203,Bowl,not public domain (isPublicDomain=false)
+met:785204,Bowl,not public domain (isPublicDomain=false)
+met:785205,Plate,not public domain (isPublicDomain=false)
+met:785206,Plate,not public domain (isPublicDomain=false)
+met:785207,Plate,not public domain (isPublicDomain=false)
+met:785208,Plate,not public domain (isPublicDomain=false)
+met:785209,Plate,not public domain (isPublicDomain=false)
+met:785210,Plate,not public domain (isPublicDomain=false)
+met:785211,Platter,not public domain (isPublicDomain=false)
+met:785212,Platter,not public domain (isPublicDomain=false)
+met:785213,Platter,not public domain (isPublicDomain=false)
+met:785214,Covered sauce tureen,not public domain (isPublicDomain=false)
+met:785215,Covered tureen,not public domain (isPublicDomain=false)
+met:785216,Covered tureen,not public domain (isPublicDomain=false)
+met:785217,Covered soup tureen,not public domain (isPublicDomain=false)
+met:785218,Bowl,not public domain (isPublicDomain=false)
+met:785219,Plate,not public domain (isPublicDomain=false)
+met:785220,Plate,not public domain (isPublicDomain=false)
+met:156157,Bonnet,not a carpet/rug per title/objectName
+met:156258,Dinner toque,not public domain (isPublicDomain=false)
+met:156602,Dinner toque,not public domain (isPublicDomain=false)
+met:157488,Accessory set,not public domain (isPublicDomain=false)
+met:168597,Cap,not a carpet/rug per title/objectName
+met:168731,Evening top hat,not public domain (isPublicDomain=false)
+met:168763,Bonnet,not a carpet/rug per title/objectName
+met:168764,Bonnet,not a carpet/rug per title/objectName
+met:169163,Dinner cloche,not public domain (isPublicDomain=false)
+met:169472,Sailor hat,not a carpet/rug per title/objectName
+met:631441,"Mary, Queen of Scots",not a carpet/rug per title/objectName
+met:653057,Mrs. Anna J. Balch,not public domain (isPublicDomain=false)
+met:660050,Frösche in Bauch und Rückenlage,not public domain (isPublicDomain=false)
+met:156291,Evening hat,not a carpet/rug per title/objectName
+met:345076,Arthur William Heintzelman: Modern American Etchers,not public domain (isPublicDomain=false)
+met:418000,"Clinton Hall, New York",not public domain (isPublicDomain=false)
+met:888998,"Clinton Hotel, Opposite the Park, in Beekman Street, New York",not public domain (isPublicDomain=false)
+met:14093,Sampler,not a carpet/rug per title/objectName
+met:344540,Fables of Aesop,not public domain (isPublicDomain=false)
+met:14092,Sampler,not a carpet/rug per title/objectName
+met:369077,"Appleton's Journal of Literature, Science and Art, Vol. III",not public domain (isPublicDomain=false)
+met:11694,The Black Fan,not public domain (isPublicDomain=false)
+met:889323,Roger Shimomura : an American diary,not public domain (isPublicDomain=false)
+met:13744,Memorial to Metcalf and Samuel Bowler,not public domain (isPublicDomain=false)
+met:7422,Shelf Clock,not a carpet/rug per title/objectName
+met:625981,"The Prophet Jeremiah, from Prophets and Sibyls",not a carpet/rug per title/objectName
+met:202502,Pembroke table,not a carpet/rug per title/objectName
+met:202601,Mirror,not a carpet/rug per title/objectName
+met:202709,Pair of hanging niches,not a carpet/rug per title/objectName
+met:202711,Drop-leaf table,not a carpet/rug per title/objectName
+met:436683,Lady Hester King (died 1873),not a carpet/rug per title/objectName
+met:436808,"Edward Smith Stanley (1752–1834), Twelfth Earl of Derby, Elizabeth, Countess of Derby (Lady Elizabeth Hamilton, 1753–1797), and Their Son (Edward Smith Stanley, 1775–1851)",not a carpet/rug per title/objectName
+met:437968,Landscape with Peasants at a Fountain,not a carpet/rug per title/objectName
+met:204546,Card table,not a carpet/rug per title/objectName
+met:204549,Pair of tables,not a carpet/rug per title/objectName
+met:204551,Small writing table,not a carpet/rug per title/objectName
+met:204554,Longcase clock,not a carpet/rug per title/objectName
+met:204555,Pair of demi-lune cabinets,not a carpet/rug per title/objectName
+met:204556,Mantel clock,not a carpet/rug per title/objectName
+met:204557,Mirror,not a carpet/rug per title/objectName
+met:204558,Armchair (part of a set),not a carpet/rug per title/objectName
+met:204559,Chimneypiece,not a carpet/rug per title/objectName
+met:45951,Incense burner,not a carpet/rug per title/objectName
+met:47233,Incense Burner,not a carpet/rug per title/objectName
+met:482398,"""Grasshopper"" Textile",not public domain (isPublicDomain=false)
+met:48276,Vase,not a carpet/rug per title/objectName
+met:48552,Jar with lion-head ornaments,not a carpet/rug per title/objectName
+met:50726,Bottle vase,not a carpet/rug per title/objectName
+met:61769,Statuette of Seated Dog,not a carpet/rug per title/objectName
+met:61771,Statuette of Seated Dog,not public domain (isPublicDomain=false)
+met:62049,Covered Box,not a carpet/rug per title/objectName
+met:17472,Needlework Picture,not a carpet/rug per title/objectName
+met:8487,Terrestrial Globe,not a carpet/rug per title/objectName
+met:488733,The Cathedrals of Wall Street,not public domain (isPublicDomain=false)
+met:263545,Untitled - Image #5,not public domain (isPublicDomain=false)
+met:263546,Untitled - Image #108,not public domain (isPublicDomain=false)
+met:336565,Closed Door-Jiri,not public domain (isPublicDomain=false)
+met:207768,Model for a statue of a hero,not a carpet/rug per title/objectName
+met:207778,Frantz Liszt (1811–1866),not a carpet/rug per title/objectName
+met:707888,Botanical plate with fruiting branch,not a carpet/rug per title/objectName
+met:239463,Wall mirror,not a carpet/rug per title/objectName
+met:207676,The suicide of Ajax,not a carpet/rug per title/objectName
+met:338363,"Soldier, Son and Wife (Cycle: Illusion and Reality)",not public domain (isPublicDomain=false)
+met:338365,Belle Epoque? (Fragment IV) (Cycle: Fragments),not public domain (isPublicDomain=false)
+met:483212,"""Before"" Wall Hanging",not public domain (isPublicDomain=false)
+met:368484,Americans in Paris,not public domain (isPublicDomain=false)
+met:207789,Ring with the Name of Pope Paul II (r. 1464–71),not a carpet/rug per title/objectName
+met:632104,Secretary cabinet,not a carpet/rug per title/objectName
+met:209206,"Upholstered armchair, originally from a set of eight, from Burley-on-the-Hill, Rutland (one of a pair)",not a carpet/rug per title/objectName
+met:237869,"Upholstered armchair, originally from a set of eight, from Burley-on-the-Hill, Rutland (one of a pair)",not a carpet/rug per title/objectName
+met:211359,Charger,not public domain (isPublicDomain=false)
+met:207962,Side table,not a carpet/rug per title/objectName
+met:786177,Ewer with scenes depicting the legend of Marcus Curtius,not a carpet/rug per title/objectName
+met:768115,Shiva as Vanquisher of the Three Cities (Shiva Tripuravijaya),not a carpet/rug per title/objectName
+met:447498,Storage Bag (Chuval) Face,not a carpet/rug per title/objectName
+met:447499,Storage Bag (Chuval) Face,not a carpet/rug per title/objectName
+met:447501,Tent Door Hanging (Ensi),not a carpet/rug per title/objectName
+met:447735,Textile Fragment,not public domain (isPublicDomain=false)
+met:453562,Coat (Choga),not a carpet/rug per title/objectName
+met:455517,Pectoral Ornament,not public domain (isPublicDomain=false)
+met:453840,Robe (Chyrpy),not a carpet/rug per title/objectName
+met:90239,Dorsal Plait Ornament,not public domain (isPublicDomain=false)
+met:455308,Cordiform Pendant,not public domain (isPublicDomain=false)
+met:455234,Dorsal Plait Ornament,not public domain (isPublicDomain=false)
+met:455528,Dorsal Headdress Ornament,not public domain (isPublicDomain=false)
+met:455427,"Boy's Amulet in the Shape of Camels, One of a Pair",not public domain (isPublicDomain=false)
+met:455429,"Boy's Amulet in the Shape of Camels, One of a Pair",not public domain (isPublicDomain=false)
+met:455373,"Boy's Amulet, One of a Pair",not public domain (isPublicDomain=false)
+met:455374,"Boy's Amulet, One of a Pair",not public domain (isPublicDomain=false)
+met:202045,Carpet,not public domain (isPublicDomain=false)
+met:346073,Illustrated Catalogue of Carpets and Rugs,not public domain (isPublicDomain=false)
+met:348635,Designs of seamless Axminster carpets,not public domain (isPublicDomain=false)
+met:351430,"The ""Hartford Saxony"" Rug, for Private Homes or Public Places",not public domain (isPublicDomain=false)
+met:354119,"Mohawk Chenille Minimum Retail Prices Effective Nov. 15, 1938",not public domain (isPublicDomain=false)
+met:489476,Carpet,not public domain (isPublicDomain=false)
+met:492604,Carpet,not public domain (isPublicDomain=false)
+met:450571,Carpet,not public domain (isPublicDomain=false)
+met:486179,Carpet,not public domain (isPublicDomain=false)
+met:456972,'Ghirlandaio' Carpet,not public domain (isPublicDomain=false)
+met:452575,‘Ghirlandaio’ Carpet,not public domain (isPublicDomain=false)
+met:447553,Carpet,not public domain (isPublicDomain=false)
+met:447556,Carpet,not public domain (isPublicDomain=false)
+met:448420,Carpet,not public domain (isPublicDomain=false)
+met:450743,Carpet,not public domain (isPublicDomain=false)
+met:452191,Carpet,not public domain (isPublicDomain=false)
+met:452283,Carpet,not public domain (isPublicDomain=false)
+met:452603,Carpet,not public domain (isPublicDomain=false)
+met:447539,Carpet,not public domain (isPublicDomain=false)
+met:448421,Carpet,not public domain (isPublicDomain=false)
+met:451638,Carpet,not public domain (isPublicDomain=false)
+met:452194,Carpet,not public domain (isPublicDomain=false)
+met:452280,Carpet,not public domain (isPublicDomain=false)
+met:452285,Carpet,not public domain (isPublicDomain=false)
+met:453646,Carpet,not public domain (isPublicDomain=false)
+met:447584,Carpet,not public domain (isPublicDomain=false)
+met:452282,Carpet,not public domain (isPublicDomain=false)
+met:452571,Carpet,not public domain (isPublicDomain=false)
+met:452580,Carpet,not public domain (isPublicDomain=false)
+met:452587,Carpet,not public domain (isPublicDomain=false)
+met:452564,Carpet,not public domain (isPublicDomain=false)
+met:452583,Carpet,not public domain (isPublicDomain=false)
+met:447559,Carpet,not public domain (isPublicDomain=false)
+met:452370,Carpet,not public domain (isPublicDomain=false)
+met:453156,Carpet,not public domain (isPublicDomain=false)
+met:447508,Carpet,not public domain (isPublicDomain=false)
+met:447551,Carpet,not public domain (isPublicDomain=false)
+met:452277,Carpet,not public domain (isPublicDomain=false)
+met:452586,Carpet,not public domain (isPublicDomain=false)
+met:448416,Carpet,not public domain (isPublicDomain=false)
+met:450489,Carpet,not public domain (isPublicDomain=false)
+met:451055,Carpet,not public domain (isPublicDomain=false)
+met:452286,Carpet,not public domain (isPublicDomain=false)
+met:452559,Carpet,not public domain (isPublicDomain=false)
+cleveland:1927.375,Fragment of a Carpet,duplicate within v2 collection
+met:202502,,error: fetch failed https://collectionapi.metmuseum.org/public/coll
+met:452581,,error: fetch failed https://collectionapi.metmuseum.org/public/coll
+met:202600,Chest of drawers,not a carpet/rug per title/objectName
+cleveland:2022.363,Untitled (reclining nude on carpet against painted backdrop of waves),"modern artwork photo — subject is a person, not a carpet (evidence: object title)"
+met:447491,Tribal Carpet with Medallion Design,"photo shows a furnished room interior, not the carpet object (two independent visual reviews)"
