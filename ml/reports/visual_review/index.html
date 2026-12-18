@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NEGAAR Carpet AI — Visual Review</title>
+<style>
+  body { font-family: -apple-system, "Segoe UI", Roboto, sans-serif; margin: 0;
+         background: #faf8f5; color: #2b2417; line-height: 1.5; }
+  header { background: #7f1d2b; color: #f6f1e7; padding: 18px 16px; }
+  header h1 { margin: 0; font-size: 1.25rem; }
+  header p { margin: 4px 0 0; font-size: .85rem; opacity: .85; }
+  main { padding: 12px 16px 40px; max-width: 760px; margin: 0 auto; }
+  h2 { font-size: 1.05rem; border-bottom: 2px solid #e8dcc3; padding-bottom: 4px;
+       margin-top: 28px; }
+  figure { margin: 14px 0; background: #fff; border: 1px solid #e8dcc3;
+           border-radius: 10px; padding: 10px; }
+  figure img { width: 100%; height: auto; border-radius: 6px; display: block; }
+  figcaption { font-size: .82rem; color: #6b4a1f; margin-top: 6px; }
+  .swatches { display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0; }
+  .sw { width: 44px; height: 44px; border-radius: 8px; border: 1px solid #0002;
+        position: relative; }
+  .sw span { position: absolute; bottom: -20px; left: 0; right: 0; text-align: center;
+             font-size: .62rem; color: #555; }
+  .sw2 { margin-bottom: 22px; }
+  a { color: #7f1d2b; }
+  .note { background: #fdf3e7; border-left: 4px solid #c89b3c; padding: 8px 12px;
+          font-size: .82rem; border-radius: 0 8px 8px 0; }
+  ul { padding-left: 20px; font-size: .9rem; }
+</style>
+</head>
+<body>
+<header>
+  <h1>NEGAAR Carpet AI — Visual Review</h1>
+  <p>Existing outputs only · generated 2026-12-18 · v1 + datasets untouched (read-only review)</p>
+</header>
+<main>
+
+<h2>1 · Museum photo → 64×64 knot-grid (side by side)</h2>
+<p>Left: original museum photo (CC0, see dataset-real-v2 provenance). Right: the new
+deterministic Phase A conversion — fixed 8-color Afghan dye palette, Lab-space matching,
+2×2 block majority. The pipeline converts the <b>center square</b> of each photo by design;
+grayish museum backdrops currently map to teal (a documented palette artifact).</p>
+
+<figure><img src="https://raw.githubusercontent.com/amonter/negaar-carpet-ai/main/ml/reports/visual_review/sbs_herat_met_445994.png" alt="Herat carpet photo vs knot grid"><figcaption><b>Herat</b> — met:445994 (Metropolitan Museum, CC0). Medallion and border structure carry into the grid.</figcaption></figure>
+
+<figure><img src="https://raw.githubusercontent.com/amonter/negaar-carpet-ai/main/ml/reports/visual_review/sbs_baluch_cleveland_1961.385.png" alt="Baluch carpet photo vs knot grid"><figcaption><b>Baluch</b> — cleveland:1961.385 (Cleveland Museum, CC0).</figcaption></figure>
+
+<figure><img src="https://raw.githubusercontent.com/amonter/negaar-carpet-ai/main/ml/reports/visual_review/sbs_turkmen-tekke_met_447504.png" alt="Tekke carpet photo vs knot grid"><figcaption><b>Turkmen (Tekke)</b> — met:447504 (Metropolitan Museum, CC0).</figcaption></figure>
+
+<figure><img src="https://raw.githubusercontent.com/amonter/negaar-carpet-ai/main/ml/reports/visual_review/sbs_turkmen-yomut_met_447503.png" alt="Yomut carpet photo vs knot grid"><figcaption><b>Turkmen (Yomut)</b> — met:447503 (Metropolitan Museum, CC0).</figcaption></figure>
+
+<figure><img src="https://raw.githubusercontent.com/amonter/negaar-carpet-ai/main/ml/reports/visual_review/sbs_caucasus-kazak_cleveland_1989.473.png" alt="Kazak carpet photo vs knot grid"><figcaption><b>Caucasus (Kazak)</b> — cleveland:1989.473 (Cleveland Museum, CC0).</figcaption></figure>
+
+<figure><img src="https://raw.githubusercontent.com/amonter/negaar-carpet-ai/main/ml/reports/visual_review/sbs_persia_cleveland_1926.533.png" alt="Persian carpet photo vs knot grid"><figcaption><b>Persia</b> — cleveland:1926.533 (Cleveland Museum, CC0).</figcaption></figure>
+
+<h2>2 · The 12 frozen-test crop grids</h2>
+<p>64×64 crops from the frozen benchmark test objects (5 objects / 427 crops total),
+shown at 2px per knot. These are the exact grids the M4 model was evaluated on.
+Two low-information crops (photo background / near-uniform dark) are expected
+artifacts of stride-cropping whole photos.</p>
+
+<figure><img src="https://raw.githubusercontent.com/amonter/negaar-carpet-ai/main/ml/experiments/preproc/out/phase_b/frozen_test_crop_sheet.png" alt="12 frozen-test crop grids"><figcaption>3 rows × 4 columns, drawn from 4 of the 5 frozen test objects.</figcaption></figure>
+
+<h2>3 · Synthetic patterns — traditional and modern</h2>
+<p>From the existing M2 synthetic dataset (827 QC-passed tiles; read-only).</p>
+
+<figure><img src="https://raw.githubusercontent.com/amonter/negaar-carpet-ai/main/ml/reports/mosaic_all_styles.png" alt="Mosaic of all 10 synthetic styles"><figcaption>All 10 synthetic styles in one mosaic — traditional families (gul, herati, boteh, filpai, lachak, bam, kilim, geometric) plus modern/floral.</figcaption></figure>
+
+<figure><img src="https://raw.githubusercontent.com/amonter/negaar-carpet-ai/main/ml/reports/tiles_gul.png" alt="Traditional gul tiles"><figcaption><b>Traditional:</b> gul tiles (Turkmen-Afghan family, p4m symmetry).</figcaption></figure>
+
+<figure><img src="https://raw.githubusercontent.com/amonter/negaar-carpet-ai/main/ml/reports/tiles_modern.png" alt="Modern tiles"><figcaption><b>Modern:</b> modern tiles (bold contemporary palettes).</figcaption></figure>
+
+<figure><img src="https://raw.githubusercontent.com/amonter/negaar-carpet-ai/main/ml/reports/tiles_herati.png" alt="Herati tiles"><figcaption><b>Traditional:</b> herati tiles (the classic Herati fish-pattern family).</figcaption></figure>
+
+<figure><img src="https://raw.githubusercontent.com/amonter/negaar-carpet-ai/main/ml/reports/reference_carpets.png" alt="Reference carpets"><figcaption>24 reference carpets (full knot grids) used as synthetic generation bases.</figcaption></figure>
+
+<h2>4 · Color palettes &amp; yarn legends</h2>
+
+<figure><img src="https://raw.githubusercontent.com/amonter/negaar-carpet-ai/main/ml/reports/visual_review/palette_legend.png" alt="Palette legend"><figcaption>Row 1: the fixed 8-color Afghan dye reference palette used by the new
+conversion. Rows 2–4: example palettes recorded in the synthetic dataset
+(gul, herati, modern styles — 8 yarn colors each).</figcaption></figure>
+
+<p><b>Fixed dye palette (Phase A, names → hex):</b></p>
+<div class="swatches sw2">
+  <div class="sw" style="background:#9E3B2E"><span>madder</span></div>
+  <div class="sw" style="background:#2C3E70"><span>indigo</span></div>
+  <div class="sw" style="background:#5B4632"><span>walnut</span></div>
+  <div class="sw" style="background:#EDE3D0"><span>ivory</span></div>
+  <div class="sw" style="background:#C89B3C"><span>ochre</span></div>
+  <div class="sw" style="background:#3E6B5C"><span>teal</span></div>
+  <div class="sw" style="background:#4A2C3A"><span>plum</span></div>
+  <div class="sw" style="background:#2B2B2B"><span>charcoal</span></div>
+</div>
+
+<p><b>v1 app palette families (engine.js — used by the live app):</b></p>
+<div class="swatches sw2">
+  <div class="sw" style="background:#7f1d2b"></div><div class="sw" style="background:#2b3a67"></div>
+  <div class="sw" style="background:#e8dcc3"></div><div class="sw" style="background:#b48a3c"></div>
+  <div class="sw" style="background:#1d3a2b"></div><div class="sw" style="background:#8a5a12"></div>
+  <div class="sw" style="background:#1b1b1e"></div><div class="sw" style="background:#4b2e83"></div>
+</div>
+<p style="font-size:.8rem;color:#6b4a1f;margin-top:18px">Traditional (top) · gul-red · Sistani · Baluchi · Modern · Modern-cool · Pastel families all live in
+<code>engine.js PALETTES</code>.</p>
+
+<h2>5 · Weaving-map output — PNG + CSV (real v1 engine, headless)</h2>
+<p>Produced by running v1's actual <code>engine.js + patterns.js + render.js</code>
+headlessly (no browser, no v1 modification): the same <code>generateDesign</code> →
+48×64 view grid → <code>exportCsv</code> path the app uses.</p>
+
+<figure><img src="https://raw.githubusercontent.com/amonter/negaar-carpet-ai/main/ml/reports/visual_review/weave_map_herati_traditional.png" alt="Traditional herati weaving map"><figcaption><b>Traditional herati</b> (seed 424242, 200×300 cm): 48×64 knot map + numbered
+yarn legend. Grid cell = 1 knot; numbers = yarn codes used in the CSV.</figcaption></figure>
+
+<p>CSV (English): <a href="https://github.com/amonter/negaar-carpet-ai/blob/main/ml/reports/visual_review/weave_map_herati_traditional_en.csv">weave_map_herati_traditional_en.csv</a><br>
+CSV (Dari): <a href="https://github.com/amonter/negaar-carpet-ai/blob/main/ml/reports/visual_review/weave_map_herati_traditional_fa.csv">weave_map_herati_traditional_fa.csv</a></p>
+
+<figure><img src="https://raw.githubusercontent.com/amonter/negaar-carpet-ai/main/ml/reports/visual_review/weave_map_modern_bold.png" alt="Modern weaving map"><figcaption><b>Modern</b> (seed 777001, 170×240 cm): teal/orange contemporary design.</figcaption></figure>
+
+<p>CSV (English): <a href="https://github.com/amonter/negaar-carpet-ai/blob/main/ml/reports/visual_review/weave_map_modern_bold_en.csv">weave_map_modern_bold_en.csv</a><br>
+CSV (Dari): <a href="https://github.com/amonter/negaar-carpet-ai/blob/main/ml/reports/visual_review/weave_map_modern_bold_fa.csv">weave_map_modern_bold_fa.csv</a></p>
+
+<div class="note">
+<b>Honest notes.</b> (1) No weaving-map PNG/CSV existed on disk before — v1 generates
+them live in the browser; the two samples above were generated headlessly from v1's
+unmodified engine for this review. (2) The 64×64 conversion takes the center square
+of each photo by design. (3) Grayish museum backdrops/aged wool currently quantize
+to teal — recorded as a future-phase palette improvement (add a neutral anchor);
+measured during the audit, pipeline unchanged per your instruction.
+(4) Everything here reads existing datasets/outputs; nothing was retrained,
+regenerated, or modified.
+</div>
+
+<p style="font-size:.8rem;color:#6b4a1f">Repo: github.com/amonter/negaar-carpet-ai ·
+ML reports: <code>ml/reports/visual_review/</code> · Phase A+B:
+<code>ml/experiments/preproc/</code> · M4: <code>ml/experiments/m4/</code></p>
+
+</main>
+</body>
+</html>
