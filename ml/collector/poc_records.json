@@ -1,6 +1,87 @@
 {
  "records": [
   {
+   "record_id": "cleveland:2010.190",
+   "source": "cleveland",
+   "object_id": "2010.190",
+   "title": "Turkmen Main Carpet",
+   "source_url": "https://clevelandart.org/art/2010.190",
+   "image_url": "https://openaccess-cdn.clevelandart.org/2010.190/2010.190_web.jpg",
+   "institution": "The Cleveland Museum of Art",
+   "license": "CC0",
+   "license_basis": "field share_license_status/license; fallback program: CMA Open Access (CC0)",
+   "author": "(not provided by source)",
+   "date_created": "mid-1850s",
+   "materials": "Wool, knotted pile, 128-136 symmetrical knots per square inch; ",
+   "culture_verbatim": "Turkmenistan, Yomud tribe, 19th century",
+   "region_claim": "turkmen",
+   "region_basis": "explicit ethnonym in culture/title/technique fields",
+   "provenance_confidence": "high",
+   "categories_verbatim": [
+    "Carpet",
+    "Textiles"
+   ],
+   "access_date": "2026-12-18",
+   "extra": {
+    "department": "Textiles",
+    "description": "In the Islamic world, carpets symbolize status and wealth. A carpet’s origin can be identified by its design, color, and technique. Shades of red and lobed motifs, or guls, are hallmarks of Turkmen ca"
+   }
+  },
+  {
+   "record_id": "cleveland:1962.263",
+   "source": "cleveland",
+   "object_id": "1962.263",
+   "title": "Carpet",
+   "source_url": "https://clevelandart.org/art/1962.263",
+   "image_url": "https://openaccess-cdn.clevelandart.org/1962.263/1962.263_web.jpg",
+   "institution": "The Cleveland Museum of Art",
+   "license": "CC0",
+   "license_basis": "field share_license_status/license; fallback program: CMA Open Access (CC0)",
+   "author": "(not provided by source)",
+   "date_created": "1500s",
+   "materials": "wool and cotton: Senna knot; ",
+   "culture_verbatim": "Iran, Herat",
+   "region_claim": "herat",
+   "region_basis": "explicit ethnonym in culture/title/technique fields",
+   "provenance_confidence": "high",
+   "categories_verbatim": [
+    "Carpet",
+    "T - Islamic"
+   ],
+   "access_date": "2026-12-18",
+   "extra": {
+    "department": "Textiles",
+    "description": "The Mughals, with their nomadic Central Asian roots, were constantly on the move. They were adept at transporting the trappings of their residences and bases of operation from place to place. Fine car"
+   }
+  },
+  {
+   "record_id": "cleveland:1927.374",
+   "source": "cleveland",
+   "object_id": "1927.374",
+   "title": "Fragment of a Carpet",
+   "source_url": "https://clevelandart.org/art/1927.374",
+   "image_url": "https://openaccess-cdn.clevelandart.org/1927.374/1927.374_web.jpg",
+   "institution": "The Cleveland Museum of Art",
+   "license": "CC0",
+   "license_basis": "field share_license_status/license; fallback program: CMA Open Access (CC0)",
+   "author": "(not provided by source)",
+   "date_created": "16th century (?)",
+   "materials": "silk; ",
+   "culture_verbatim": "India ? Iran ? Herat ?, 16th century (?)",
+   "region_claim": "herat",
+   "region_basis": "explicit ethnonym in culture/title/technique fields",
+   "provenance_confidence": "high",
+   "categories_verbatim": [
+    "Carpet",
+    "T - Islamic"
+   ],
+   "access_date": "2026-12-18",
+   "extra": {
+    "department": "Textiles",
+    "description": ""
+   }
+  },
+  {
    "record_id": "cleveland:1950.8",
    "source": "cleveland",
    "object_id": "1950.8",
@@ -28,87 +109,6 @@
    }
   },
   {
-   "record_id": "cleveland:1926.533",
-   "source": "cleveland",
-   "object_id": "1926.533",
-   "title": "Royal Carpet with Silk and Metal Thread",
-   "source_url": "https://clevelandart.org/art/1926.533",
-   "image_url": "https://openaccess-cdn.clevelandart.org/1926.533/1926.533_web.jpg",
-   "institution": "The Cleveland Museum of Art",
-   "license": "CC0",
-   "license_basis": "field share_license_status/license; fallback program: CMA Open Access (CC0)",
-   "author": "",
-   "date_created": "1600–1625",
-   "materials": "Cotton: warp; cotton and silk: wefts; silk: pile, asymmetrical knot; gilt- and silver-metal thread: brocaded; ",
-   "culture_verbatim": "Iran, Isfahan, Safavid period (1501-1722)",
-   "region_claim": "persia",
-   "region_basis": "explicit ethnonym in culture/title/technique fields",
-   "provenance_confidence": "high",
-   "categories_verbatim": [
-    "Carpet",
-    "T - Islamic"
-   ],
-   "access_date": "2026-12-18",
-   "extra": {
-    "department": "Textiles",
-    "description": "The Safavid dynasty was the greatest dynasty from Iran in the Islamic period. Similarly, woven textiles and carpets from this period are some of the best produced in the region. Royal workshops produc"
-   }
-  },
-  {
-   "record_id": "cleveland:1962.263",
-   "source": "cleveland",
-   "object_id": "1962.263",
-   "title": "Carpet",
-   "source_url": "https://clevelandart.org/art/1962.263",
-   "image_url": "https://openaccess-cdn.clevelandart.org/1962.263/1962.263_web.jpg",
-   "institution": "The Cleveland Museum of Art",
-   "license": "CC0",
-   "license_basis": "field share_license_status/license; fallback program: CMA Open Access (CC0)",
-   "author": "",
-   "date_created": "1500s",
-   "materials": "wool and cotton: Senna knot; ",
-   "culture_verbatim": "Iran, Herat",
-   "region_claim": "herat",
-   "region_basis": "explicit ethnonym in culture/title/technique fields",
-   "provenance_confidence": "high",
-   "categories_verbatim": [
-    "Carpet",
-    "T - Islamic"
-   ],
-   "access_date": "2026-12-18",
-   "extra": {
-    "department": "Textiles",
-    "description": "The Mughals, with their nomadic Central Asian roots, were constantly on the move. They were adept at transporting the trappings of their residences and bases of operation from place to place. Fine car"
-   }
-  },
-  {
-   "record_id": "cleveland:1936.17",
-   "source": "cleveland",
-   "object_id": "1936.17",
-   "title": "Woolen carpet with millefleurs decoration",
-   "source_url": "https://clevelandart.org/art/1936.17",
-   "image_url": "https://openaccess-cdn.clevelandart.org/1936.17/1936.17_web.jpg",
-   "institution": "The Cleveland Museum of Art",
-   "license": "CC0",
-   "license_basis": "field share_license_status/license; fallback program: CMA Open Access (CC0)",
-   "author": "",
-   "date_created": "early 1600s",
-   "materials": "Pashmina (wool): asymmetrical knot; ",
-   "culture_verbatim": "India, Kashmir",
-   "region_claim": "unknown",
-   "region_basis": "no explicit ethnonym in culture/title/technique fields — left unknown by policy",
-   "provenance_confidence": "none",
-   "categories_verbatim": [
-    "Carpet",
-    "Textiles"
-   ],
-   "access_date": "2026-12-18",
-   "extra": {
-    "department": "Textiles",
-    "description": "Pashmina, a very fine fiber made from the fleece of Himalayan goats, was a material highly valued at the Mughal courts. Luxury rugs functioned in several ways, including as insulators for palatial and"
-   }
-  },
-  {
    "record_id": "met:447503",
    "source": "met",
    "object_id": "447503",
@@ -118,10 +118,10 @@
    "institution": "The Metropolitan Museum of Art",
    "license": "cc0",
    "license_basis": "program: Met Open Access — isPublicDomain=true (CC0)",
-   "author": "",
+   "author": "(not provided by source)",
    "date_created": "late 18th–early 19th century",
    "materials": "Wool (warp, weft, and pile); symmetrically knotted pile",
-   "culture_verbatim": "",
+   "culture_verbatim": "Central Asia",
    "region_claim": "turkmen-yomut",
    "region_basis": "explicit ethnonym in culture/geography/title fields",
    "provenance_confidence": "high",
@@ -145,10 +145,10 @@
    "institution": "The Metropolitan Museum of Art",
    "license": "cc0",
    "license_basis": "program: Met Open Access — isPublicDomain=true (CC0)",
-   "author": "",
+   "author": "(not provided by source)",
    "date_created": "early 19th century",
    "materials": "Wool (warp), wool (weft and pile); asymmetrically knotted pile",
-   "culture_verbatim": "",
+   "culture_verbatim": "Central Asia",
    "region_claim": "turkmen-tekke",
    "region_basis": "explicit ethnonym in culture/geography/title fields",
    "provenance_confidence": "high",
@@ -172,10 +172,10 @@
    "institution": "The Metropolitan Museum of Art",
    "license": "cc0",
    "license_basis": "program: Met Open Access — isPublicDomain=true (CC0)",
-   "author": "",
+   "author": "(not provided by source)",
    "date_created": "late 18th–early 19th century",
    "materials": "Wool (warp, weft, and pile), silk; asymmetrically knotted pile",
-   "culture_verbatim": "",
+   "culture_verbatim": "Central Asia",
    "region_claim": "turkmen-salor",
    "region_basis": "explicit ethnonym in culture/geography/title fields",
    "provenance_confidence": "high",
@@ -199,10 +199,10 @@
    "institution": "The Metropolitan Museum of Art",
    "license": "cc0",
    "license_basis": "program: Met Open Access — isPublicDomain=true (CC0)",
-   "author": "",
+   "author": "(not provided by source)",
    "date_created": "18th century",
    "materials": "Wool (warp, weft and pile); symmetrically knotted pile",
-   "culture_verbatim": "",
+   "culture_verbatim": "(none stated by source)",
    "region_claim": "unknown",
    "region_basis": "no explicit ethnonym in culture/geography/title fields — left unknown by policy",
    "provenance_confidence": "none",
@@ -219,10 +219,11 @@
  ],
  "report": [
   "M3 manifest loaded: 90 known titles for cross-dataset dedupe",
-  "OK cleveland: Louis XV Savonnerie Carpet with Royal Arms | region=unknown (none)",
-  "OK cleveland: Royal Carpet with Silk and Metal Thread | region=persia (high)",
+  "OK cleveland: Turkmen Main Carpet | region=turkmen (high)",
+  "DUPLICATE skipped: [cleveland] Turkmen Main Carpet ",
   "OK cleveland: Carpet | region=herat (high)",
-  "OK cleveland: Woolen carpet with millefleurs decoration | region=unknown (none)",
+  "OK cleveland: Fragment of a Carpet | region=herat (high)",
+  "OK cleveland: Louis XV Savonnerie Carpet with Royal Arms | region=unknown (none)",
   "OK met: Yamut Main Carpet | region=turkmen-yomut (high)",
   "OK met: Tekke Main Carpet | region=turkmen-tekke (high)",
   "OK met: Salor Main Carpet | region=turkmen-salor (high)",

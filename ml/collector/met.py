@@ -31,6 +31,9 @@ def object_record(oid):
         return None
     culture = o.get("culture") or ""
     geo = (o.get("geography") or "") + " " + (o.get("city") or "") + " " + (o.get("region") or "")
+    # preserve whatever the source states, verbatim (culture, else region)
+    culture_verbatim = ("; ".join(x for x in (culture, o.get("region") or "") if x)
+                        or "(none stated by source)")
     claim, basis, conf = base.classify_region(
         culture + " " + title + " " + geo, "culture/geography/title fields")
     ok, lic = base.license_check("cc0", "program: Met Open Access")
@@ -41,10 +44,10 @@ def object_record(oid):
         source_url=o.get("objectURL") or "", image_url=img,
         institution="The Metropolitan Museum of Art",
         license=lic, license_basis="program: Met Open Access — isPublicDomain=true (CC0)",
-        author=(o.get("artistDisplayName") or "").strip(),
+        author=(o.get("artistDisplayName") or "").strip() or "(not provided by source)",
         date_created=o.get("objectDate") or "",
         materials=o.get("medium") or "",
-        culture_verbatim=culture, region_claim=claim, region_basis=basis,
+        culture_verbatim=culture_verbatim, region_claim=claim, region_basis=basis,
         provenance_confidence=conf,
         categories_verbatim=[o.get("department") or "", o.get("classification") or ""],
         extra={"period": o.get("period"), "geography_verbatim": geo.strip()},

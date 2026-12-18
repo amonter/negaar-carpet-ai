@@ -44,7 +44,8 @@ def object_record(a):
         license_basis="field share_license_status/license; fallback program: CMA Open Access (CC0)",
         author="; ".join(
             (c.get("description", "") if isinstance(c, dict) else str(c))
-            for c in (a.get("creators") if isinstance(a.get("creators"), list) else [])),
+            for c in (a.get("creators") if isinstance(a.get("creators"), list) else [])
+        ) or "(not provided by source)",
         date_created=a.get("creation_date") or "",
         materials=(a.get("technique") or "") + "; " + (a.get("materials") or ""),
         culture_verbatim=culture, region_claim=claim, region_basis=basis,

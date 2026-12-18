@@ -49,8 +49,10 @@ catalog vocabulary differs); `turkmen carpet` + `carpet` carry the results.
 Result: **8 records** (Cleveland 4, Met 4, Commons 0 new eligible).
 
 - All 8 image URLs verified HTTP 200 image/jpeg (87–976 KB).
-- Regions: herat ×1, turkmen-tekke ×1, turkmen-salor ×1, turkmen-yomut ×1,
-  persia ×1, unknown ×3 (all with basis + confidence recorded).
+- Regions: herat ×2 (two Cleveland fragments), turkmen-tekke ×1,
+  turkmen-salor ×1, turkmen-yomut ×1, turkmen ×1, persia ×1, unknown ×1
+  (all with basis + confidence recorded; unknown means the source itself
+  states nothing — never guessed).
 - Honest finds: a Commons "Turkmen flag carpet" was the national **flag
   graphic** (excluded); a Saryk main-carpet TIFF on Commons is CC0 but is a
   duplicate of a Cleveland object (and TIFF is out of format scope); FAL-licensed
