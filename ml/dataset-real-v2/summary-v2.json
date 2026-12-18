@@ -1,14 +1,14 @@
 {
- "records": 68,
+ "records": 66,
  "by_source": {
   "cleveland": 33,
-  "met": 35
+  "met": 33
  },
  "licenses": {
-  "cc0": 68
+  "cc0": 66
  },
  "regions_all": {
-  "unknown": 49,
+  "unknown": 47,
   "persia": 7,
   "herat": 3,
   "caucasus-kazak": 1,
@@ -76,8 +76,10 @@
   "not a carpet/rug per title/objectName": 57,
   "not public domain (isPublicDomain=false)": 108,
   "modern artwork photo \u2014 subject is a person, not a carpet (ev": 1,
-  "photo shows a furnished room interior, not the carpet object": 1
+  "visual review (cell-level): photo shows a furnished period-r": 1,
+  "visual review (cell-level): archival in-situ photo on a wood": 1,
+  "visual review (cell-level): archival in-situ photo \u2014 two rug": 1
  },
- "files": 68,
- "mb": 20.3
+ "files": 66,
+ "mb": 20.0
 }

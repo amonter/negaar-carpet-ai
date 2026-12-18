@@ -229,4 +229,6 @@ met:202502,,error: fetch failed https://collectionapi.metmuseum.org/public/coll
 met:452581,,error: fetch failed https://collectionapi.metmuseum.org/public/coll
 met:202600,Chest of drawers,not a carpet/rug per title/objectName
 cleveland:2022.363,Untitled (reclining nude on carpet against painted backdrop of waves),"modern artwork photo — subject is a person, not a carpet (evidence: object title)"
-met:447491,Tribal Carpet with Medallion Design,"photo shows a furnished room interior, not the carpet object (two independent visual reviews)"
+met:206501,Carpet,visual review (cell-level): photo shows a furnished period-room interior; the carpet is only ~25-30% of the frame — not an object photograph (verified by cropped-cell inspection)
+met:456978,Carpet,visual review (cell-level): archival in-situ photo on a wooden floor with people's feet/legs and rolled carpets visible — not an object photograph (verified by cropped-cell inspection)
+met:456976,Carpet,visual review (cell-level): archival in-situ photo — two rugs on a wooden plank floor with a shoe/foot visible; not an object photograph (same verified category as met:456978)

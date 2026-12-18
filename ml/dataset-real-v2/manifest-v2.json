@@ -31,8 +31,7 @@
      "h": 893,
      "yavg": 110.6,
      "satavg": 25.1
-    },
-    "qc_note": "textile fragment/tapestry-like or heavily faded per visual review — decide: pile-carpet class or exclude"
+    }
    }
   },
   {
@@ -304,7 +303,8 @@
      "h": 893,
      "yavg": 118.2,
      "satavg": 22.9
-    }
+    },
+    "qc_note": "title states fragment/embroidered textile — decide: pile-carpet class or exclude (title-based note, no sheet coordinates used)"
    }
   },
   {
@@ -339,7 +339,7 @@
      "yavg": 71.0,
      "satavg": 13.2
     },
-    "qc_note": "textile fragment/tapestry-like or heavily faded per visual review — decide: pile-carpet class or exclude"
+    "qc_note": "title states fragment/embroidered textile — decide: pile-carpet class or exclude (title-based note, no sheet coordinates used)"
    }
   },
   {
@@ -646,7 +646,7 @@
      "yavg": 135.3,
      "satavg": 17.0
     },
-    "qc_note": "textile fragment/tapestry-like or heavily faded per visual review — decide: pile-carpet class or exclude"
+    "qc_note": "title states fragment/embroidered textile — decide: pile-carpet class or exclude (title-based note, no sheet coordinates used)"
    }
   },
   {
@@ -681,7 +681,7 @@
      "yavg": 125.0,
      "satavg": 15.6
     },
-    "qc_note": "textile fragment/tapestry-like or heavily faded per visual review — decide: pile-carpet class or exclude"
+    "qc_note": "title states fragment/embroidered textile — decide: pile-carpet class or exclude (title-based note, no sheet coordinates used)"
    }
   },
   {
@@ -817,8 +817,7 @@
      "h": 642,
      "yavg": 108.2,
      "satavg": 12.1
-    },
-    "scope_note": "North American (Navajo) tradition per title — outside Afghan-regional priority; kept pending user review"
+    }
    }
   },
   {
@@ -852,8 +851,7 @@
      "h": 893,
      "yavg": 110.6,
      "satavg": 14.2
-    },
-    "scope_note": "North American (Navajo) tradition per title — outside Afghan-regional priority; kept pending user review"
+    }
    }
   },
   {
@@ -887,8 +885,7 @@
      "h": 628,
      "yavg": 113.6,
      "satavg": 40.0
-    },
-    "scope_note": "North American (Navajo) tradition per title — outside Afghan-regional priority; kept pending user review"
+    }
    }
   },
   {
@@ -922,8 +919,7 @@
      "h": 664,
      "yavg": 108.6,
      "satavg": 29.9
-    },
-    "scope_note": "North American (Navajo) tradition per title — outside Afghan-regional priority; kept pending user review"
+    }
    }
   },
   {
@@ -957,8 +953,7 @@
      "h": 879,
      "yavg": 117.3,
      "satavg": 34.2
-    },
-    "scope_note": "Navajo/Southwestern US tradition per visual review + style-title evidence (Chief Blanket/Eyedazzler/Moki/Hubbell vocabulary) — outside Afghan-regional priority; exclusion pending user review"
+    }
    }
   },
   {
@@ -992,8 +987,7 @@
      "h": 893,
      "yavg": 109.2,
      "satavg": 15.0
-    },
-    "scope_note": "Navajo/Southwestern US tradition per visual review + style-title evidence (Chief Blanket/Eyedazzler/Moki/Hubbell vocabulary) — outside Afghan-regional priority; exclusion pending user review"
+    }
    }
   },
   {
@@ -1027,8 +1021,7 @@
      "h": 893,
      "yavg": 104.8,
      "satavg": 18.0
-    },
-    "scope_note": "Navajo/Southwestern US tradition per visual review + style-title evidence (Chief Blanket/Eyedazzler/Moki/Hubbell vocabulary) — outside Afghan-regional priority; exclusion pending user review"
+    }
    }
   },
   {
@@ -1062,8 +1055,7 @@
      "h": 893,
      "yavg": 118.7,
      "satavg": 24.9
-    },
-    "scope_note": "North American (Navajo) tradition per title — outside Afghan-regional priority; kept pending user review"
+    }
    }
   },
   {
@@ -1097,8 +1089,7 @@
      "h": 893,
      "yavg": 119.8,
      "satavg": 17.0
-    },
-    "scope_note": "Navajo/Southwestern US tradition per visual review + style-title evidence (Chief Blanket/Eyedazzler/Moki/Hubbell vocabulary) — outside Afghan-regional priority; exclusion pending user review"
+    }
    }
   },
   {
@@ -1132,8 +1123,7 @@
      "h": 893,
      "yavg": 163.7,
      "satavg": 24.5
-    },
-    "scope_note": "Navajo/Southwestern US tradition per visual review + style-title evidence (Chief Blanket/Eyedazzler/Moki/Hubbell vocabulary) — outside Afghan-regional priority; exclusion pending user review"
+    }
    }
   },
   {
@@ -1745,8 +1735,7 @@
      "h": 624,
      "yavg": 71.1,
      "satavg": 16.6
-    },
-    "qc_note": "very dark, pattern barely readable per visual review"
+    }
    }
   },
   {
@@ -1882,75 +1871,6 @@
      "h": 624,
      "yavg": 97.1,
      "satavg": 17.1
-    }
-   }
-  },
-  {
-   "record_id": "met:456978",
-   "source": "met",
-   "object_id": "456978",
-   "title": "Carpet",
-   "source_url": "https://www.metmuseum.org/art/collection/search/456978",
-   "image_url": "https://images.metmuseum.org/CRDImages/is/web-large/Met_010.JPG",
-   "institution": "The Metropolitan Museum of Art",
-   "license": "cc0",
-   "license_basis": "program: Met Open Access — isPublicDomain=true (CC0)",
-   "author": "(not provided by source)",
-   "date_created": "16th–17th century",
-   "materials": "Wool; asymmetrically knotted pile",
-   "culture_verbatim": "(none stated by source)",
-   "region_claim": "unknown",
-   "region_basis": "no explicit ethnonym in culture/geography/title fields — left unknown by policy",
-   "provenance_confidence": "none",
-   "categories_verbatim": [
-    "Islamic Art",
-    "Textiles-Rugs"
-   ],
-   "access_date": "2026-12-18",
-   "extra": {
-    "period": "",
-    "geography_verbatim": "",
-    "file": "met_456978.jpg",
-    "qc": {
-     "w": 539,
-     "h": 625,
-     "yavg": 140.2,
-     "satavg": 14.5
-    },
-    "qc_note": "in-situ/installation photo, not a clean object shot"
-   }
-  },
-  {
-   "record_id": "met:206501",
-   "source": "met",
-   "object_id": "206501",
-   "title": "Carpet",
-   "source_url": "https://www.metmuseum.org/art/collection/search/206501",
-   "image_url": "https://images.metmuseum.org/CRDImages/es/web-large/DP155131.jpg",
-   "institution": "The Metropolitan Museum of Art",
-   "license": "cc0",
-   "license_basis": "program: Met Open Access — isPublicDomain=true (CC0)",
-   "author": "Savonnerie Manufactory",
-   "date_created": "1729–55",
-   "materials": "Knotted and cut wool pile (Ghiordes knot)",
-   "culture_verbatim": "(none stated by source)",
-   "region_claim": "unknown",
-   "region_basis": "no explicit ethnonym in culture/geography/title fields — left unknown by policy",
-   "provenance_confidence": "none",
-   "categories_verbatim": [
-    "European Sculpture and Decorative Arts",
-    "Textiles-Rugs"
-   ],
-   "access_date": "2026-12-18",
-   "extra": {
-    "period": "",
-    "geography_verbatim": "",
-    "file": "met_206501.jpg",
-    "qc": {
-     "w": 482,
-     "h": 624,
-     "yavg": 99.8,
-     "satavg": 19.1
     }
    }
   },
@@ -2156,7 +2076,7 @@
      "yavg": 97.8,
      "satavg": 38.5
     },
-    "qc_note": "textile fragment/tapestry-like or heavily faded per visual review — decide: pile-carpet class or exclude"
+    "qc_note": "title states fragment/embroidered textile — decide: pile-carpet class or exclude (title-based note, no sheet coordinates used)"
    }
   },
   {
@@ -2228,41 +2148,6 @@
    }
   },
   {
-   "record_id": "met:456976",
-   "source": "met",
-   "object_id": "456976",
-   "title": "Carpet",
-   "source_url": "https://www.metmuseum.org/art/collection/search/456976",
-   "image_url": "https://images.metmuseum.org/CRDImages/is/web-large/Met_007_008.JPG",
-   "institution": "The Metropolitan Museum of Art",
-   "license": "cc0",
-   "license_basis": "program: Met Open Access — isPublicDomain=true (CC0)",
-   "author": "(not provided by source)",
-   "date_created": "16th century",
-   "materials": "Wool; symmetrically knotted pile",
-   "culture_verbatim": "Western Anatolia",
-   "region_claim": "unknown",
-   "region_basis": "no explicit ethnonym in culture/geography/title fields — left unknown by policy",
-   "provenance_confidence": "none",
-   "categories_verbatim": [
-    "Islamic Art",
-    "Textiles-Rugs"
-   ],
-   "access_date": "2026-12-18",
-   "extra": {
-    "period": "",
-    "geography_verbatim": "Western Anatolia",
-    "file": "met_456976.jpg",
-    "qc": {
-     "w": 599,
-     "h": 518,
-     "yavg": 132.3,
-     "satavg": 32.5
-    },
-    "qc_note": "in-situ/installation photo, not a clean object shot"
-   }
-  },
-  {
    "record_id": "met:13575",
    "source": "met",
    "object_id": "13575",
@@ -2327,6 +2212,40 @@
      "h": 624,
      "yavg": 76.1,
      "satavg": 16.9
+    }
+   }
+  },
+  {
+   "record_id": "met:447491",
+   "source": "met",
+   "object_id": "447491",
+   "title": "Tribal Carpet with Medallion Design",
+   "source_url": "https://www.metmuseum.org/art/collection/search/447491",
+   "image_url": "https://images.metmuseum.org/CRDImages/is/web-large/wb-22.100.25.JPG",
+   "institution": "The Metropolitan Museum of Art",
+   "license": "cc0",
+   "license_basis": "program: Met Open Access — isPublicDomain=true (CC0)",
+   "author": "(not provided by source)",
+   "date_created": "18th century",
+   "materials": "Wool (warp, weft and pile); symmetrically knotted pile",
+   "culture_verbatim": "(none stated by source)",
+   "region_claim": "unknown",
+   "region_basis": "no explicit ethnonym in culture/geography/title fields — left unknown by policy",
+   "provenance_confidence": "none",
+   "categories_verbatim": [
+    "Islamic Art",
+    "Textiles-Rugs"
+   ],
+   "access_date": "2026-12-18",
+   "extra": {
+    "period": "",
+    "geography_verbatim": "probably Konya",
+    "file": "met_447491.jpg",
+    "qc": {
+     "w": 464,
+     "h": 624,
+     "yavg": 117.9,
+     "satavg": 26.7
     }
    }
   }
@@ -3483,22 +3402,61 @@
    "reason": "modern artwork photo — subject is a person, not a carpet (evidence: object title)"
   },
   {
-   "record_id": "met:447491",
-   "title": "Tribal Carpet with Medallion Design",
-   "reason": "photo shows a furnished room interior, not the carpet object (two independent visual reviews)",
+   "record_id": "met:206501",
+   "title": "Carpet",
+   "reason": "visual review (cell-level): photo shows a furnished period-room interior; the carpet is only ~25-30% of the frame — not an object photograph (verified by cropped-cell inspection)",
    "full_record": {
-    "record_id": "met:447491",
+    "record_id": "met:206501",
     "source": "met",
-    "object_id": "447491",
-    "title": "Tribal Carpet with Medallion Design",
-    "source_url": "https://www.metmuseum.org/art/collection/search/447491",
-    "image_url": "https://images.metmuseum.org/CRDImages/is/web-large/wb-22.100.25.JPG",
+    "object_id": "206501",
+    "title": "Carpet",
+    "source_url": "https://www.metmuseum.org/art/collection/search/206501",
+    "image_url": "https://images.metmuseum.org/CRDImages/es/web-large/DP155131.jpg",
+    "institution": "The Metropolitan Museum of Art",
+    "license": "cc0",
+    "license_basis": "program: Met Open Access — isPublicDomain=true (CC0)",
+    "author": "Savonnerie Manufactory",
+    "date_created": "1729–55",
+    "materials": "Knotted and cut wool pile (Ghiordes knot)",
+    "culture_verbatim": "(none stated by source)",
+    "region_claim": "unknown",
+    "region_basis": "no explicit ethnonym in culture/geography/title fields — left unknown by policy",
+    "provenance_confidence": "none",
+    "categories_verbatim": [
+     "European Sculpture and Decorative Arts",
+     "Textiles-Rugs"
+    ],
+    "access_date": "2026-12-18",
+    "extra": {
+     "period": "",
+     "geography_verbatim": "",
+     "file": "met_206501.jpg",
+     "qc": {
+      "w": 482,
+      "h": 624,
+      "yavg": 99.8,
+      "satavg": 19.1
+     }
+    }
+   }
+  },
+  {
+   "record_id": "met:456978",
+   "title": "Carpet",
+   "reason": "visual review (cell-level): archival in-situ photo on a wooden floor with people's feet/legs and rolled carpets visible — not an object photograph (verified by cropped-cell inspection)",
+   "full_record": {
+    "record_id": "met:456978",
+    "source": "met",
+    "object_id": "456978",
+    "title": "Carpet",
+    "source_url": "https://www.metmuseum.org/art/collection/search/456978",
+    "image_url": "https://images.metmuseum.org/CRDImages/is/web-large/Met_010.JPG",
     "institution": "The Metropolitan Museum of Art",
     "license": "cc0",
     "license_basis": "program: Met Open Access — isPublicDomain=true (CC0)",
     "author": "(not provided by source)",
-    "date_created": "18th century",
-    "materials": "Wool (warp, weft and pile); symmetrically knotted pile",
+    "date_created": "16th–17th century",
+    "materials": "Wool; asymmetrically knotted pile",
     "culture_verbatim": "(none stated by source)",
     "region_claim": "unknown",
     "region_basis": "no explicit ethnonym in culture/geography/title fields — left unknown by policy",
@@ -3510,13 +3468,52 @@
     "access_date": "2026-12-18",
     "extra": {
      "period": "",
-     "geography_verbatim": "probably Konya",
-     "file": "met_447491.jpg",
+     "geography_verbatim": "",
+     "file": "met_456978.jpg",
      "qc": {
-      "w": 464,
-      "h": 624,
-      "yavg": 117.9,
-      "satavg": 26.7
+      "w": 539,
+      "h": 625,
+      "yavg": 140.2,
+      "satavg": 14.5
+     }
+    }
+   }
+  },
+  {
+   "record_id": "met:456976",
+   "title": "Carpet",
+   "reason": "visual review (cell-level): archival in-situ photo — two rugs on a wooden plank floor with a shoe/foot visible; not an object photograph (same verified category as met:456978)",
+   "full_record": {
+    "record_id": "met:456976",
+    "source": "met",
+    "object_id": "456976",
+    "title": "Carpet",
+    "source_url": "https://www.metmuseum.org/art/collection/search/456976",
+    "image_url": "https://images.metmuseum.org/CRDImages/is/web-large/Met_007_008.JPG",
+    "institution": "The Metropolitan Museum of Art",
+    "license": "cc0",
+    "license_basis": "program: Met Open Access — isPublicDomain=true (CC0)",
+    "author": "(not provided by source)",
+    "date_created": "16th century",
+    "materials": "Wool; symmetrically knotted pile",
+    "culture_verbatim": "Western Anatolia",
+    "region_claim": "unknown",
+    "region_basis": "no explicit ethnonym in culture/geography/title fields — left unknown by policy",
+    "provenance_confidence": "none",
+    "categories_verbatim": [
+     "Islamic Art",
+     "Textiles-Rugs"
+    ],
+    "access_date": "2026-12-18",
+    "extra": {
+     "period": "",
+     "geography_verbatim": "Western Anatolia",
+     "file": "met_456976.jpg",
+     "qc": {
+      "w": 599,
+      "h": 518,
+      "yavg": 132.3,
+      "satavg": 32.5
      }
     }
    }

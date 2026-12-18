@@ -8,12 +8,12 @@ Museum-source carpet images collected with the modular multi-source collector
 
 | Metric | Value |
 |---|---|
-| Records kept | **68** (Met ×35, Cleveland ×33) |
-| Images on disk | 68 files, ~20 MB (`images/`) |
-| Candidates rejected (all logged) | **231** |
-| License | CC0 ×68 (Met: isPublicDomain program; CMA: Open Access program) |
-| Region claims (source-text evidence only) | herat ×3, turkmen-yomut ×2, turkmen ×2, turkmen-tekke ×1, turkmen-salor ×1, persia ×7, baluch ×1, caucasus-kazak ×1, caucasus ×1, **unknown ×49** |
-| Unknown origins | 49/68 (72%) — the museums themselves state nothing; never guessed |
+| Records kept | **66** (Met ×33, Cleveland ×33) |
+| Images on disk | 66 files, ~20 MB (`images/`) |
+| Candidates rejected (all logged) | **233** |
+| License | CC0 ×66 (Met: isPublicDomain program; CMA: Open Access program) |
+| Region claims (source-text evidence only) | herat ×3, turkmen-yomut ×2, turkmen ×2, turkmen-tekke ×1, turkmen-salor ×1, persia ×7, baluch ×1, caucasus-kazak ×1, caucasus ×1, **unknown ×47** |
+| Unknown origins | 47/66 (71%) — the museums themselves state nothing; never guessed |
 
 ## Files
 
@@ -21,18 +21,19 @@ Museum-source carpet images collected with the modular multi-source collector
   title, author/date/materials, verbatim culture text, license + basis,
   region + basis + confidence, QC metrics, tags), plus the complete
   rejection log with reasons.
-- `sources.csv` — human-readable mirror of the manifest (68 rows).
-- `rejected.csv` — all 231 rejections with machine-recorded reasons.
+- `sources.csv` — human-readable mirror of the manifest (66 rows).
+- `rejected.csv` — all 233 rejections with machine-recorded reasons.
 - `summary-v2.json` — machine-readable aggregate.
 
-## Why 231 candidates were rejected (top reasons)
+## Why 233 candidates were rejected (top reasons)
 
 1. **108** — not public domain (`isPublicDomain=false` at the Met)
 2. **57** — not a carpet/rug per the museum's own title/objectName
 3. **10** — duplicates within the v2 collection
 4. **8** — image QC (too small <400px, low color content, undecodable)
 5. **3** — transient API fetch failures
-6. **1** — furnished room interior, not the object (two independent visual reviews)
+6. **3** — verified at cell level by visual review: 1 furnished room interior,
+   2 archival in-situ photos (rugs on a wooden floor, people partially visible)
 7. rest — license/scope/other, each individually logged
 
 ## Quality-control layers applied
@@ -43,22 +44,26 @@ Museum-source carpet images collected with the modular multi-source collector
    "Carpet" never treated as identifiers), cross-check vs M3 manifest
 4. Download-time image QC (ffprobe only): min side 400px, decodable,
    brightness ≥28, saturation ≥12
-5. Post-collection visual review (two independent passes on the contact sheet):
-   one room-interior photo rejected; 18 records tagged in `extra` —
-   `scope_note` (10 Navajo/Southwestern tradition, out of Afghan-regional
-   priority — exclusion decision reserved for the dataset owner) and
-   `qc_note` (5 fragments/tapestry-like, 2 in-situ shots, 1 very dark)
+5. Post-collection visual review (two independent passes + cell-level crop
+   verification on the final sheet): 3 records rejected (1 room interior,
+   2 in-situ archival shots) with full provenance preserved in the log;
+   5 records carry a title-based advisory `qc_note` (fragment/embroidered
+   titles — kept, decision reserved for the dataset owner). An earlier
+   position-mapping error (one wrong deletion) was caught by re-review and
+   repaired: the wrongly deleted record was restored and re-QC'd, and the
+   two actually-flagged images were rejected instead.
 
 ## Review flags for the dataset owner
 
 - 24 images are narrower than 500px (Met web-size limit) — usable, but listed
   in `manifest-v2.json` QC metrics for an upscale-or-drop decision.
-- The 10 Navajo-tagged and 5 fragment-tagged records are *kept but tagged* —
-  they are excluded or kept based on your decision, not silently.
+- 5 records carry `qc_note` (title says fragment/embroidered textile) — kept
+  but flagged; include or exclude per your decision, nothing is silent.
 
 ## Regeneration
 
 Fully reproducible: `cd ../collector && python3 bulk_run.py` (resumable;
 state in `manifest-v2.json`), then `python3 report_v2.py`. Image QC is in
-`qc.py`; curation passes are `curate_v2.py` and `curate_v2b.py` (dry-run mode
-available). No ML libraries involved.
+`qc.py`; curation passes are `curate_v2.py`, `curate_v2b.py` (dry-run mode
+available), `curate_v2c.py` (repair) and `curate_v2d.py`. No ML libraries
+involved.
