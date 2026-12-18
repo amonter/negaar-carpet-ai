@@ -1,0 +1,63 @@
+{
+ "synthetic": {
+  "bam": {
+   "ncol": 3.2639,
+   "trans": 0.0213,
+   "sym": 0.4464,
+   "dom": 0.5934
+  },
+  "boteh": {
+   "ncol": 3.7692,
+   "trans": 0.0407,
+   "sym": 0.2538,
+   "dom": 0.8269
+  },
+  "filpai": {
+   "ncol": 3.9053,
+   "trans": 0.0609,
+   "sym": 0.2748,
+   "dom": 0.791
+  },
+  "geometric": {
+   "ncol": 4.0,
+   "trans": 0.1423,
+   "sym": 0.1903,
+   "dom": 0.8814
+  },
+  "gul": {
+   "ncol": 4.8065,
+   "trans": 0.0616,
+   "sym": 0.2768,
+   "dom": 0.8105
+  },
+  "herati": {
+   "ncol": 5.0,
+   "trans": 0.2291,
+   "sym": 0.2669,
+   "dom": 0.8299
+  },
+  "kilim": {
+   "ncol": 5.1064,
+   "trans": 0.0451,
+   "sym": 0.005,
+   "dom": 0.4528
+  },
+  "lachak": {
+   "ncol": 3.0104,
+   "trans": 0.0533,
+   "sym": 0.6014,
+   "dom": 0.5499
+  },
+  "modern": {
+   "ncol": 7.9792,
+   "trans": 0.1673,
+   "sym": 0.7913,
+   "dom": 0.3085
+  }
+ },
+ "real": {
+  "ncol": 8.0,
+  "trans": 0.4325,
+  "kmeans_seed_agreement": 0.236
+ }
+}
