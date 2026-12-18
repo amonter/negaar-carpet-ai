@@ -1,30 +1,58 @@
-# dataset-real — rules (M3)
+# dataset-real (M3)
 
-This folder will hold **real photographs of carpets** from open-access and
-properly licensed sources only. It is kept strictly separate from
-`dataset-synthetic/`.
+Real photographs of Afghan-regional-tradition carpets from **open-access and
+properly licensed sources only**. Strictly separate from `dataset-synthetic/`.
 
-## Rules
+## Collection summary
 
-1. **License first:** every image must have a recorded license that permits
-   redistribution and dataset use. Priority sources:
-   - Metropolitan Museum Open Access (CC0) — has Afghan & Turkmen carpets
-   - Wikimedia Commons (CC0 / CC-BY / CC-BY-SA only; attribute per license)
-   - Other museum open-access programs on request
-2. **Per-image record** in `manifest-real.json`:
-   `image_id, source_url, institution, license, author, date_accessed,
-   region_claim (herat|turkmen|baluchi|other-afghan|unknown), era_claim,
-   notes, derived_tiles[]`
-3. **Region claims** (Herat, Turkmen, Baluchi…) are editorial attributions
-   based on institutional catalog text, cited per image. Where the catalog is
-   silent, the region is recorded as `unknown` — never guessed.
-4. Photos sent by the user are stored here only with an explicit note of the
-   owner's permission.
-5. Real tiles may be used as a **test set** immediately, and as **training
-   data only after** a documented decision, so metrics never mix the two.
+| | |
+|---|---|
+| Records in `manifest-real.json` | 92 |
+| Downloaded image files (`images/`) | 92 (all verified on disk, unique) |
+| License-whitelisted | 92 (0 rejected — filter ran before download) |
+| **Curated KEEP for M4 test set** | **76** |
+| Curated EXCLUDE | 16 (5 bazaar scenes, 3 non-rectangular asmalyk/trappings, 1 trapping detail, 1 people/scene, 7 museum/room interiors found by visual review) |
 
-## sources.template.csv
+## Sources
 
-Copy to `sources.csv` and fill one row per downloaded image.
-`status` starts as `candidate` and becomes `ingested` only after the license
-is verified and the file is added.
+- **Wikimedia Commons** — categories: `Turkmen carpet`, `Yomut rugs and carpets`,
+  `Salor Main Carpet`, `Baloch carpets`. Every record stores the exact
+  source page URL, thumbnail/full URL, institution, license (name + URL),
+  author, credit, access date, and the verbatim category list.
+
+## Licenses (kept set)
+
+CC0 48 · Public domain 9 · CC BY-SA 4.0 8 · CC BY-SA 3.0 4 · CC BY 2.0 2 ·
+CC BY 2.5 3 · No restrictions 2 — all redistribution-permitted. None
+NonCommercial/NoDerivs.
+
+## Regional attribution policy (no guessing)
+
+`region_claim` is derived **only** from explicit ethnonyms in verbatim Commons
+category names or file titles; the basis string records which field was used.
+Final distribution (kept): turkmen-salor 27, turkmen-yomut 23, turkmen 19,
+turkmen-tekke 2, turkmen-saryk 1, turkmen-ersari 1, baluch 3.
+
+Known limitation, recorded honestly: no Herat-workshop carpets were
+available under open licenses on Commons at collection time. Herat remains
+represented in the synthetic dataset's region taxonomy; real Herat samples
+need a future source (e.g., user-contributed photos with documented
+permission).
+
+## Curation process
+
+1. License whitelist before download (non-commercial/no-derivs refused).
+2. Contact-sheet visual review (independent passes): flagged bazaar scenes,
+   interiors, furniture, framed pictures.
+3. Title-based rules recorded the *reason* for every exclusion; borderline
+   images (carpet fills ~90% of frame) were kept with a note.
+4. Very dark but genuine carpets (6) kept and flagged as a "hard subset".
+
+Every exclusion/keep decision lives in the record (`m4_test_include`,
+`curation_note`) and is mirrored in `sources.csv`.
+
+## M4 usage
+
+These 76 images are the **held-out real-world test set** for the classifier
+trained on synthetic tiles. They quantify the synthetic→real gap honestly.
+They are *not* training data; changing that requires a documented decision.
