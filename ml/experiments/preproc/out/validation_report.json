@@ -1,0 +1,168 @@
+{
+ "generated_by": "C1 validation harness (read-only)",
+ "scope": "existing traditional + modern weaving-map samples",
+ "samples": {
+  "weave_map_herati_traditional": {
+   "status": "PASS",
+   "checks": {
+    "V1_dimensions": {
+     "status": "PASS",
+     "detail": {
+      "W": 48,
+      "H": 64,
+      "ragged_rows": []
+     }
+    },
+    "V2_color_codes": {
+     "status": "PASS",
+     "detail": {
+      "codes_used": [
+       1,
+       3,
+       4,
+       5,
+       6,
+       8
+      ],
+      "invalid_cells": [],
+      "n_invalid": 0
+     }
+    },
+    "V3_legend_consistency": {
+     "status": "PASS",
+     "detail": {
+      "entries": {
+       "1": "#a8322d",
+       "2": "#2b3a67",
+       "3": "#e8dcc3",
+       "4": "#b48a3c",
+       "5": "#1d3a2b",
+       "6": "#8a5a12",
+       "7": "#1b1b1e",
+       "8": "#4b2e83"
+      },
+      "invalid_hex": {},
+      "missing_for_used_codes": [],
+      "keys_are_1_to_8": true
+     }
+    },
+    "V4_duplicate_hex": {
+     "status": "PASS",
+     "detail": "all 8 hexes distinct"
+    },
+    "V5a_en_fa_agreement": {
+     "status": "PASS",
+     "detail": "EN and FA CSVs encode identical grids"
+    },
+    "V5b_png_csv_agreement": {
+     "status": "PASS",
+     "detail": {
+      "cells_checked": 3072,
+      "cell_mismatches": 0,
+      "examples": [],
+      "legend_swatch_mismatches": []
+     }
+    }
+   },
+   "issues": []
+  },
+  "weave_map_modern_bold": {
+   "status": "FAIL",
+   "checks": {
+    "V1_dimensions": {
+     "status": "PASS",
+     "detail": {
+      "W": 48,
+      "H": 64,
+      "ragged_rows": []
+     }
+    },
+    "V2_color_codes": {
+     "status": "PASS",
+     "detail": {
+      "codes_used": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8
+      ],
+      "invalid_cells": [],
+      "n_invalid": 0
+     }
+    },
+    "V3_legend_consistency": {
+     "status": "PASS",
+     "detail": {
+      "entries": {
+       "1": "#1b2a4a",
+       "2": "#e67e22",
+       "3": "#f1c40f",
+       "4": "#8e5a3b",
+       "5": "#4d5a3a",
+       "6": "#8e5a3b",
+       "7": "#2a9d8f",
+       "8": "#2b2417"
+      },
+      "invalid_hex": {},
+      "missing_for_used_codes": [],
+      "keys_are_1_to_8": true
+     }
+    },
+    "V4_duplicate_hex": {
+     "status": "FAIL",
+     "detail": {
+      "duplicates": {
+       "#8e5a3b": [
+        4,
+        6
+       ]
+      }
+     }
+    },
+    "V5a_en_fa_agreement": {
+     "status": "PASS",
+     "detail": "EN and FA CSVs encode identical grids"
+    },
+    "V5b_png_csv_agreement": {
+     "status": "PASS",
+     "detail": {
+      "cells_checked": 3072,
+      "cell_mismatches": 0,
+      "examples": [],
+      "legend_swatch_mismatches": []
+     }
+    }
+   },
+   "issues": [
+    {
+     "sample": "weave_map_modern_bold",
+     "check": "V4_duplicate_hex",
+     "severity": "high",
+     "detail": "yarn codes [4, 6] share HEX #8e5a3b \u2014 ambiguous for weavers"
+    }
+   ]
+  }
+ },
+ "issues": [
+  {
+   "sample": "weave_map_modern_bold",
+   "check": "V4_duplicate_hex",
+   "severity": "high",
+   "detail": "yarn codes [4, 6] share HEX #8e5a3b \u2014 ambiguous for weavers"
+  }
+ ],
+ "overall": "FAIL",
+ "issue_summary": {
+  "total_issues": 1,
+  "by_check": {
+   "V4_duplicate_hex": 1
+  },
+  "by_severity": {
+   "high": 1
+  }
+ }
+}
