@@ -1,0 +1,80 @@
+{
+  "format": "knot-grid-v1",
+  "tile": 64,
+  "created": "2026-12-18T11:44:13.271Z",
+  "generator": "v1 engines (engine.js/patterns.js/render.js), unmodified",
+  "count_tiles": 960,
+  "count_carpets": 240,
+  "styles": {
+    "gul": {
+      "symmetry": "p4m",
+      "family": "traditional",
+      "region": "turkmen-afghan",
+      "carpets": 24,
+      "tiles": 96
+    },
+    "filpai": {
+      "symmetry": "p4m",
+      "family": "traditional",
+      "region": "herat",
+      "carpets": 24,
+      "tiles": 96
+    },
+    "boteh": {
+      "symmetry": "p1",
+      "family": "traditional",
+      "region": "kerman-influenced",
+      "carpets": 24,
+      "tiles": 96
+    },
+    "lachak": {
+      "symmetry": "p4m",
+      "family": "traditional",
+      "region": "city-workshop",
+      "carpets": 24,
+      "tiles": 96
+    },
+    "herati": {
+      "symmetry": "p4",
+      "family": "traditional",
+      "region": "herat",
+      "carpets": 24,
+      "tiles": 96
+    },
+    "geometric": {
+      "symmetry": "p4m",
+      "family": "traditional",
+      "region": "nomadic",
+      "carpets": 24,
+      "tiles": 96
+    },
+    "modern": {
+      "symmetry": "p1",
+      "family": "modern",
+      "region": "contemporary",
+      "carpets": 24,
+      "tiles": 96
+    },
+    "kilim": {
+      "symmetry": "pmm",
+      "family": "traditional",
+      "region": "flatweave-tradition",
+      "carpets": 24,
+      "tiles": 96
+    },
+    "bam": {
+      "symmetry": "p1",
+      "family": "modern",
+      "region": "contemporary",
+      "carpets": 24,
+      "tiles": 96
+    },
+    "floral": {
+      "symmetry": "p1",
+      "family": "modern",
+      "region": "contemporary",
+      "carpets": 24,
+      "tiles": 96
+    }
+  }
+}
