@@ -1,0 +1,269 @@
+{
+ "n": 19,
+ "plausible": 10,
+ "plausibility_at_3": 0.526,
+ "detail": [
+  {
+   "record_id": "cleveland:1926.533",
+   "region": "persia",
+   "expected_family": [
+    "herati",
+    "boteh",
+    "lachak"
+   ],
+   "top3": [
+    "modern",
+    "herati",
+    "kilim"
+   ],
+   "plausible": true
+  },
+  {
+   "record_id": "cleveland:1962.263",
+   "region": "herat",
+   "expected_family": [
+    "herati"
+   ],
+   "top3": [
+    "modern",
+    "herati",
+    "kilim"
+   ],
+   "plausible": true
+  },
+  {
+   "record_id": "cleveland:1989.473",
+   "region": "caucasus-kazak",
+   "expected_family": [
+    "geometric"
+   ],
+   "top3": [
+    "modern",
+    "herati",
+    "kilim"
+   ],
+   "plausible": false
+  },
+  {
+   "record_id": "cleveland:2010.190",
+   "region": "turkmen",
+   "expected_family": [
+    "gul"
+   ],
+   "top3": [
+    "modern",
+    "herati",
+    "kilim"
+   ],
+   "plausible": false
+  },
+  {
+   "record_id": "cleveland:1988.243",
+   "region": "persia",
+   "expected_family": [
+    "herati",
+    "boteh",
+    "lachak"
+   ],
+   "top3": [
+    "modern",
+    "herati",
+    "kilim"
+   ],
+   "plausible": true
+  },
+  {
+   "record_id": "cleveland:1922.349",
+   "region": "persia",
+   "expected_family": [
+    "herati",
+    "boteh",
+    "lachak"
+   ],
+   "top3": [
+    "modern",
+    "herati",
+    "kilim"
+   ],
+   "plausible": true
+  },
+  {
+   "record_id": "cleveland:1961.385",
+   "region": "baluch",
+   "expected_family": [
+    "geometric",
+    "boteh"
+   ],
+   "top3": [
+    "modern",
+    "herati",
+    "kilim"
+   ],
+   "plausible": false
+  },
+  {
+   "record_id": "cleveland:1961.390",
+   "region": "persia",
+   "expected_family": [
+    "herati",
+    "boteh",
+    "lachak"
+   ],
+   "top3": [
+    "modern",
+    "herati",
+    "kilim"
+   ],
+   "plausible": true
+  },
+  {
+   "record_id": "cleveland:1961.392",
+   "region": "persia",
+   "expected_family": [
+    "herati",
+    "boteh",
+    "lachak"
+   ],
+   "top3": [
+    "modern",
+    "herati",
+    "kilim"
+   ],
+   "plausible": true
+  },
+  {
+   "record_id": "cleveland:1953.128",
+   "region": "persia",
+   "expected_family": [
+    "herati",
+    "boteh",
+    "lachak"
+   ],
+   "top3": [
+    "modern",
+    "herati",
+    "kilim"
+   ],
+   "plausible": true
+  },
+  {
+   "record_id": "cleveland:1927.374",
+   "region": "herat",
+   "expected_family": [
+    "herati"
+   ],
+   "top3": [
+    "modern",
+    "herati",
+    "kilim"
+   ],
+   "plausible": true
+  },
+  {
+   "record_id": "cleveland:1916.1259",
+   "region": "persia",
+   "expected_family": [
+    "herati",
+    "boteh",
+    "lachak"
+   ],
+   "top3": [
+    "modern",
+    "herati",
+    "kilim"
+   ],
+   "plausible": true
+  },
+  {
+   "record_id": "cleveland:1945.166",
+   "region": "caucasus",
+   "expected_family": [
+    "geometric"
+   ],
+   "top3": [
+    "modern",
+    "herati",
+    "kilim"
+   ],
+   "plausible": false
+  },
+  {
+   "record_id": "cleveland:2010.191",
+   "region": "turkmen",
+   "expected_family": [
+    "gul"
+   ],
+   "top3": [
+    "modern",
+    "herati",
+    "kilim"
+   ],
+   "plausible": false
+  },
+  {
+   "record_id": "met:445994",
+   "region": "herat",
+   "expected_family": [
+    "herati"
+   ],
+   "top3": [
+    "modern",
+    "herati",
+    "kilim"
+   ],
+   "plausible": true
+  },
+  {
+   "record_id": "met:447503",
+   "region": "turkmen-yomut",
+   "expected_family": [
+    "gul"
+   ],
+   "top3": [
+    "modern",
+    "herati",
+    "kilim"
+   ],
+   "plausible": false
+  },
+  {
+   "record_id": "met:447504",
+   "region": "turkmen-tekke",
+   "expected_family": [
+    "gul"
+   ],
+   "top3": [
+    "modern",
+    "herati",
+    "kilim"
+   ],
+   "plausible": false
+  },
+  {
+   "record_id": "met:452598",
+   "region": "turkmen-salor",
+   "expected_family": [
+    "gul"
+   ],
+   "top3": [
+    "modern",
+    "herati",
+    "kilim"
+   ],
+   "plausible": false
+  },
+  {
+   "record_id": "met:452596",
+   "region": "turkmen-yomut",
+   "expected_family": [
+    "gul"
+   ],
+   "top3": [
+    "modern",
+    "herati",
+    "kilim"
+   ],
+   "plausible": false
+  }
+ ]
+}

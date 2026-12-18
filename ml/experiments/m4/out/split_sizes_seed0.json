@@ -1,0 +1,35 @@
+{
+ "train": {
+  "bam": 62,
+  "boteh": 64,
+  "filpai": 79,
+  "geometric": 80,
+  "gul": 77,
+  "herati": 80,
+  "kilim": 78,
+  "lachak": 80,
+  "modern": 80
+ },
+ "val": {
+  "bam": 5,
+  "boteh": 8,
+  "filpai": 8,
+  "geometric": 8,
+  "gul": 8,
+  "herati": 8,
+  "kilim": 8,
+  "lachak": 8,
+  "modern": 8
+ },
+ "test": {
+  "bam": 5,
+  "boteh": 6,
+  "filpai": 8,
+  "geometric": 8,
+  "gul": 8,
+  "herati": 8,
+  "kilim": 8,
+  "lachak": 8,
+  "modern": 8
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "spec_version": 1,
+ "tile": 64,
+ "levels": 8,
+ "groups": [
+  "color_hist(8)",
+  "dominant_share(1)",
+  "n_colors(1)",
+  "glcm_4dir(16)",
+  "symmetry(6)",
+  "autocorr(4)",
+  "stripe_score(1)",
+  "zone_4x4(48)",
+  "edge_border_center(2)"
+ ]
+}

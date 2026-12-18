@@ -1,0 +1,67 @@
+record_id,title,region_claim,confidence,top1,p1,top2,p2,top3,p3
+cleveland:1950.8,Louis XV Savonnerie Carpet with Royal Arms,unknown,none,modern,0.738,herati,0.12,kilim,0.077
+cleveland:1926.533,Royal Carpet with Silk and Metal Thread,persia,high,modern,0.738,herati,0.122,kilim,0.075
+cleveland:1962.263,Carpet,herat,high,modern,0.703,herati,0.115,kilim,0.09
+cleveland:1936.17,Woolen carpet with millefleurs decoration,unknown,none,modern,0.66,kilim,0.128,herati,0.11
+cleveland:1989.473,Carpet,caucasus-kazak,high,modern,0.718,herati,0.125,kilim,0.092
+cleveland:1952.511,Spanish Carpet with a Turkish Pattern,unknown,none,modern,0.693,herati,0.142,kilim,0.11
+cleveland:2015.61,Classical Turkish Carpet with the Lotto Pattern,unknown,none,modern,0.748,herati,0.115,kilim,0.072
+cleveland:2010.190,Turkmen Main Carpet,turkmen,high,modern,0.725,herati,0.113,kilim,0.077
+cleveland:1988.243,Carpet Fragment,persia,high,modern,0.715,herati,0.11,kilim,0.092
+cleveland:1928.205,Fragments of a Carpet,unknown,none,modern,0.738,herati,0.125,kilim,0.075
+cleveland:1922.349,Carpet,persia,high,modern,0.73,herati,0.122,kilim,0.08
+cleveland:1961.383,Carpet,unknown,none,modern,0.725,herati,0.115,kilim,0.092
+cleveland:1961.385,Carpet,baluch,high,modern,0.723,herati,0.13,kilim,0.08
+cleveland:1961.390,Carpet,persia,high,modern,0.728,herati,0.122,kilim,0.085
+cleveland:1961.392,Carpet,persia,high,modern,0.725,herati,0.107,kilim,0.08
+cleveland:1953.128,Portion of a Carpet,persia,high,modern,0.713,herati,0.102,kilim,0.098
+cleveland:1961.388,Carpet (Kilim),unknown,none,modern,0.728,herati,0.122,kilim,0.08
+cleveland:1961.393,Carpet,unknown,none,modern,0.718,herati,0.105,kilim,0.092
+cleveland:1929.847,Fragment of a Carpet Border,unknown,none,modern,0.735,herati,0.117,kilim,0.08
+cleveland:1927.374,Fragment of a Carpet,herat,high,modern,0.71,herati,0.122,kilim,0.095
+cleveland:1916.1259,Summer Carpet,persia,high,modern,0.715,herati,0.125,kilim,0.085
+cleveland:1945.166,Prayer Rug,caucasus,high,modern,0.698,herati,0.145,kilim,0.085
+cleveland:2010.191,Door Rug (Ensi),turkmen,high,modern,0.73,herati,0.11,kilim,0.087
+cleveland:1937.903,Fourth-Phase Chief Blanket Style Rug,unknown,none,modern,0.745,herati,0.117,kilim,0.072
+cleveland:1917.62,Hubbell Revival-Style Rug with Moki (Moqui) Stripes,unknown,none,modern,0.72,herati,0.12,kilim,0.085
+cleveland:1937.900,Banded Eyedazzler Style Rug,unknown,none,modern,0.675,herati,0.128,kilim,0.095
+cleveland:1921.565,"Rug (Third-phase Chief Blanket Style, Germantown Weaving)",unknown,none,modern,0.738,herati,0.125,kilim,0.075
+cleveland:1921.563,Rug,unknown,none,modern,0.723,herati,0.102,kilim,0.092
+cleveland:1937.857,Diamond Network Style Rug,unknown,none,modern,0.748,herati,0.117,kilim,0.072
+cleveland:1937.761,"Rug Banded with ""Diamond Stripes""",unknown,none,modern,0.728,herati,0.122,kilim,0.087
+cleveland:1937.855,Eyedazzler Style Rug,unknown,none,modern,0.745,herati,0.115,kilim,0.072
+cleveland:1937.901,Banded Rug,unknown,none,modern,0.713,herati,0.13,kilim,0.09
+cleveland:1921.561,Rug (banded pound blanket style),unknown,none,modern,0.733,herati,0.13,kilim,0.072
+met:445994,Carpet,herat,high,modern,0.733,herati,0.115,kilim,0.087
+met:447503,Yamut Main Carpet,turkmen-yomut,high,modern,0.65,herati,0.147,kilim,0.115
+met:447504,Tekke Main Carpet,turkmen-tekke,high,modern,0.715,herati,0.115,kilim,0.085
+met:452598,Salor Main Carpet,turkmen-salor,high,modern,0.73,herati,0.105,kilim,0.08
+met:452596,Yomut Main Carpet,turkmen-yomut,high,modern,0.735,herati,0.115,kilim,0.083
+met:928622,Carpet,unknown,none,modern,0.705,herati,0.15,kilim,0.072
+met:445995,Carpet,unknown,none,modern,0.743,herati,0.115,kilim,0.077
+met:452309,Carpet,unknown,none,modern,0.713,herati,0.125,kilim,0.098
+met:452581,Carpet,unknown,none,modern,0.738,herati,0.117,kilim,0.077
+met:453581,Carpet,unknown,none,modern,0.72,herati,0.107,kilim,0.085
+met:42748,Carpet,unknown,none,modern,0.71,herati,0.122,kilim,0.1
+met:450467,Carpet,unknown,none,modern,0.7,kilim,0.105,herati,0.105
+met:450506,Carpet,unknown,none,modern,0.748,herati,0.115,kilim,0.072
+met:446954,Carpet,unknown,none,modern,0.725,herati,0.105,kilim,0.083
+met:446951,Carpet,unknown,none,modern,0.708,herati,0.113,kilim,0.087
+met:451690,Carpet,unknown,none,modern,0.74,herati,0.12,kilim,0.072
+met:452567,Carpet,unknown,none,modern,0.745,herati,0.117,kilim,0.072
+met:456970,'Holbein' Carpet,unknown,none,modern,0.69,herati,0.138,kilim,0.095
+met:445297,'Lotto' Carpet,unknown,none,modern,0.71,herati,0.14,kilim,0.083
+met:446957,Carpet,unknown,none,modern,0.748,herati,0.115,kilim,0.072
+met:447571,Lotto Carpet,unknown,none,modern,0.73,herati,0.122,kilim,0.08
+met:451894,Pictorial Carpet,unknown,none,modern,0.725,herati,0.133,kilim,0.077
+met:452372,Carpet,unknown,none,modern,0.725,herati,0.105,kilim,0.085
+met:452569,Carpet,unknown,none,modern,0.735,herati,0.125,kilim,0.075
+met:230709,Carpet,unknown,none,modern,0.743,herati,0.115,kilim,0.077
+met:447531,Carpet,unknown,none,modern,0.733,herati,0.12,kilim,0.08
+met:447544,Carpet,unknown,none,modern,0.745,herati,0.117,kilim,0.072
+met:13576,Embroidered Carpet,unknown,none,modern,0.748,herati,0.115,kilim,0.072
+met:456971,Carpet,unknown,none,modern,0.718,herati,0.12,kilim,0.095
+met:447513,Carpet,unknown,none,modern,0.7,herati,0.14,kilim,0.105
+met:13575,Carpet,unknown,none,modern,0.708,herati,0.13,kilim,0.092
+met:222983,Carpet,unknown,none,modern,0.738,herati,0.122,kilim,0.072
+met:447491,Tribal Carpet with Medallion Design,unknown,none,modern,0.738,herati,0.122,kilim,0.075

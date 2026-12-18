@@ -1,0 +1,20 @@
+{
+ "dummy": {
+  "val_mean": 0.0232,
+  "val_std": 0.0004,
+  "test_mean": 0.0235,
+  "test_std": 0.0002
+ },
+ "logreg": {
+  "val_mean": 0.9797,
+  "val_std": 0.0172,
+  "test_mean": 0.9907,
+  "test_std": 0.0119
+ },
+ "rf": {
+  "val_mean": 0.994,
+  "val_std": 0.0074,
+  "test_mean": 0.9944,
+  "test_std": 0.0068
+ }
+}
