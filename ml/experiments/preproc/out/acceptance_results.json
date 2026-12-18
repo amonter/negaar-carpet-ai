@@ -1,0 +1,48 @@
+{
+ "A1_determinism": {
+  "within_process_all_match": true,
+  "cross_process_6_images_match": true,
+  "note": "old k-means pipeline seed-agreement was 0.24"
+ },
+ "A2_palette_usage": {
+  "mean_distinct_colors": 6.0,
+  "share_grids_with_8": 0.061,
+  "criterion": "mean in 5..7, share-8 low; old k-means always 8.00",
+  "pass": true
+ },
+ "A3_texture_floor": {
+  "mean_transition_rate": 0.296,
+  "criterion": "< 0.25; old 0.433",
+  "pass": false
+ },
+ "A4_nearest_class": {
+  "distances": {
+   "herati": 0.533,
+   "kilim": 0.572,
+   "gul": 0.714,
+   "modern": 1.054,
+   "geometric": 1.077
+  },
+  "criterion": "not uniquely 'modern' (old: modern 0.155 vs next 0.97)",
+  "pass": true
+ },
+ "before_after_top3_new_grids": {
+  "distinct_top3_combos": 12,
+  "combos": {
+   "('modern', 'herati', 'kilim')": 31,
+   "('modern', 'kilim', 'herati')": 12,
+   "('modern', 'herati', 'geometric')": 8,
+   "('herati', 'geometric', 'kilim')": 4,
+   "('herati', 'modern', 'geometric')": 3,
+   "('herati', 'geometric', 'gul')": 2,
+   "('modern', 'kilim', 'geometric')": 1,
+   "('herati', 'geometric', 'modern')": 1,
+   "('bam', 'kilim', 'gul')": 1,
+   "('geometric', 'herati', 'kilim')": 1,
+   "('geometric', 'herati', 'modern')": 1,
+   "('geometric', 'herati', 'gul')": 1
+  },
+  "mean_p1": 0.495,
+  "note": "diagnostic only \u2014 uses existing M4 model, not a benchmark claim"
+ }
+}

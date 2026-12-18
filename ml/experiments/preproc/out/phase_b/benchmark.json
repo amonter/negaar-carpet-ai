@@ -1,0 +1,73 @@
+{
+ "frozen": true,
+ "created_from": "dataset-real-v2 manifest-v2.json (66 objects, read-only)",
+ "pipeline_sha256": "3f932a943df62e6fc338ae790fdd892496238452aa5c19017bbb21b2b64baa78",
+ "crop_spec": {
+  "tile": 64,
+  "min_side": 256,
+  "stride": 32
+ },
+ "objects_total": 66,
+ "labeled_objects": 19,
+ "exploratory_objects": 47,
+ "crops_total": 4620,
+ "labeled_crops": 1484,
+ "exploratory_crops": 3136,
+ "frozen_test_objects": [
+  "cleveland:1961.385",
+  "cleveland:1962.263",
+  "cleveland:1926.533",
+  "cleveland:1988.243",
+  "met:447504"
+ ],
+ "frozen_test_crops": 427,
+ "pool_objects": [
+  "cleveland:1945.166",
+  "cleveland:1989.473",
+  "cleveland:1927.374",
+  "met:445994",
+  "cleveland:1916.1259",
+  "cleveland:1922.349",
+  "cleveland:1953.128",
+  "cleveland:1961.390",
+  "cleveland:1961.392",
+  "cleveland:2010.190",
+  "cleveland:2010.191",
+  "met:452598",
+  "met:447503",
+  "met:452596"
+ ],
+ "expect_table": {
+  "turkmen": [
+   "gul"
+  ],
+  "turkmen-yomut": [
+   "gul"
+  ],
+  "turkmen-tekke": [
+   "gul"
+  ],
+  "turkmen-salor": [
+   "gul"
+  ],
+  "herat": [
+   "herati"
+  ],
+  "persia": [
+   "herati",
+   "boteh",
+   "lachak"
+  ],
+  "baluch": [
+   "geometric",
+   "boteh"
+  ],
+  "caucasus": [
+   "geometric"
+  ],
+  "caucasus-kazak": [
+   "geometric"
+  ]
+ },
+ "rule": "crops of one object never cross splits; test is frozen for all future phases; pool is unused until a separately approved training phase"
+}

@@ -1,0 +1,134 @@
+{
+ "note": "existing M4 RF (unchanged) on Phase B frozen test via NEW pipeline \u2014 BEFORE results; no training or tuning performed",
+ "frozen_test": {
+  "objects": 5,
+  "crops": 427
+ },
+ "crop_level": {
+  "crops": 427,
+  "mean_top1_confidence": 0.363,
+  "plausibility_at3": 0.569,
+  "plausible_crops": 243
+ },
+ "object_level": {
+  "objects": 5,
+  "majority_top1_plausible": "0/5",
+  "aggregated_top3_plausible": "3/5",
+  "detail": [
+   {
+    "record_id": "cleveland:1926.533",
+    "region": "persia",
+    "n_crops": 77,
+    "majority_top1": "modern",
+    "expected": [
+     "boteh",
+     "herati",
+     "lachak"
+    ],
+    "majority_top1_plausible": false,
+    "agg_top3_plausible": true,
+    "agg_top3": [
+     "modern",
+     "herati",
+     "geometric"
+    ],
+    "crop_top1_votes": {
+     "modern": 24,
+     "herati": 21,
+     "geometric": 18,
+     "kilim": 8,
+     "bam": 6
+    }
+   },
+   {
+    "record_id": "cleveland:1961.385",
+    "region": "baluch",
+    "n_crops": 77,
+    "majority_top1": "modern",
+    "expected": [
+     "boteh",
+     "geometric"
+    ],
+    "majority_top1_plausible": false,
+    "agg_top3_plausible": true,
+    "agg_top3": [
+     "modern",
+     "geometric",
+     "herati"
+    ],
+    "crop_top1_votes": {
+     "modern": 57,
+     "geometric": 20
+    }
+   },
+   {
+    "record_id": "cleveland:1962.263",
+    "region": "herat",
+    "n_crops": 126,
+    "majority_top1": "modern",
+    "expected": [
+     "herati"
+    ],
+    "majority_top1_plausible": false,
+    "agg_top3_plausible": true,
+    "agg_top3": [
+     "modern",
+     "geometric",
+     "herati"
+    ],
+    "crop_top1_votes": {
+     "modern": 60,
+     "geometric": 46,
+     "herati": 20
+    }
+   },
+   {
+    "record_id": "cleveland:1988.243",
+    "region": "persia",
+    "n_crops": 77,
+    "majority_top1": "bam",
+    "expected": [
+     "boteh",
+     "herati",
+     "lachak"
+    ],
+    "majority_top1_plausible": false,
+    "agg_top3_plausible": false,
+    "agg_top3": [
+     "bam",
+     "geometric",
+     "kilim"
+    ],
+    "crop_top1_votes": {
+     "bam": 30,
+     "geometric": 29,
+     "kilim": 9,
+     "herati": 4,
+     "modern": 4,
+     "gul": 1
+    }
+   },
+   {
+    "record_id": "met:447504",
+    "region": "turkmen-tekke",
+    "n_crops": 70,
+    "majority_top1": "geometric",
+    "expected": [
+     "gul"
+    ],
+    "majority_top1_plausible": false,
+    "agg_top3_plausible": false,
+    "agg_top3": [
+     "modern",
+     "geometric",
+     "herati"
+    ],
+    "crop_top1_votes": {
+     "geometric": 36,
+     "modern": 32,
+     "herati": 2
+    }
+   }
+  ]
+ }
+}

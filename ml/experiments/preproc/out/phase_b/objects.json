@@ -1,0 +1,913 @@
+[
+ {
+  "record_id": "cleveland:1950.8",
+  "region": "unknown",
+  "provenance_confidence": "none",
+  "expected_styles": [],
+  "n_crops": 63,
+  "frame": [
+   256,
+   347
+  ],
+  "role": "exploratory",
+  "split": "none"
+ },
+ {
+  "record_id": "cleveland:1926.533",
+  "region": "persia",
+  "provenance_confidence": "high",
+  "expected_styles": [
+   "herati",
+   "boteh",
+   "lachak"
+  ],
+  "n_crops": 77,
+  "frame": [
+   389,
+   256
+  ],
+  "role": "labeled",
+  "split": "test"
+ },
+ {
+  "record_id": "cleveland:1962.263",
+  "region": "herat",
+  "provenance_confidence": "high",
+  "expected_styles": [
+   "herati"
+  ],
+  "n_crops": 126,
+  "frame": [
+   256,
+   611
+  ],
+  "role": "labeled",
+  "split": "test"
+ },
+ {
+  "record_id": "cleveland:1936.17",
+  "region": "unknown",
+  "provenance_confidence": "none",
+  "expected_styles": [],
+  "n_crops": 56,
+  "frame": [
+   295,
+   256
+  ],
+  "role": "exploratory",
+  "split": "none"
+ },
+ {
+  "record_id": "cleveland:1989.473",
+  "region": "caucasus-kazak",
+  "provenance_confidence": "high",
+  "expected_styles": [
+   "geometric"
+  ],
+  "n_crops": 70,
+  "frame": [
+   375,
+   256
+  ],
+  "role": "labeled",
+  "split": "pool"
+ },
+ {
+  "record_id": "cleveland:1952.511",
+  "region": "unknown",
+  "provenance_confidence": "none",
+  "expected_styles": [],
+  "n_crops": 91,
+  "frame": [
+   256,
+   459
+  ],
+  "role": "exploratory",
+  "split": "none"
+ },
+ {
+  "record_id": "cleveland:2015.61",
+  "region": "unknown",
+  "provenance_confidence": "none",
+  "expected_styles": [],
+  "n_crops": 77,
+  "frame": [
+   408,
+   256
+  ],
+  "role": "exploratory",
+  "split": "none"
+ },
+ {
+  "record_id": "cleveland:2010.190",
+  "region": "turkmen",
+  "provenance_confidence": "high",
+  "expected_styles": [
+   "gul"
+  ],
+  "n_crops": 91,
+  "frame": [
+   256,
+   464
+  ],
+  "role": "labeled",
+  "split": "pool"
+ },
+ {
+  "record_id": "cleveland:1988.243",
+  "region": "persia",
+  "provenance_confidence": "high",
+  "expected_styles": [
+   "herati",
+   "boteh",
+   "lachak"
+  ],
+  "n_crops": 77,
+  "frame": [
+   390,
+   256
+  ],
+  "role": "labeled",
+  "split": "test"
+ },
+ {
+  "record_id": "cleveland:1928.205",
+  "region": "unknown",
+  "provenance_confidence": "none",
+  "expected_styles": [],
+  "n_crops": 84,
+  "frame": [
+   256,
+   445
+  ],
+  "role": "exploratory",
+  "split": "none"
+ },
+ {
+  "record_id": "cleveland:1922.349",
+  "region": "persia",
+  "provenance_confidence": "high",
+  "expected_styles": [
+   "herati",
+   "boteh",
+   "lachak"
+  ],
+  "n_crops": 70,
+  "frame": [
+   357,
+   256
+  ],
+  "role": "labeled",
+  "split": "pool"
+ },
+ {
+  "record_id": "cleveland:1961.383",
+  "region": "unknown",
+  "provenance_confidence": "none",
+  "expected_styles": [],
+  "n_crops": 63,
+  "frame": [
+   321,
+   256
+  ],
+  "role": "exploratory",
+  "split": "none"
+ },
+ {
+  "record_id": "cleveland:1961.385",
+  "region": "baluch",
+  "provenance_confidence": "high",
+  "expected_styles": [
+   "geometric",
+   "boteh"
+  ],
+  "n_crops": 77,
+  "frame": [
+   402,
+   256
+  ],
+  "role": "labeled",
+  "split": "test"
+ },
+ {
+  "record_id": "cleveland:1961.390",
+  "region": "persia",
+  "provenance_confidence": "high",
+  "expected_styles": [
+   "herati",
+   "boteh",
+   "lachak"
+  ],
+  "n_crops": 63,
+  "frame": [
+   343,
+   256
+  ],
+  "role": "labeled",
+  "split": "pool"
+ },
+ {
+  "record_id": "cleveland:1961.392",
+  "region": "persia",
+  "provenance_confidence": "high",
+  "expected_styles": [
+   "herati",
+   "boteh",
+   "lachak"
+  ],
+  "n_crops": 77,
+  "frame": [
+   401,
+   256
+  ],
+  "role": "labeled",
+  "split": "pool"
+ },
+ {
+  "record_id": "cleveland:1953.128",
+  "region": "persia",
+  "provenance_confidence": "high",
+  "expected_styles": [
+   "herati",
+   "boteh",
+   "lachak"
+  ],
+  "n_crops": 98,
+  "frame": [
+   256,
+   495
+  ],
+  "role": "labeled",
+  "split": "pool"
+ },
+ {
+  "record_id": "cleveland:1961.388",
+  "region": "unknown",
+  "provenance_confidence": "none",
+  "expected_styles": [],
+  "n_crops": 70,
+  "frame": [
+   359,
+   256
+  ],
+  "role": "exploratory",
+  "split": "none"
+ },
+ {
+  "record_id": "cleveland:1961.393",
+  "region": "unknown",
+  "provenance_confidence": "none",
+  "expected_styles": [],
+  "n_crops": 63,
+  "frame": [
+   346,
+   256
+  ],
+  "role": "exploratory",
+  "split": "none"
+ },
+ {
+  "record_id": "cleveland:1929.847",
+  "region": "unknown",
+  "provenance_confidence": "none",
+  "expected_styles": [],
+  "n_crops": 91,
+  "frame": [
+   256,
+   476
+  ],
+  "role": "exploratory",
+  "split": "none"
+ },
+ {
+  "record_id": "cleveland:1927.374",
+  "region": "herat",
+  "provenance_confidence": "high",
+  "expected_styles": [
+   "herati"
+  ],
+  "n_crops": 105,
+  "frame": [
+   256,
+   527
+  ],
+  "role": "labeled",
+  "split": "pool"
+ },
+ {
+  "record_id": "cleveland:1916.1259",
+  "region": "persia",
+  "provenance_confidence": "high",
+  "expected_styles": [
+   "herati",
+   "boteh",
+   "lachak"
+  ],
+  "n_crops": 70,
+  "frame": [
+   365,
+   256
+  ],
+  "role": "labeled",
+  "split": "pool"
+ },
+ {
+  "record_id": "cleveland:1945.166",
+  "region": "caucasus",
+  "provenance_confidence": "high",
+  "expected_styles": [
+   "geometric"
+  ],
+  "n_crops": 56,
+  "frame": [
+   313,
+   256
+  ],
+  "role": "labeled",
+  "split": "pool"
+ },
+ {
+  "record_id": "cleveland:2010.191",
+  "region": "turkmen",
+  "provenance_confidence": "high",
+  "expected_styles": [
+   "gul"
+  ],
+  "n_crops": 63,
+  "frame": [
+   256,
+   322
+  ],
+  "role": "labeled",
+  "split": "pool"
+ },
+ {
+  "record_id": "cleveland:1937.903",
+  "region": "unknown",
+  "provenance_confidence": "none",
+  "expected_styles": [],
+  "n_crops": 56,
+  "frame": [
+   256,
+   299
+  ],
+  "role": "exploratory",
+  "split": "none"
+ },
+ {
+  "record_id": "cleveland:1917.62",
+  "region": "unknown",
+  "provenance_confidence": "none",
+  "expected_styles": [],
+  "n_crops": 63,
+  "frame": [
+   256,
+   343
+  ],
+  "role": "exploratory",
+  "split": "none"
+ },
+ {
+  "record_id": "cleveland:1937.900",
+  "region": "unknown",
+  "provenance_confidence": "none",
+  "expected_styles": [],
+  "n_crops": 70,
+  "frame": [
+   256,
+   367
+  ],
+  "role": "exploratory",
+  "split": "none"
+ },
+ {
+  "record_id": "cleveland:1921.565",
+  "region": "unknown",
+  "provenance_confidence": "none",
+  "expected_styles": [],
+  "n_crops": 63,
+  "frame": [
+   256,
+   347
+  ],
+  "role": "exploratory",
+  "split": "none"
+ },
+ {
+  "record_id": "cleveland:1921.563",
+  "region": "unknown",
+  "provenance_confidence": "none",
+  "expected_styles": [],
+  "n_crops": 70,
+  "frame": [
+   256,
+   368
+  ],
+  "role": "exploratory",
+  "split": "none"
+ },
+ {
+  "record_id": "cleveland:1937.857",
+  "region": "unknown",
+  "provenance_confidence": "none",
+  "expected_styles": [],
+  "n_crops": 63,
+  "frame": [
+   338,
+   256
+  ],
+  "role": "exploratory",
+  "split": "none"
+ },
+ {
+  "record_id": "cleveland:1937.761",
+  "region": "unknown",
+  "provenance_confidence": "none",
+  "expected_styles": [],
+  "n_crops": 77,
+  "frame": [
+   388,
+   256
+  ],
+  "role": "exploratory",
+  "split": "none"
+ },
+ {
+  "record_id": "cleveland:1937.855",
+  "region": "unknown",
+  "provenance_confidence": "none",
+  "expected_styles": [],
+  "n_crops": 70,
+  "frame": [
+   356,
+   256
+  ],
+  "role": "exploratory",
+  "split": "none"
+ },
+ {
+  "record_id": "cleveland:1937.901",
+  "region": "unknown",
+  "provenance_confidence": "none",
+  "expected_styles": [],
+  "n_crops": 56,
+  "frame": [
+   315,
+   256
+  ],
+  "role": "exploratory",
+  "split": "none"
+ },
+ {
+  "record_id": "cleveland:1921.561",
+  "region": "unknown",
+  "provenance_confidence": "none",
+  "expected_styles": [],
+  "n_crops": 70,
+  "frame": [
+   256,
+   359
+  ],
+  "role": "exploratory",
+  "split": "none"
+ },
+ {
+  "record_id": "met:445994",
+  "region": "herat",
+  "provenance_confidence": "high",
+  "expected_styles": [
+   "herati"
+  ],
+  "n_crops": 77,
+  "frame": [
+   384,
+   256
+  ],
+  "role": "labeled",
+  "split": "pool"
+ },
+ {
+  "record_id": "met:447503",
+  "region": "turkmen-yomut",
+  "provenance_confidence": "high",
+  "expected_styles": [
+   "gul"
+  ],
+  "n_crops": 77,
+  "frame": [
+   256,
+   384
+  ],
+  "role": "labeled",
+  "split": "pool"
+ },
+ {
+  "record_id": "met:447504",
+  "region": "turkmen-tekke",
+  "provenance_confidence": "high",
+  "expected_styles": [
+   "gul"
+  ],
+  "n_crops": 70,
+  "frame": [
+   371,
+   256
+  ],
+  "role": "labeled",
+  "split": "test"
+ },
+ {
+  "record_id": "met:452598",
+  "region": "turkmen-salor",
+  "provenance_confidence": "high",
+  "expected_styles": [
+   "gul"
+  ],
+  "n_crops": 63,
+  "frame": [
+   331,
+   256
+  ],
+  "role": "labeled",
+  "split": "pool"
+ },
+ {
+  "record_id": "met:452596",
+  "region": "turkmen-yomut",
+  "provenance_confidence": "high",
+  "expected_styles": [
+   "gul"
+  ],
+  "n_crops": 77,
+  "frame": [
+   394,
+   256
+  ],
+  "role": "labeled",
+  "split": "pool"
+ },
+ {
+  "record_id": "met:928622",
+  "region": "unknown",
+  "provenance_confidence": "none",
+  "expected_styles": [],
+  "n_crops": 56,
+  "frame": [
+   296,
+   256
+  ],
+  "role": "exploratory",
+  "split": "none"
+ },
+ {
+  "record_id": "met:445995",
+  "region": "unknown",
+  "provenance_confidence": "none",
+  "expected_styles": [],
+  "n_crops": 77,
+  "frame": [
+   384,
+   256
+  ],
+  "role": "exploratory",
+  "split": "none"
+ },
+ {
+  "record_id": "met:452309",
+  "region": "unknown",
+  "provenance_confidence": "none",
+  "expected_styles": [],
+  "n_crops": 70,
+  "frame": [
+   383,
+   256
+  ],
+  "role": "exploratory",
+  "split": "none"
+ },
+ {
+  "record_id": "met:452581",
+  "region": "unknown",
+  "provenance_confidence": "none",
+  "expected_styles": [],
+  "n_crops": 63,
+  "frame": [
+   325,
+   256
+  ],
+  "role": "exploratory",
+  "split": "none"
+ },
+ {
+  "record_id": "met:453581",
+  "region": "unknown",
+  "provenance_confidence": "none",
+  "expected_styles": [],
+  "n_crops": 49,
+  "frame": [
+   256,
+   284
+  ],
+  "role": "exploratory",
+  "split": "none"
+ },
+ {
+  "record_id": "met:42748",
+  "region": "unknown",
+  "provenance_confidence": "none",
+  "expected_styles": [],
+  "n_crops": 77,
+  "frame": [
+   391,
+   256
+  ],
+  "role": "exploratory",
+  "split": "none"
+ },
+ {
+  "record_id": "met:450467",
+  "region": "unknown",
+  "provenance_confidence": "none",
+  "expected_styles": [],
+  "n_crops": 56,
+  "frame": [
+   297,
+   256
+  ],
+  "role": "exploratory",
+  "split": "none"
+ },
+ {
+  "record_id": "met:450506",
+  "region": "unknown",
+  "provenance_confidence": "none",
+  "expected_styles": [],
+  "n_crops": 70,
+  "frame": [
+   383,
+   256
+  ],
+  "role": "exploratory",
+  "split": "none"
+ },
+ {
+  "record_id": "met:446954",
+  "region": "unknown",
+  "provenance_confidence": "none",
+  "expected_styles": [],
+  "n_crops": 70,
+  "frame": [
+   366,
+   256
+  ],
+  "role": "exploratory",
+  "split": "none"
+ },
+ {
+  "record_id": "met:446951",
+  "region": "unknown",
+  "provenance_confidence": "none",
+  "expected_styles": [],
+  "n_crops": 70,
+  "frame": [
+   374,
+   256
+  ],
+  "role": "exploratory",
+  "split": "none"
+ },
+ {
+  "record_id": "met:451690",
+  "region": "unknown",
+  "provenance_confidence": "none",
+  "expected_styles": [],
+  "n_crops": 70,
+  "frame": [
+   363,
+   256
+  ],
+  "role": "exploratory",
+  "split": "none"
+ },
+ {
+  "record_id": "met:452567",
+  "region": "unknown",
+  "provenance_confidence": "none",
+  "expected_styles": [],
+  "n_crops": 63,
+  "frame": [
+   343,
+   256
+  ],
+  "role": "exploratory",
+  "split": "none"
+ },
+ {
+  "record_id": "met:456970",
+  "region": "unknown",
+  "provenance_confidence": "none",
+  "expected_styles": [],
+  "n_crops": 70,
+  "frame": [
+   353,
+   256
+  ],
+  "role": "exploratory",
+  "split": "none"
+ },
+ {
+  "record_id": "met:445297",
+  "region": "unknown",
+  "provenance_confidence": "none",
+  "expected_styles": [],
+  "n_crops": 77,
+  "frame": [
+   397,
+   256
+  ],
+  "role": "exploratory",
+  "split": "none"
+ },
+ {
+  "record_id": "met:446957",
+  "region": "unknown",
+  "provenance_confidence": "none",
+  "expected_styles": [],
+  "n_crops": 63,
+  "frame": [
+   343,
+   256
+  ],
+  "role": "exploratory",
+  "split": "none"
+ },
+ {
+  "record_id": "met:447571",
+  "region": "unknown",
+  "provenance_confidence": "none",
+  "expected_styles": [],
+  "n_crops": 63,
+  "frame": [
+   256,
+   341
+  ],
+  "role": "exploratory",
+  "split": "none"
+ },
+ {
+  "record_id": "met:451894",
+  "region": "unknown",
+  "provenance_confidence": "none",
+  "expected_styles": [],
+  "n_crops": 63,
+  "frame": [
+   341,
+   256
+  ],
+  "role": "exploratory",
+  "split": "none"
+ },
+ {
+  "record_id": "met:452372",
+  "region": "unknown",
+  "provenance_confidence": "none",
+  "expected_styles": [],
+  "n_crops": 77,
+  "frame": [
+   384,
+   256
+  ],
+  "role": "exploratory",
+  "split": "none"
+ },
+ {
+  "record_id": "met:452569",
+  "region": "unknown",
+  "provenance_confidence": "none",
+  "expected_styles": [],
+  "n_crops": 70,
+  "frame": [
+   379,
+   256
+  ],
+  "role": "exploratory",
+  "split": "none"
+ },
+ {
+  "record_id": "met:230709",
+  "region": "unknown",
+  "provenance_confidence": "none",
+  "expected_styles": [],
+  "n_crops": 56,
+  "frame": [
+   299,
+   256
+  ],
+  "role": "exploratory",
+  "split": "none"
+ },
+ {
+  "record_id": "met:447531",
+  "region": "unknown",
+  "provenance_confidence": "none",
+  "expected_styles": [],
+  "n_crops": 63,
+  "frame": [
+   322,
+   256
+  ],
+  "role": "exploratory",
+  "split": "none"
+ },
+ {
+  "record_id": "met:447544",
+  "region": "unknown",
+  "provenance_confidence": "none",
+  "expected_styles": [],
+  "n_crops": 70,
+  "frame": [
+   366,
+   256
+  ],
+  "role": "exploratory",
+  "split": "none"
+ },
+ {
+  "record_id": "met:13576",
+  "region": "unknown",
+  "provenance_confidence": "none",
+  "expected_styles": [],
+  "n_crops": 49,
+  "frame": [
+   274,
+   256
+  ],
+  "role": "exploratory",
+  "split": "none"
+ },
+ {
+  "record_id": "met:456971",
+  "region": "unknown",
+  "provenance_confidence": "none",
+  "expected_styles": [],
+  "n_crops": 56,
+  "frame": [
+   312,
+   256
+  ],
+  "role": "exploratory",
+  "split": "none"
+ },
+ {
+  "record_id": "met:447513",
+  "region": "unknown",
+  "provenance_confidence": "none",
+  "expected_styles": [],
+  "n_crops": 56,
+  "frame": [
+   311,
+   256
+  ],
+  "role": "exploratory",
+  "split": "none"
+ },
+ {
+  "record_id": "met:13575",
+  "region": "unknown",
+  "provenance_confidence": "none",
+  "expected_styles": [],
+  "n_crops": 56,
+  "frame": [
+   256,
+   302
+  ],
+  "role": "exploratory",
+  "split": "none"
+ },
+ {
+  "record_id": "met:222983",
+  "region": "unknown",
+  "provenance_confidence": "none",
+  "expected_styles": [],
+  "n_crops": 77,
+  "frame": [
+   384,
+   256
+  ],
+  "role": "exploratory",
+  "split": "none"
+ },
+ {
+  "record_id": "met:447491",
+  "region": "unknown",
+  "provenance_confidence": "none",
+  "expected_styles": [],
+  "n_crops": 63,
+  "frame": [
+   344,
+   256
+  ],
+  "role": "exploratory",
+  "split": "none"
+ }
+]
