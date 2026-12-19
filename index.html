@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NEGAAR Carpet AI — Afghan Carpet Design Studio</title>
+<meta name="description" content="AI carpet design generation and design-to-weaving maps for Afghan carpets. English & Dari.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700&family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%237f1d2b'/%3E%3Cpath d='M16 5l9 11-9 11L7 16z' fill='%23e8dcc3'/%3E%3Cpath d='M16 10l5 6-5 6-5-6z' fill='%232b3a67'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <div class="brand-mark" aria-hidden="true">◆</div>
+    <div class="brand-text">
+      <strong>NEGAAR <span data-i18n="brandLight">Carpet AI</span></strong>
+      <span data-i18n="tagline">Afghan carpet design & weaving maps</span>
+    </div>
+  </div>
+  <div class="lang-switch" role="group" aria-label="Language">
+    <button type="button" id="langEn" class="lang-btn">English</button>
+    <button type="button" id="langFa" class="lang-btn" lang="fa">دری</button>
+  </div>
+</header>
+
+<nav class="tabs" aria-label="Sections">
+  <button type="button" id="tab-design" class="tab active">
+    <span class="tab-ico" aria-hidden="true">✦</span><span data-i18n="tabDesign">Design Studio</span>
+  </button>
+  <button type="button" id="tab-map" class="tab">
+    <span class="tab-ico" aria-hidden="true">▦</span><span data-i18n="tabMap">Weaving Map</span>
+  </button>
+</nav>
+
+<main>
+  <!-- ============ DESIGN STUDIO ============ -->
+  <section id="view-design">
+    <form id="design-form" class="panel" autocomplete="off" onsubmit="return false">
+      <div class="field">
+        <label for="inDesc" data-i18n="describe">Describe your carpet</label>
+        <textarea id="inDesc" rows="2" data-i18n-ph="describePh" placeholder="e.g. Traditional red Afghan gul carpet with dark blue border"></textarea>
+        <p class="hint" data-i18n="describeHint">Mention colors or patterns in English or Dari — the AI reads them.</p>
+      </div>
+
+      <div class="row">
+        <div class="field grow">
+          <label for="inStyle" data-i18n="style">Pattern style</label>
+          <select id="inStyle"></select>
+        </div>
+        <div class="field grow">
+          <label for="inPalette" data-i18n="palette">Color palette</label>
+          <select id="inPalette"></select>
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="field grow">
+          <label for="inSize" data-i18n="size">Carpet size (cm)</label>
+          <select id="inSize"></select>
+          <div id="customSize" class="row hidden" style="margin-top:.45rem">
+            <input type="number" id="inCw" class="mini" min="20" max="600" value="80" aria-label="Width cm">
+            <span class="x">×</span>
+            <input type="number" id="inCh" class="mini" min="20" max="600" value="120" aria-label="Height cm">
+            <span class="unit" data-i18n="cm">cm</span>
+          </div>
+        </div>
+        <div class="field">
+          <label data-i18n="count">Number of designs</label>
+          <div class="seg" id="inCount" role="group">
+            <button type="button" data-n="4">4</button>
+            <button type="button" data-n="5">5</button>
+            <button type="button" data-n="6">6</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="field grow">
+          <label for="inComplexity"><span data-i18n="complexity">Detail level</span>: <b id="complexityVal">55%</b></label>
+          <input type="range" id="inComplexity" min="0" max="100" value="55">
+        </div>
+      </div>
+
+      <div class="field">
+        <label data-i18n="colors">Colors — click a swatch to change it</label>
+        <div id="paletteSwatches" class="swatches"></div>
+      </div>
+
+      <button type="button" id="btnGenerate" class="primary big">
+        <span aria-hidden="true">✦</span> <span data-i18n="generate">Generate designs</span>
+      </button>
+    </form>
+
+    <div id="resultsEmpty" class="empty">
+      <div class="empty-ico" aria-hidden="true">🧶</div>
+      <p data-i18n="resultsEmpty">Describe your dream carpet above, then press Generate. The AI will weave 4–6 original designs for you.</p>
+    </div>
+    <div id="results" class="results" hidden></div>
+  </section>
+
+  <!-- ============ WEAVING MAP ============ -->
+  <section id="view-map" hidden>
+    <div id="mapEmpty" class="empty">
+      <div class="empty-ico" aria-hidden="true">▦</div>
+      <p data-i18n="mapEmpty">No design selected yet. Go to the Design Studio, generate designs, and press “Make weaving map” on the one you love.</p>
+      <button type="button" id="btnGoDesign" class="primary" data-i18n="goDesign">Go to Design Studio</button>
+    </div>
+
+    <div id="mapWrap" hidden class="map-layout">
+      <aside class="panel map-side">
+        <h2 data-i18n="mapSettings">Map settings</h2>
+        <div class="row">
+          <div class="field">
+            <label for="inMapW" data-i18n="knotsW">Knots (width)</label>
+            <input type="number" id="inMapW" class="mini" min="8" max="180" value="48">
+          </div>
+          <div class="field">
+            <label for="inMapH" data-i18n="knotsH">Knots (height)</label>
+            <input type="number" id="inMapH" class="mini" min="8" max="180" value="72">
+          </div>
+          <div class="field self-end">
+            <button type="button" id="btnMapSize" class="btn2" data-i18n="apply">Apply</button>
+          </div>
+        </div>
+
+        <div class="field">
+          <label data-i18n="colorGroups">Color groups — tap a group to change it</label>
+          <div id="mapSwatches" class="swatches"></div>
+          <div id="cwRow" class="cw-wrap"></div>
+        </div>
+
+        <div class="field">
+          <label data-i18n="legend">Color legend</label>
+          <div id="legend" class="legend"></div>
+        </div>
+
+        <div class="dl-row">
+          <button type="button" id="btnPng" class="primary"><span aria-hidden="true">⬇</span> <span data-i18n="dlPng">Download map (PNG)</span></button>
+          <button type="button" id="btnCsv" class="btn2"><span aria-hidden="true">⬇</span> <span data-i18n="dlCsv">Download chart (CSV)</span></button>
+        </div>
+      </aside>
+
+      <div class="panel map-view">
+        <div class="map-head">
+          <div>
+            <h2 id="mapTitle">—</h2>
+            <p id="mapSub" class="muted"></p>
+          </div>
+          <button type="button" id="btnBack" class="btn2" data-i18n="back">← Back to designs</button>
+        </div>
+        <div class="map-canvas-wrap">
+          <canvas id="mapCanvas"></canvas>
+        </div>
+        <p class="hint center" data-i18n="mapHint">Each cell = one knot. Numbers every 10 knots help counting.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <span>NEGAAR <span data-i18n="brandLight">Carpet AI</span></span>
+  <span class="dot" aria-hidden="true">•</span>
+  <span data-i18n="foot">Afghan carpet design, from idea to weaving map</span>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script src="i18n.js"></script>
+<script src="engine.js"></script>
+<script src="patterns.js"></script>
+<script src="render.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
