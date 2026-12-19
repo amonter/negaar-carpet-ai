@@ -236,11 +236,35 @@ function exportCsv(state, lang) {
   return out;
 }
 
-function downloadBlob(name, blob) {
-  const a = document.createElement('a');
-  a.href = URL.createObjectURL(blob);
-  a.download = name;
-  document.body.appendChild(a);
-  a.click();
-  setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 400);
+function downloadBlob(name, blob, onDone, onError) {
+  const fail = (e) => { if (onError) { try { onError(e); } catch (_) {} } };
+  try {
+    if (!blob) { fail(new Error('empty file data')); return; }
+    const mime = blob.type || 'application/octet-stream';
+    /* Touch devices (Android): the native share sheet is the reliable path —
+       in-app browsers (Telegram/WhatsApp) often block blob: anchor downloads. */
+    let shareable = false, file = null;
+    try {
+      file = new File([blob], name, { type: mime });
+      shareable = !!(navigator.share && navigator.canShare &&
+        navigator.canShare({ files: [file] }) &&
+        matchMedia('(pointer: coarse)').matches);
+    } catch (_) { shareable = false; }
+    if (shareable && file) {
+      navigator.share({ files: [file], title: name }).then(
+        () => { if (onDone) onDone(); },
+        (e) => { if (!e || e.name !== 'AbortError') fail(e); });
+      return;
+    }
+    /* Desktop / non-share path: blob-URL anchor download. */
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = name;
+    a.rel = 'noopener';
+    document.body.appendChild(a);
+    a.click();
+    /* keep the blob URL alive long enough for slow mobile download starts */
+    setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 10000);
+    if (onDone) onDone();
+  } catch (e) { fail(e); }
 }

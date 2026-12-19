@@ -372,9 +372,12 @@
     const st = { W: S.mapW, H: S.mapH, palette: S.mapColors, grid: view };
     const cv = document.createElement('canvas');
     renderWeavingMap(cv, st, cell);
+    const fail = () => toast(S.lang === 'fa' ? 'دانلود ناموفق بود — دوباره کوشش کنید'
+                                             : 'Download failed — please try again');
     cv.toBlob((blob) => {
-      downloadBlob(`negaar-map-${S.mapW}x${S.mapH}.png`, blob);
-      toast(T().toastPng);
+      if (!blob) { fail(); return; }
+      downloadBlob(`negaar-map-${S.mapW}x${S.mapH}.png`, blob,
+        () => toast(T().toastPng), fail);
     }, 'image/png');
   });
 
@@ -383,8 +386,11 @@
     const view = buildViewGrid(d, S.mapW, S.mapH);
     const st = { W: S.mapW, H: S.mapH, palette: S.mapColors, grid: view };
     const csv = exportCsv(st, S.lang);
-    downloadBlob(`negaar-chart-${S.mapW}x${S.mapH}.csv`, new Blob([csv], { type: 'text/csv;charset=utf-8' }));
-    toast(T().toastCsv);
+    const fail = () => toast(S.lang === 'fa' ? 'دانلود ناموفق بود — دوباره کوشش کنید'
+                                             : 'Download failed — please try again');
+    downloadBlob(`negaar-chart-${S.mapW}x${S.mapH}.csv`,
+      new Blob([csv], { type: 'text/csv;charset=utf-8' }),
+      () => toast(T().toastCsv), fail);
   });
 
   /* ================= toast ================= */
