@@ -60,16 +60,23 @@ function drawBorders(m, rng) {
     }
   }
 
-  // middle band with running motifs
+  // middle band with running motifs — style varies by design
+  const bandStyle = pick(rng, ['diamonds', 'zigzag', 'dotted', 'plain']);
   for (let y = 2; y < H - 2; y++) {
     for (let x = 2; x < W - 2; x++) {
       const edge = Math.min(x - 2, y - 2, (W - 3) - x, (H - 3) - y);
       if (edge >= T && edge < T + M) {
         m.set(x, y, 5);
-        // small diamonds along the band
         const bandMid = T + Math.floor(M / 2);
-        if ((y === bandMid && (x - T) % 6 === 0)) m.set(x, y, 2);
-        if ((x === bandMid + 2 && (y - T) % 6 === 0)) m.set(x, y, 2);
+        if (bandStyle === 'diamonds') {
+          if ((y === bandMid && (x - T) % 6 === 0)) m.set(x, y, 2);
+          if ((x === bandMid + 2 && (y - T) % 6 === 0)) m.set(x, y, 2);
+        } else if (bandStyle === 'zigzag') {
+          const z = Math.abs(((x - T) % 8) - 4);
+          if (y === bandMid - 2 + z) m.set(x, y, 2);
+        } else if (bandStyle === 'dotted') {
+          if (((x - T) + (y - T)) % 4 === 0 && y === bandMid) m.set(x, y, 2);
+        }         // plain: solid band, no overlay
       }
     }
   }
@@ -210,13 +217,15 @@ function renderWeavingMap(canvas, state, cell) {
   }
   g.stroke();
 
-  // numbers
-  g.fillStyle = '#1b1b1e';
-  g.font = '10px Manrope, sans-serif';
-  g.textAlign = 'center';
-  for (let x = 10; x < W; x += 10) g.fillText(String(x), marginL + x * cell, marginT - 5);
-  g.textAlign = 'right';
-  for (let y = 10; y < H; y += 10) g.fillText(String(y), marginL - 4, marginT + y * cell + 10);
+  // numbers (suppressed at very small cell sizes — they would overlap)
+  if (cell >= 3) {
+    g.fillStyle = '#1b1b1e';
+    g.font = '10px Manrope, sans-serif';
+    g.textAlign = 'center';
+    for (let x = 10; x < W; x += 10) g.fillText(String(x), marginL + x * cell, marginT - 5);
+    g.textAlign = 'right';
+    for (let y = 10; y < H; y += 10) g.fillText(String(y), marginL - 4, marginT + y * cell + 10);
+  }
 }
 
 /* ---------------- exports ---------------- */

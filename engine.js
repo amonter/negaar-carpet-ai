@@ -177,3 +177,57 @@ function borderLayout(W, H, rng) {
     I: Math.max(1, Math.min(I, half - 3))
   };
 }
+
+/* -------- D2: semantic color groups --------
+   Classifies each yarn code by its GEOMETRY in the finished design:
+   yarns confined to the outer frame = borders; field yarns ranked by
+   area = background, central motifs, secondary motifs, rare accents.
+   Pure labeling — never modifies the grid or the palette. */
+function classifyRoles(grid, W, H) {
+  const counts = new Array(8).fill(0);
+  const borderCounts = new Array(8).fill(0);
+  const depth = clamp(Math.round(Math.min(W, H) * 0.14), 3, 24);
+  for (let y = 0; y < H; y++) {
+    for (let x = 0; x < W; x++) {
+      const c = grid[y * W + x];
+      if (c < 0 || c > 7) continue;
+      counts[c]++;
+      const edge = Math.min(x, y, W - 1 - x, H - 1 - y);
+      if (edge < depth) borderCounts[c]++;
+    }
+  }
+  const borderRatio = (c) => (counts[c] ? borderCounts[c] / counts[c] : 0);
+  const border = [];
+  for (let c = 0; c < 8; c++) {
+    if (counts[c] && borderRatio(c) >= 0.5) border.push(c);
+  }
+  if (!border.length) {
+    /* fallback: the yarn most concentrated in the frame */
+    let best = -1, bestR = 0;
+    for (let c = 0; c < 8; c++) {
+      if (counts[c] && borderCounts[c] && borderRatio(c) > bestR) {
+        bestR = borderRatio(c); best = c;
+      }
+    }
+    if (best >= 0) border.push(best);
+  }
+  const inGroup = (arr, c) => arr.indexOf(c) !== -1;
+  const field = [];
+  for (let c = 0; c < 8; c++) {
+    if (counts[c] && !inGroup(border, c)) field.push(c);
+  }
+  field.sort((a, b) => counts[b] - counts[a]);
+  const background = field.length ? [field.shift()] : [];
+  const central = field.splice(0, Math.min(2, field.length));
+  const secondary = field.splice(0, Math.min(2, field.length));
+  const accent = field.slice();
+  /* unused yarns: still editable via the accent row, never in the legend */
+  for (let c = 0; c < 8; c++) {
+    if (!counts[c] && !inGroup(border, c) && !inGroup(background, c) &&
+        !inGroup(central, c) && !inGroup(secondary, c) && !inGroup(accent, c)) {
+      accent.push(c);
+    }
+  }
+  return { background, central, secondary, border, accent, counts };
+}
+

@@ -16,6 +16,10 @@
     mapW: null, mapH: null,
     mapColors: null,    // recolored yarn palette (null = original)
     origin: [],
+    roles: null,        // D2: semantic color groups for the current design
+    colorways: [],      // D3: saved colorways of the CURRENT design (session-only)
+    cwSeq: 0,           // D3: auto-name counter per design
+    activeCw: 'origin', // D3: 'origin' | colorway id | null (unsaved edits)
     fromRefine: false,
   };
 
@@ -266,6 +270,66 @@
     });
   }
 
+  /* ---- D4: lightweight local persistence (localStorage only, optional) ----
+     Stores the last-opened design + its saved colorways so they survive a
+     page refresh. Silently does nothing when storage is unavailable. */
+  const cwKey = (id) => 'negaar-cw-' + id;
+
+  function saveLastDesign() {
+    try {
+      const d = S.map;
+      if (!d) return;
+      localStorage.setItem('negaar-last-design', JSON.stringify({
+        id: d.id, seed: d.seed, style: d.style, W: d.W, H: d.H, kpsi: d.kpsi,
+        sizeCm: d.sizeCm, palette: d.palette, paletteKind: d.paletteKind,
+        complexity: d.complexity, desc: d.desc, fromRefine: !!d.fromRefine,
+        grid: Array.from(d.grid).join(''),   /* values 0-7 -> one digit each */
+      }));
+    } catch (_) { /* quota/private mode: persistence stays off */ }
+  }
+
+  function loadLastDesign() {
+    try {
+      const o = JSON.parse(localStorage.getItem('negaar-last-design') || 'null');
+      if (!o || !o.grid || !o.W || !o.H || !Array.isArray(o.palette)) return null;
+      const g = new Uint8Array(o.W * o.H);
+      for (let i = 0; i < g.length; i++) g[i] = +o.grid[i] || 0;
+      o.grid = g;
+      return o;
+    } catch (_) { return null; }
+  }
+
+  function persistCw() {
+    try {
+      if (!S.map) return;
+      localStorage.setItem(cwKey(S.map.id),
+        JSON.stringify({ colorways: S.colorways, cwSeq: S.cwSeq }));
+    } catch (_) { /* optional */ }
+  }
+
+  function restoreCw(id) {
+    try {
+      const o = JSON.parse(localStorage.getItem(cwKey(id)) || 'null');
+      if (o && Array.isArray(o.colorways)) {
+        S.colorways = o.colorways;
+        S.cwSeq = o.cwSeq || o.colorways.length;
+      }
+    } catch (_) { /* optional */ }
+  }
+
+  function offerRestore() {
+    const last = loadLastDesign();
+    if (!last) return;
+    const box = $('mapEmpty');
+    const rb = document.createElement('button');
+    rb.type = 'button';
+    rb.id = 'btnRestore';
+    rb.className = 'primary';
+    rb.textContent = T().restoreDesign;
+    rb.addEventListener('click', () => openMap(last));
+    box.appendChild(rb);
+  }
+
   /* ================= weaving map ================= */
   function openMap(d, opts = {}) {
     const prev = S.map;
@@ -274,7 +338,16 @@
     if (!S.mapColors || !prev || prev.id !== d.id || S.origin.length !== d.palette.length) {
       S.mapColors = d.palette.slice();
     }
+    // saved colorways belong to ONE design — clear them when it changes,
+    // then re-attach any colorways persisted earlier for THIS design
+    if (!prev || prev.id !== d.id) {
+      S.colorways = [];
+      S.cwSeq = 0;
+      S.activeCw = 'origin';
+      restoreCw(d.id);
+    }
     S.origin = d.palette.slice();
+    S.roles = classifyRoles(d.grid, d.W, d.H);
     if (!opts.keepView || !S.mapW) {
       // default map resolution = the design's true knot grid (exact match)
       S.mapW = clamp(d.W, 8, 180);
@@ -290,6 +363,7 @@
     $('inMapH').value = S.mapH;
     renderMapColors();
     drawMap();
+    saveLastDesign();       /* D4: remember this design for optional restore */
   }
 
   function drawMap() {
@@ -330,52 +404,287 @@
     requestAnimationFrame(() => { mapDrawScheduled = false; drawMap(); });
   }
 
+  /* ---- D2/D3: yarn dots (native-picker pattern, Android-safe) ---- */
+  function makeYarnDot(i) {
+    const c = S.mapColors[i];
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'swatch';
+    b.style.background = c;
+    b.dataset.name = (i + 1) + '';
+    b.title = `${i + 1} — ${c.toUpperCase()} (${T().original}: ${S.origin[i] ? S.origin[i].toUpperCase() : ''})`;
+    /* direct native <input type=color> overlay on EVERY yarn: a real tap
+       always opens the system picker preloaded with the yarn's CURRENT
+       color, so a saved colorway can be adjusted further. Restoring the
+       original is one tap away: the Original chip or the Reset button.
+       (A real tap on the overlay opens the picker on desktop AND Android —
+       programmatic clicks on hidden inputs silently fail on mobile.) */
+    const inp = document.createElement('input');
+    inp.type = 'color';
+    inp.value = c;
+    inp.setAttribute('aria-label', (i + 1) + ' — ' + c.toUpperCase());
+    inp.style.cssText = 'position:absolute;inset:0;width:100%;height:100%;'
+      + 'opacity:0;border:none;padding:0;margin:0;cursor:pointer;';
+    inp.addEventListener('input', () => {       // live preview while choosing
+      S.mapColors[i] = inp.value;
+      S.activeCw = null;                        // unsaved edit (D3)
+      b.style.background = inp.value;
+      drawMapSoon();
+    });
+    inp.addEventListener('change', () => {      // final selection
+      S.mapColors[i] = inp.value;
+      S.activeCw = null;                        // unsaved edit (D3)
+      drawMapSoon();
+      renderMapColors();                        // rebuild: labels + chips
+      toast(T().toastColor);
+    });
+    b.appendChild(inp);
+    return b;
+  }
+
   function renderMapColors() {
     const box = $('mapSwatches');
     box.innerHTML = '';
-    S.mapColors.forEach((c, i) => {
-      const b = document.createElement('button');
-      b.type = 'button';
-      b.className = 'swatch';
-      b.style.background = c;
-      b.dataset.name = (i + 1) + '';
-      const isOriginal = S.origin[i] && c === S.origin[i];
-      b.title = `${i + 1} — ${c.toUpperCase()} (${T().original}: ${S.origin[i] ? S.origin[i].toUpperCase() : ''})`;
-      if (isOriginal) {
-        /* direct native <input type=color> overlay: a real tap on the swatch
-           opens the system picker on desktop AND Android (no programmatic
-           click on a hidden input — that path silently fails on mobile).
-           position:relative on .swatch anchors the overlay. */
-        const inp = document.createElement('input');
-        inp.type = 'color';
-        inp.value = c;
-        inp.setAttribute('aria-label', (i + 1) + ' — ' + c.toUpperCase());
-        inp.style.cssText = 'position:absolute;inset:0;width:100%;height:100%;'
-          + 'opacity:0;border:none;padding:0;margin:0;cursor:pointer;';
-        inp.addEventListener('input', () => {       // live preview while choosing
-          S.mapColors[i] = inp.value;
-          b.style.background = inp.value;
-          b.dataset.name = (i + 1) + '';
-          drawMapSoon();
-        });
-        inp.addEventListener('change', () => {      // final selection
-          S.mapColors[i] = inp.value;
-          drawMapSoon();
-          renderMapColors();                        // rebuild: overlay now = edited state
-          toast(T().toastColor);
-        });
-        b.appendChild(inp);
-      } else {
-        /* edited yarn: tap resets to the original color (unchanged behavior) */
-        b.addEventListener('click', () => {
-          S.mapColors[i] = S.origin[i];
-          drawMap();
-          renderMapColors();
-          toast(T().toastReset);
-        });
-      }
-      box.appendChild(b);
+    if (!S.roles) {                    /* safety fallback: flat row */
+      for (let i = 0; i < S.mapColors.length; i++) box.appendChild(makeYarnDot(i));
+      return;
+    }
+    const groups = [
+      ['background', S.roles.background],
+      ['central', S.roles.central],
+      ['secondary', S.roles.secondary],
+      ['border', S.roles.border],
+      ['accent', S.roles.accent],
+    ];
+    groups.forEach(([gk, codes]) => {
+      const list = (codes || []).filter((c) => c >= 0 && c < 8);
+      if (!list.length) return;
+      const row = document.createElement('div');
+      row.className = 'cg-row';
+      row.dataset.group = gk;
+      const lbl = document.createElement('div');
+      lbl.className = 'cg-label';
+      const name = T()['group' + gk[0].toUpperCase() + gk.slice(1)] || gk;
+      lbl.textContent = `${name} · ${list.map((c) => c + 1).join(', ')}`;
+      row.appendChild(lbl);
+      const dots = document.createElement('div');
+      dots.className = 'cg-dots';
+      list.forEach((c) => dots.appendChild(makeYarnDot(c)));
+      row.appendChild(dots);
+      box.appendChild(row);
     });
+    /* reset-to-original: restores every yarn of THIS design in one tap */
+    const anyEdited = S.mapColors.some((c, i) => c !== S.origin[i]);
+    const rb = document.createElement('button');
+    rb.type = 'button';
+    rb.id = 'btnResetColors';
+    rb.className = 'btn2 cg-reset';
+    rb.textContent = T().resetColors;
+    rb.disabled = !anyEdited;
+    rb.addEventListener('click', () => {
+      S.mapColors = S.origin.slice();
+      S.activeCw = 'origin';
+      drawMap();
+      renderMapColors();
+      toast(T().toastReset);
+    });
+    box.appendChild(rb);
+    renderCwRow();          /* D3: keep the colorway chips in sync */
+  }
+
+  /* ---- D3: saved colorways of the current design (session-only) ---- */
+  function renderCwRow() {
+    const row = $('cwRow');
+    if (!row) return;
+    row.innerHTML = '';
+    if (!S.roles) { row.hidden = true; return; }
+    row.hidden = false;
+    const t = T();
+    const title = document.createElement('div');
+    title.className = 'cw-title';
+    title.textContent = t.cwTitle;
+    row.appendChild(title);
+    const chips = document.createElement('div');
+    chips.className = 'cw-chips';
+    chips.appendChild(cwChip({ id: 'origin', name: t.cwOriginalName, colors: S.origin, isOrigin: true }));
+    S.colorways.forEach((cw) => chips.appendChild(cwChip(cw)));
+    row.appendChild(chips);
+    const actions = document.createElement('div');
+    actions.className = 'cw-actions';
+    const save = document.createElement('button');
+    save.type = 'button';
+    save.className = 'btn2 cw-btn';
+    save.textContent = t.cwSave;
+    save.addEventListener('click', saveColorway);
+    actions.appendChild(save);
+    const cmp = document.createElement('button');
+    cmp.type = 'button';
+    cmp.className = 'btn2 cw-btn';
+    cmp.textContent = t.cwCompare;
+    cmp.disabled = S.colorways.length === 0;
+    cmp.addEventListener('click', openCompare);
+    actions.appendChild(cmp);
+    if (S.activeCw === null) {
+      const uns = document.createElement('span');
+      uns.className = 'cw-unsaved';
+      uns.textContent = '✎ ' + t.cwUnsaved;
+      actions.appendChild(uns);
+    }
+    row.appendChild(actions);
+  }
+
+  function cwChip(cw) {
+    const t = T();
+    const chip = document.createElement('div');
+    chip.className = 'cw-chip' + (S.activeCw === cw.id ? ' active' : '');
+    const dots = document.createElement('div');
+    dots.className = 'cw-dots';
+    cw.colors.slice(0, 6).forEach((c) => {
+      const d = document.createElement('span');
+      d.className = 'cw-dot';
+      d.style.background = c;
+      dots.appendChild(d);
+    });
+    chip.appendChild(dots);
+    const nm = document.createElement('span');
+    nm.className = 'cw-name';
+    nm.textContent = cw.name;
+    chip.appendChild(nm);
+    chip.addEventListener('click', () => applyColorway(cw.id));
+    if (cw.isOrigin) {
+      chip.title = t.cwProtected;             /* protected: no rename/delete */
+    } else {
+      const tools = document.createElement('div');
+      tools.className = 'cw-tools';
+      const ren = document.createElement('button');
+      ren.type = 'button';
+      ren.className = 'cw-tool';
+      ren.textContent = '✎';
+      ren.title = t.cwRename;
+      ren.setAttribute('aria-label', t.cwRename);
+      ren.addEventListener('click', (e) => { e.stopPropagation(); renameColorway(cw.id); });
+      const del = document.createElement('button');
+      del.type = 'button';
+      del.className = 'cw-tool cw-del';
+      del.textContent = '✕';
+      del.title = t.cwDelete;
+      del.setAttribute('aria-label', t.cwDelete);
+      del.addEventListener('click', (e) => { e.stopPropagation(); deleteColorway(cw.id); });
+      tools.appendChild(ren);
+      tools.appendChild(del);
+      chip.appendChild(tools);
+    }
+    return chip;
+  }
+
+  function saveColorway() {
+    const t = T();
+    S.cwSeq += 1;
+    const cw = {
+      id: 'cw' + Date.now().toString(36) + '_' + S.cwSeq,
+      name: t.cwDefault + ' ' + S.cwSeq,
+      colors: S.mapColors.slice(),
+    };
+    S.colorways.push(cw);
+    S.activeCw = cw.id;
+    persistCw();            /* D4 */
+    renderMapColors();      /* re-arm picker overlays at saved colors */
+    toast(t.toastCwSaved);
+  }
+
+  function applyColorway(id) {
+    if (id === 'origin') {
+      S.mapColors = S.origin.slice();
+    } else {
+      const cw = S.colorways.find((c) => c.id === id);
+      if (!cw) return;
+      S.mapColors = cw.colors.slice();
+    }
+    S.activeCw = id;
+    drawMap();
+    renderMapColors();
+    toast(T().toastCwApplied);
+  }
+
+  function renameColorway(id) {
+    const cw = S.colorways.find((c) => c.id === id);
+    if (!cw) return;
+    const name = prompt(T().cwRename, cw.name);
+    if (name === null) return;               /* cancelled */
+    const v = name.trim();
+    if (v) {
+      cw.name = v;
+      persistCw();            /* D4 */
+    }
+    renderCwRow();
+  }
+
+  function deleteColorway(id) {
+    S.colorways = S.colorways.filter((c) => c.id !== id);
+    if (S.activeCw === id) S.activeCw = null;   /* colors stay, marked unsaved */
+    persistCw();            /* D4 */
+    renderCwRow();
+    toast(T().toastCwDeleted);
+  }
+
+  /* side-by-side comparison: same view grid, different palettes */
+  function openCompare() {
+    if (!S.colorways.length) return;
+    let ov = $('cwCompare');
+    if (!ov) {
+      ov = document.createElement('div');
+      ov.id = 'cwCompare';
+      ov.className = 'cw-compare hidden';
+      document.body.appendChild(ov);
+    }
+    const t = T();
+    const view = buildViewGrid(S.map, S.mapW, S.mapH);
+    const twoCol = window.innerWidth >= 720;
+    const cols = twoCol ? Math.min(2, S.colorways.length + 1) : 1;
+    const cell = clamp(Math.floor((twoCol ? 380 : 300) / S.mapW), 1, 8);
+    const variants = [{ id: 'origin', name: t.cwOriginalName, colors: S.origin }]
+      .concat(S.colorways);
+    ov.innerHTML = '';
+    const card = document.createElement('div');
+    card.className = 'cw-compare-card';
+    const head = document.createElement('div');
+    head.className = 'cw-compare-head';
+    const h = document.createElement('h3');
+    h.textContent = t.compareTitle;
+    head.appendChild(h);
+    const close = document.createElement('button');
+    close.type = 'button';
+    close.className = 'btn2';
+    close.textContent = '✕';
+    close.setAttribute('aria-label', 'Close');
+    close.addEventListener('click', () => ov.classList.add('hidden'));
+    head.appendChild(close);
+    card.appendChild(head);
+    const grid = document.createElement('div');
+    grid.className = 'cw-compare-grid cols' + cols;
+    variants.forEach((v) => {
+      const item = document.createElement('div');
+      item.className = 'cw-compare-item' + (S.activeCw === v.id ? ' current' : '');
+      const cv = document.createElement('canvas');
+      renderWeavingMap(cv, { W: S.mapW, H: S.mapH, palette: v.colors, grid: view }, cell);
+      cv.addEventListener('click', () => { applyColorway(v.id); ov.classList.add('hidden'); });
+      item.appendChild(cv);
+      const nm = document.createElement('div');
+      nm.className = 'cw-compare-name';
+      nm.textContent = v.name;
+      item.appendChild(nm);
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'btn2 cw-compare-select';
+      btn.textContent = S.activeCw === v.id ? t.cwCurrent : t.cwSelect;
+      btn.disabled = S.activeCw === v.id;
+      btn.addEventListener('click', () => { applyColorway(v.id); ov.classList.add('hidden'); });
+      item.appendChild(btn);
+      grid.appendChild(item);
+    });
+    card.appendChild(grid);
+    ov.appendChild(card);
+    ov.classList.remove('hidden');
   }
 
   function renderLegend(view) {
@@ -441,4 +750,5 @@
   buildSelects();
   applyLang();
   showTab('design');
+  offerRestore();           /* D4: optional restore of the last design */
 })();
