@@ -322,6 +322,14 @@
     return out;
   }
 
+  let mapDrawScheduled = false;
+  function drawMapSoon() {
+    /* coalesce live color-picker events into one redraw per frame */
+    if (mapDrawScheduled) return;
+    mapDrawScheduled = true;
+    requestAnimationFrame(() => { mapDrawScheduled = false; drawMap(); });
+  }
+
   function renderMapColors() {
     const box = $('mapSwatches');
     box.innerHTML = '';
@@ -331,15 +339,41 @@
       b.className = 'swatch';
       b.style.background = c;
       b.dataset.name = (i + 1) + '';
+      const isOriginal = S.origin[i] && c === S.origin[i];
       b.title = `${i + 1} — ${c.toUpperCase()} (${T().original}: ${S.origin[i] ? S.origin[i].toUpperCase() : ''})`;
-      b.addEventListener('click', () => {
-        if (S.origin[i] && c === S.origin[i]) {
-          colorPicker(c, (hex) => { S.mapColors[i] = hex; drawMap(); renderMapColors(); toast(T().toastColor); });
-        } else {
+      if (isOriginal) {
+        /* direct native <input type=color> overlay: a real tap on the swatch
+           opens the system picker on desktop AND Android (no programmatic
+           click on a hidden input — that path silently fails on mobile).
+           position:relative on .swatch anchors the overlay. */
+        const inp = document.createElement('input');
+        inp.type = 'color';
+        inp.value = c;
+        inp.setAttribute('aria-label', (i + 1) + ' — ' + c.toUpperCase());
+        inp.style.cssText = 'position:absolute;inset:0;width:100%;height:100%;'
+          + 'opacity:0;border:none;padding:0;margin:0;cursor:pointer;';
+        inp.addEventListener('input', () => {       // live preview while choosing
+          S.mapColors[i] = inp.value;
+          b.style.background = inp.value;
+          b.dataset.name = (i + 1) + '';
+          drawMapSoon();
+        });
+        inp.addEventListener('change', () => {      // final selection
+          S.mapColors[i] = inp.value;
+          drawMapSoon();
+          renderMapColors();                        // rebuild: overlay now = edited state
+          toast(T().toastColor);
+        });
+        b.appendChild(inp);
+      } else {
+        /* edited yarn: tap resets to the original color (unchanged behavior) */
+        b.addEventListener('click', () => {
           S.mapColors[i] = S.origin[i];
-          drawMap(); renderMapColors(); toast(T().toastReset);
-        }
-      });
+          drawMap();
+          renderMapColors();
+          toast(T().toastReset);
+        });
+      }
       box.appendChild(b);
     });
   }
