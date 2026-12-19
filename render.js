@@ -240,9 +240,25 @@ function downloadBlob(name, blob, onDone, onError) {
   const fail = (e) => { if (onError) { try { onError(e); } catch (_) {} } };
   try {
     if (!blob) { fail(new Error('empty file data')); return; }
-    const mime = blob.type || 'application/octet-stream';
+    /* Android share backend matches BARE mime types only — a type with
+       parameters (e.g. "text/csv;charset=utf-8") is rejected at share time.
+       The file content itself keeps its UTF-8 BOM, so encoding is safe. */
+    const mime = (blob.type || 'application/octet-stream').split(';')[0].trim()
+                 || 'application/octet-stream';
+    const isImage = /^image\//.test(mime);
     /* Touch devices (Android): the native share sheet is the reliable path —
        in-app browsers (Telegram/WhatsApp) often block blob: anchor downloads. */
+    const doAnchor = () => {
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      a.download = name;
+      a.rel = 'noopener';
+      document.body.appendChild(a);
+      a.click();
+      /* keep the blob URL alive long enough for slow mobile download starts */
+      setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 10000);
+      if (onDone) onDone();
+    };
     let shareable = false, file = null;
     try {
       file = new File([blob], name, { type: mime });
@@ -253,18 +269,16 @@ function downloadBlob(name, blob, onDone, onError) {
     if (shareable && file) {
       navigator.share({ files: [file], title: name }).then(
         () => { if (onDone) onDone(); },
-        (e) => { if (!e || e.name !== 'AbortError') fail(e); });
+        (e) => {
+          if (e && e.name === 'AbortError') return;   // user closed the sheet
+          /* CSV/text shares can be refused on some Android targets —
+             retry with the classic anchor download before giving up.
+             (Image shares are left exactly as they were.) */
+          if (!isImage) { try { doAnchor(); return; } catch (e2) { fail(e2); return; } }
+          fail(e);
+        });
       return;
     }
-    /* Desktop / non-share path: blob-URL anchor download. */
-    const a = document.createElement('a');
-    a.href = URL.createObjectURL(blob);
-    a.download = name;
-    a.rel = 'noopener';
-    document.body.appendChild(a);
-    a.click();
-    /* keep the blob URL alive long enough for slow mobile download starts */
-    setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 10000);
-    if (onDone) onDone();
+    doAnchor();
   } catch (e) { fail(e); }
 }
